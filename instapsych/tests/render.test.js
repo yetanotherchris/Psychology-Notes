@@ -144,7 +144,7 @@ test('journal and topic filters live in a drawer beside a wide feed', () => {
   assert.ok(journalsAt > 0 && journalsAt < topicsAt && topicsAt < scienceAt && scienceAt < aboutAt);
   assert.match(drawer, /id="about-title"[^>]*data-section-toggle="about"[^>]*aria-expanded="false"[^>]*aria-controls="section-about"/);
   assert.match(drawer, /id="section-about"[^>]*hidden/);
-  assert.match(drawer, /InstaPsych is plain-language summaries of recent and highly cited psychology papers from leading journals\. It is refreshed weekly\./);
+  assert.match(drawer, /InstaPsych provides summaries of new papers from ten leading psychology journals\./);
   assert.match(drawer, /class="about-link[^"]*"[^>]*href="https:\/\/github\.com\/yetanotherchris\/Psychology-Notes\/blob\/main\/instapsych\/README\.md"[^>]*target="_blank"[^>]*rel="noopener"[^>]*>Github</);
   assert.doesNotMatch(html, /data-section-toggle="date"/);
   assert.doesNotMatch(html, /By year/);
