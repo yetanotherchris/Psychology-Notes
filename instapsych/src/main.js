@@ -307,7 +307,7 @@ function applyTheme(next, { explicit = false } = {}) {
   const button = document.querySelector('#theme');
   if (button) button.textContent = next === 'dark' ? 'Light mode' : 'Dark mode';
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.content = next === 'dark' ? '#b48be8' : '#f4a6c6';
+  if (meta) meta.content = next === 'dark' ? '#4a1d72' : '#8e3dbf';
 }
 
 function selectJournal(value) {
