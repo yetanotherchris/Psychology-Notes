@@ -19,10 +19,12 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { bucketCutoffs, bucketOf } from '../src/order.js';
+import { selectSpread, windowPlans } from '../src/select.js';
 import { decodeText, reconstructAbstract, stripJats } from '../src/text.js';
 import { rewriteCard, detectProvider } from '../src/llm.js';
 import { cleanAbstract } from '../src/summary.js';
 import { classifyRefresh, thinSelection } from '../src/refresh.js';
+import { openAccessRecord } from '../src/open-science.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const configPath = path.join(root, 'config', 'journals.json');
@@ -34,6 +36,7 @@ loadDotEnv(path.join(root, '.env'));
 const mailto = process.env.OPENALEX_MAILTO || 'common-language@example.com';
 const USER_AGENT = `CommonLanguage/0.1 (mailto:${mailto})`;
 const SKIP_TITLE = /^(editorial|correction|erratum|corrigendum|retraction|expression of concern|in memoriam|acknowledgement|acknowledgment|letter to the editor)\b/i;
+let printedOpenAlexNotice = false;
 
 function loadDotEnv(file) {
   if (!fs.existsSync(file)) return;
@@ -50,7 +53,6 @@ function sleep(ms) {
 
 async function getJson(url, { retries = 4 } = {}) {
   let lastError;
-let printedOpenAlexNotice = false;
   for (let attempt = 0; attempt <= retries; attempt += 1) {
     try {
       const response = await fetch(url, {
@@ -111,6 +113,7 @@ function openAlexUrl(filter, { perPage, sort }) {
       'primary_location',
       'abstract_inverted_index',
       'open_access',
+      'best_oa_location',
     ].join(','),
     mailto,
   });
@@ -161,6 +164,8 @@ function normalizeOpenAlex(work, journal) {
     .map((entry) => entry?.author?.display_name)
     .filter(Boolean)
     .slice(0, 20);
+  const best = work.best_oa_location || {};
+  const access = work.open_access || {};
   return {
     id: String(work.id || '').replace('https://openalex.org/', '') || doi,
     doi,
@@ -175,6 +180,13 @@ function normalizeOpenAlex(work, journal) {
     citationSource: 'openalex',
     abstract,
     abstractSource: 'openalex',
+    openAccess: openAccessRecord({
+      is_oa: Boolean(access.is_oa),
+      oa_status: access.oa_status,
+      pdf_url: best.pdf_url || null,
+      landing_page_url: best.landing_page_url || null,
+      oa_url: access.oa_url || null,
+    }),
   };
 }
 
@@ -275,6 +287,7 @@ function overlayAbstract(paper, crossrefByDoi) {
 
 async function citationCounts(dois) {
   const counts = new Map();
+  const access = new Map();
   const unique = [...new Set(dois.filter(Boolean))];
   for (let i = 0; i < unique.length; i += 25) {
     const batch = unique.slice(i, i + 25);
@@ -282,34 +295,72 @@ async function citationCounts(dois) {
     const params = new URLSearchParams({
       filter,
       'per-page': '50',
-      select: 'doi,cited_by_count',
+      select: 'doi,cited_by_count,open_access,best_oa_location',
       mailto,
     });
     if (process.env.OPENALEX_API_KEY) params.set('api_key', process.env.OPENALEX_API_KEY);
     const payload = await getJson(`https://api.openalex.org/works?${params}`);
     for (const work of payload.results || []) {
-      counts.set(doiKey(work.doi), Number(work.cited_by_count) || 0);
+      const key = doiKey(work.doi);
+      counts.set(key, Number(work.cited_by_count) || 0);
+      const best = work.best_oa_location || {};
+      const row = work.open_access || {};
+      access.set(key, openAccessRecord({
+        is_oa: Boolean(row.is_oa),
+        oa_status: row.oa_status,
+        pdf_url: best.pdf_url || null,
+        landing_page_url: best.landing_page_url || null,
+        oa_url: row.oa_url || null,
+      }));
     }
     await sleep(120);
   }
-  return counts;
+  return { counts, access };
+}
+
+async function fetchDatedWindow(journal, base, slices, limit, from, to, openEnd) {
+  const collected = [];
+  for (let index = 0; index < slices.length; index += 1) {
+    const slice = slices[index];
+    const upper = slice.to ? `,to_publication_date:${slice.to}` : '';
+    const works = await fetchOpenAlexWindow(
+      journal,
+      `${base},from_publication_date:${slice.from}${upper}`,
+      12,
+      'publication_date:desc',
+    );
+    collected.push(...works);
+    if (index < slices.length - 1) await sleep(40);
+  }
+  const unique = takeUnique(
+    collected.sort((a, b) => String(b.published).localeCompare(String(a.published)) || String(a.id).localeCompare(String(b.id))),
+    collected.length || 1,
+  );
+  return selectSpread(unique, limit, from, to, { openEnd });
 }
 
 async function fetchJournal(journal, cutoffs, limits) {
   const source = journal.openAlexId;
   const base = `primary_location.source.id:${source},has_abstract:true,type:article|review`;
+  const plans = windowPlans(cutoffs, limits);
   const [yearWorks, recentWorks, classicWorks] = await Promise.all([
-    fetchOpenAlexWindow(
+    fetchDatedWindow(
       journal,
-      `${base},from_publication_date:${cutoffs.yearFrom}`,
-      Math.max(limits.lastYear + 8, 12),
-      'publication_date:desc',
+      base,
+      plans.year,
+      limits.lastYear,
+      cutoffs.yearFrom,
+      cutoffs.asOf,
+      true,
     ),
-    fetchOpenAlexWindow(
+    fetchDatedWindow(
       journal,
-      `${base},from_publication_date:${cutoffs.recentFrom},to_publication_date:${cutoffs.recentTo}`,
-      Math.max(limits.oneToFiveYears + 8, 12),
-      'publication_date:desc',
+      base,
+      plans.recent,
+      limits.oneToFiveYears,
+      cutoffs.recentFrom,
+      cutoffs.recentTo,
+      false,
     ),
     fetchOpenAlexWindow(
       journal,
@@ -341,14 +392,8 @@ async function fetchJournal(journal, cutoffs, limits) {
   const byDateDesc = (a, b) => String(b.published).localeCompare(String(a.published));
   const byCites = (a, b) => b.citedByCount - a.citedByCount || byDateDesc(a, b);
   const buckets = {
-    year: takeUnique(
-      yearWorks.map((paper) => overlayAbstract(paper, crossrefByDoi)).sort(byDateDesc),
-      limits.lastYear,
-    ),
-    recent: takeUnique(
-      recentWorks.map((paper) => overlayAbstract(paper, crossrefByDoi)).sort(byDateDesc),
-      limits.oneToFiveYears,
-    ),
+    year: yearWorks.map((paper) => overlayAbstract(paper, crossrefByDoi)),
+    recent: recentWorks.map((paper) => overlayAbstract(paper, crossrefByDoi)),
     classic: takeUnique(
       classicWorks.map((paper) => overlayAbstract(paper, crossrefByDoi)).sort(byCites),
       limits.older,
@@ -375,12 +420,13 @@ async function fetchJournal(journal, cutoffs, limits) {
   }
 
   if (additions.length) {
-    const counts = await citationCounts(additions.map((paper) => paper.doi));
+    const { counts, access } = await citationCounts(additions.map((paper) => paper.doi));
     for (const paper of additions) {
       if (counts.has(paper.doi)) {
         paper.citedByCount = counts.get(paper.doi);
         paper.citationSource = 'openalex';
       }
+      if (access.has(paper.doi)) paper.openAccess = access.get(paper.doi);
     }
   }
 
@@ -433,6 +479,7 @@ function bibliographic(paper) {
     citationSource: paper.citationSource,
     abstract: abstract.length >= 80 ? abstract : paper.abstract,
     abstractSource: paper.abstractSource,
+    openAccess: paper.openAccess || null,
   };
 }
 
