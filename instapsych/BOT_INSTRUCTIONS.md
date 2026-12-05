@@ -6,7 +6,7 @@ Do the steps in order. Stop at the first hard failure. Do not invent a workaroun
 
 ## 1. Purpose and journals
 
-The site lists recent papers from ten psychology journals. Each paper is a card: a findings headline, a short plain-English summary, and key facts, plus a second face with the real title and the original abstract.
+The site lists recent papers from twenty psychology journals. Each paper is a card: a findings headline, a short plain-English summary, and key facts, plus a second face with the real title and the original abstract.
 
 `instapsych/config/journals.json` is the source of truth for which journals are included and how many papers each one contributes. Do not hard-code a different list. Today that file names:
 
@@ -22,6 +22,16 @@ The site lists recent papers from ten psychology journals. Each paper is a card:
 | `clinical-psychological-science` | Clinical Psychological Science |
 | `jep-general` | Journal of Experimental Psychology: General |
 | `american-psychologist` | American Psychologist |
+| `perspectives` | Perspectives on Psychological Science |
+| `psychological-methods` | Psychological Methods |
+| `cognition` | Cognition |
+| `emotion` | Emotion |
+| `developmental-science` | Developmental Science |
+| `child-development` | Child Development |
+| `psychopathology` | Journal of Psychopathology and Clinical Science |
+| `psychological-medicine` | Psychological Medicine |
+| `health-psychology` | Health Psychology |
+| `applied-psychology` | Journal of Applied Psychology |
 
 `perJournal` in the same file is the cap for one refresh:
 
@@ -29,7 +39,7 @@ The site lists recent papers from ten psychology journals. Each paper is a card:
 - `oneToFiveYears`: 6
 - `older`: 4
 
-That is 16 papers per journal and 160 papers in total while those numbers and the ten journals stay as they are. If someone edits `instapsych/config/journals.json`, follow the file, not this table.
+That is 16 papers per journal and 320 papers in total while those numbers and the twenty journals stay as they are. Journal of Psychopathology and Clinical Science took its current name in 2022, and OpenAlex files nothing older than five years under the current ISSN, so that journal can come in under 16. The feed still refuses a journal under 8 papers or a total under 100. If someone edits `instapsych/config/journals.json`, follow the file, not this table.
 
 The feed the site serves is `instapsych/public/data/papers.json`.
 
@@ -85,9 +95,9 @@ What it does:
 1. Reads `instapsych/config/journals.json`.
 2. Resolves each ISSN to one OpenAlex source.
 3. For each journal, asks OpenAlex for works with an abstract (`has_abstract:true`, type article or review), in three windows, using today's UTC date as `asOf`:
-   - Published in the last year (`from_publication_date` = asOf minus 1 year), newest first. Asks for a few more than `lastYear`, then keeps `lastYear`.
-   - Published from 5 years before asOf through the day before the last-year window, newest first. Keeps `oneToFiveYears`.
-   - Older than 5 years, highest OpenAlex citation count first. Keeps `older`.
+   - Published in the last year (`from_publication_date` = asOf minus 1 year). The year is split into `lastYear` equal slices. Each slice is queried newest-first, and the newest paper in that slice is kept. Empty slices are filled from other papers in the year, still newest first, until `lastYear` is reached. A single newest-first page is not enough: it only returns the latest issue.
+   - Published from 5 years before asOf through the day before the last-year window. Split into `oneToFiveYears` equal slices the same way, so that slot is not filled only by the newest weeks before the last-year cutoff.
+   - Older than 5 years, highest OpenAlex citation count first. Keeps `older`. One page, not sliced.
 4. Asks Crossref (`https://api.crossref.org/journals/{issn}/works?filter=has-abstract:true`) for publisher abstracts. When a Crossref abstract is at least 80 characters and at least 70% as long as the OpenAlex abstract, the Crossref text replaces it. Citation counts still come from OpenAlex.
 5. Drops a work when any of these is true:
    - OpenAlex has no abstract (the query already requires one).
@@ -388,6 +398,16 @@ per journal:
   clinical-psychological-science: selected <n>, added <n>, removed <n>
   jep-general: selected <n>, added <n>, removed <n>
   american-psychologist: selected <n>, added <n>, removed <n>
+  perspectives: selected <n>, added <n>, removed <n>
+  psychological-methods: selected <n>, added <n>, removed <n>
+  cognition: selected <n>, added <n>, removed <n>
+  emotion: selected <n>, added <n>, removed <n>
+  developmental-science: selected <n>, added <n>, removed <n>
+  child-development: selected <n>, added <n>, removed <n>
+  psychopathology: selected <n>, added <n>, removed <n>
+  psychological-medicine: selected <n>, added <n>, removed <n>
+  health-psychology: selected <n>, added <n>, removed <n>
+  applied-psychology: selected <n>, added <n>, removed <n>
 skipped: <works dropped for no abstract, short abstract, or editorial title; "not counted" if the fetch log did not list them>
 validate: pass | fail | not run
 test: pass | fail | not run

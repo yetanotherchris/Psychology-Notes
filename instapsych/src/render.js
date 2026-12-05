@@ -196,7 +196,7 @@ export function renderItems(all, start, slice, journalsById, asOf) {
   return html;
 }
 
-const ABOUT_COPY = 'InstaPsych provides summaries of new papers from ten leading psychology journals.';
+const ABOUT_COPY = 'InstaPsych provides summaries of new papers from twenty leading psychology journals.';
 const ABOUT_HREF = 'https://github.com/yetanotherchris/Psychology-Notes/blob/main/instapsych/README.md';
 
 function aboutSection() {

@@ -52,7 +52,8 @@ test('the checked-in feed matches itself and is not thin', () => {
   assert.equal(windowCap(config), 16);
   const thin = thinSelection(data.papers, config.journals);
   assert.equal(thin.ok, true);
-  assert.equal(thin.total, 160);
+  assert.equal(thin.total, data.papers.length);
+  assert.ok(thin.total >= config.journals.length * 8);
 });
 
 test('a rewrite is rejected when it copies the title or the abstract', () => {

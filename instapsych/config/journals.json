@@ -74,6 +74,76 @@
       "shortName": "Amer. Psychologist",
       "issn": ["0003-066X", "1935-990X"],
       "color": "#7ea36a"
+    },
+    {
+      "id": "perspectives",
+      "name": "Perspectives on Psychological Science",
+      "shortName": "Perspectives",
+      "issn": ["1745-6916", "1745-6924"],
+      "color": "#1f4e79"
+    },
+    {
+      "id": "psychological-methods",
+      "name": "Psychological Methods",
+      "shortName": "Psych. Methods",
+      "issn": ["1082-989X", "1939-1463"],
+      "color": "#9c3b2e"
+    },
+    {
+      "id": "cognition",
+      "name": "Cognition",
+      "shortName": "Cognition",
+      "issn": ["0010-0277", "1873-7838"],
+      "color": "#0e7c66"
+    },
+    {
+      "id": "emotion",
+      "name": "Emotion",
+      "shortName": "Emotion",
+      "issn": ["1528-3542", "1931-1516"],
+      "color": "#e85d04"
+    },
+    {
+      "id": "developmental-science",
+      "name": "Developmental Science",
+      "shortName": "Dev. Science",
+      "issn": ["1363-755X", "1467-7687"],
+      "color": "#7a4e2d"
+    },
+    {
+      "id": "child-development",
+      "name": "Child Development",
+      "shortName": "Child Dev.",
+      "issn": ["0009-3920", "1467-8624"],
+      "color": "#1565c0"
+    },
+    {
+      "id": "psychopathology",
+      "name": "Journal of Psychopathology and Clinical Science",
+      "shortName": "JPCS",
+      "issn": ["2769-7541", "2769-755X"],
+      "color": "#6a1b9a"
+    },
+    {
+      "id": "psychological-medicine",
+      "name": "Psychological Medicine",
+      "shortName": "Psych. Medicine",
+      "issn": ["0033-2917", "1469-8978"],
+      "color": "#00838f"
+    },
+    {
+      "id": "health-psychology",
+      "name": "Health Psychology",
+      "shortName": "Health Psych.",
+      "issn": ["0278-6133", "1930-7810"],
+      "color": "#558b2f"
+    },
+    {
+      "id": "applied-psychology",
+      "name": "Journal of Applied Psychology",
+      "shortName": "J. Appl. Psych.",
+      "issn": ["0021-9010", "1939-1854"],
+      "color": "#ad1457"
     }
   ]
 }

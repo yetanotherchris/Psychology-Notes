@@ -1,6 +1,6 @@
 # InstaPsych
 
-A small static site of papers from ten leading psychology journals. The tagline is “The latest papers from psychology journals”. The public site is [https://instapsych.yetanotherchris.dev](https://instapsych.yetanotherchris.dev). That base URL lives in `config/site.json`.
+A small static site of papers from twenty leading psychology journals. The tagline is “The latest papers from psychology journals”. The public site is [https://instapsych.yetanotherchris.dev](https://instapsych.yetanotherchris.dev). That base URL lives in `config/site.json`.
 
 Each paper is a card with three faces. Topic tags stay at the top. The journal and date sit in a footer.
 
@@ -72,7 +72,7 @@ Papers with no abstract are skipped. Editorials, corrections, and retractions ar
 
 ### Add or remove a journal
 
-Edit the `journals` array in `config/journals.json`. Each entry needs an `id`, `name`, `shortName`, and at least one `issn`. `color` is the dot on the card. `perJournal` sets how many papers to keep from the last year, from one to five years ago, and from the highly cited older set.
+Edit the `journals` array in `config/journals.json`. Each entry needs an `id`, `name`, `shortName`, and at least one `issn`. `color` is the dot on the card. `perJournal` sets how many papers to keep from the last year, from one to five years ago, and from the highly cited older set. The last-year and one-to-five-year counts are spread across those windows: each kept paper is the newest one in its own slice. A single newest-first page would fill a busy journal with one recent issue.
 
 ```json
 {
@@ -135,4 +135,4 @@ Journal chips and topic badges filter that same ordered feed, and each change st
 
 ## Journals in the seed
 
-Psychological Bulletin, Psychological Science, Annual Review of Psychology, Journal of Personality and Social Psychology, Trends in Cognitive Sciences, Psychological Review, Nature Human Behaviour, Clinical Psychological Science, Journal of Experimental Psychology: General, and American Psychologist.
+Psychological Bulletin, Psychological Science, Annual Review of Psychology, Journal of Personality and Social Psychology, Trends in Cognitive Sciences, Psychological Review, Nature Human Behaviour, Clinical Psychological Science, Journal of Experimental Psychology: General, American Psychologist, Perspectives on Psychological Science, Psychological Methods, Cognition, Emotion, Developmental Science, Child Development, Journal of Psychopathology and Clinical Science, Psychological Medicine, Health Psychology, and Journal of Applied Psychology.

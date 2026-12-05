@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
-import { bucketOf, orderPapers } from '../src/order.js';
+import { addYears, bucketCutoffs, bucketOf, formatDay, orderPapers, utcDay } from '../src/order.js';
 import { splitSentences } from '../src/summary.js';
 import { openAccessErrors, practiceErrors } from '../src/open-science.js';
 import { studyErrors } from '../src/study.js';
@@ -75,4 +75,21 @@ test('seed dataset covers the journals with plain-English cards', () => {
   const cites = ordered.classic.map((paper) => paper.citedByCount);
   const sorted = cites.slice().sort((a, b) => b - a);
   assert.notDeepEqual(cites, sorted);
+});
+
+test('last-year and one-to-five-year papers are spread across those windows', () => {
+  const cutoffs = bucketCutoffs(data.asOf);
+  const recent = data.papers.filter((paper) => bucketOf(paper.published, data.asOf) === 'recent');
+  const year = data.papers.filter((paper) => bucketOf(paper.published, data.asOf) === 'year');
+  const earlyRecent = formatDay(addYears(utcDay(cutoffs.recentTo), -2));
+  assert.ok(
+    recent.some((paper) => paper.published < earlyRecent),
+    `recent papers start at ${recent.map((paper) => paper.published).sort()[0]}`,
+  );
+  const midYear = formatDay(addYears(utcDay(cutoffs.asOf), 0));
+  const halfway = `${midYear.slice(0, 4)}-06-01`;
+  assert.ok(
+    year.some((paper) => paper.published < halfway && paper.published >= cutoffs.yearFrom),
+    `year papers start at ${year.map((paper) => paper.published).sort()[0]}`,
+  );
 });

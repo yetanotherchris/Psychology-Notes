@@ -113,7 +113,7 @@ export function llmsText(data) {
 
 > ${SITE_TAGLINE}
 
-A static feed of recent psychology papers. Each paper has a plain-language Quick face, a Findings summary, study details taken from the paper, and the original abstract.
+A static feed of recent papers from twenty leading psychology journals. Each paper has a plain-language Quick face, a Findings summary, study details taken from the paper, and the original abstract.
 
 ## Docs
 
