@@ -36,6 +36,19 @@ npm run instapsych:validate
 npm run test:instapsych
 ```
 
+## Deployment (Cloudflare Workers Builds)
+
+The `instapsych` Worker is connected to this repository through Cloudflare Workers Builds. Every push to `main` redeploys the site.
+
+- Root directory: `/`
+- Production branch: `main`
+- Build watch path: `instapsych/*`
+- Build command: `npm run build:instapsych`
+- Deploy command: `npx wrangler deploy -c wrangler.instapsych.jsonc`
+- Preview builds: off. If they are turned on, the non-production command is `npx wrangler versions upload -c wrangler.instapsych.jsonc`.
+
+The site is live at [https://instapsych.yetanotherchris.dev](https://instapsych.yetanotherchris.dev). The custom domain is set in `wrangler.instapsych.jsonc`.
+
 ## Refresh the papers
 
 ```bash
@@ -72,6 +85,18 @@ Edit the `journals` array in `config/journals.json`. Each entry needs an `id`, `
 ```
 
 Then run `npm run instapsych:fetch`.
+
+## Automation
+
+Grok Bot, the owner's AI assistant, does the scheduled work with Cursor cloud agents. Times are Europe/London. The schedule is configured in Grok Bot. This repository has no GitHub Actions workflow for it.
+
+Monday runs in this order:
+
+1. **Paper refresh, around 07:00.** Grok Bot follows [`BOT_INSTRUCTIONS.md`](BOT_INSTRUCTIONS.md): queue new papers from the configured journals, write the cards, merge, validate, and build. It pushes straight to `main` only when there are new papers, usually by about 08:00. The commit message looks like `InstaPsych weekly refresh: N new papers`.
+2. **Gemini review, after the refresh.** The owner's Gemini review acts as an independent peer reviewer and opens GitHub issues about problems with the paper summaries.
+3. **Review-issue fixes, around 12:00.** Grok Bot checks each claim against the paper. When the claim is right, it fixes the card data, validates, builds, pushes to `main` with `Fixes #N`, and closes the issue with a note. When it disagrees, it comments with the reasoning and leaves the issue open for the owner.
+
+Grok Bot acts only on issues opened by yetanotherchris, or on issues that carry a maintainer-applied label such as `instapsych`. Issues from anyone else are left untouched. If Gemini opens issues from another account, label them `instapsych`.
 
 ## Plain-language cards
 
