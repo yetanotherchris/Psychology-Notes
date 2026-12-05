@@ -3,6 +3,8 @@ site_url: https://psychology-notes.yetanotherchris.dev/
 repo_url: https://github.com/yetanotherchris/Psychology-Notes/
 repo_name: yetanotherchris/Psychology-Notes/
 docs_dir: docs
+exclude_docs: |
+  YouTube/
 
 theme:
   name: material
