@@ -2,10 +2,9 @@ import '@fontsource/literata/latin-600.css';
 import '@fontsource/source-sans-3/latin-400.css';
 import '@fontsource/source-sans-3/latin-600.css';
 import './style.css';
-import { dateFacets } from './date.js';
 import { orderPapers } from './order.js';
 import { filterPapers, PAGE_SIZE } from './page.js';
-import { renderDateFacets, renderItems, renderShell } from './render.js';
+import { renderItems, renderShell } from './render.js';
 import { SITE_NAME, siteUrl } from './site.js';
 import { TAGS } from './tags.js';
 import { resolveTheme } from './theme.js';
@@ -50,9 +49,6 @@ let tag = '';
 let openAccess = false;
 let openData = false;
 let preregistered = false;
-let range = '';
-let year = '';
-let month = '';
 let query = '';
 let searchTimer = 0;
 let shown = 0;
@@ -62,9 +58,7 @@ let cacheKey = '';
 let cached = [];
 let journalsById = new Map();
 
-const RANGE_IDS = new Set(['week', 'month', '3m', 'year']);
-
-function criteria(extra = {}) {
+function criteria() {
   return {
     journalId: journal,
     tag,
@@ -72,15 +66,13 @@ function criteria(extra = {}) {
     openData,
     preregistered,
     query,
-    asOf: todayString(),
-    ...extra,
   };
 }
 
 function ordered() {
-  const key = `${journal}|${tag}|${openAccess}|${openData}|${preregistered}|${range}|${year}|${month}|${query}|${data.shuffleSeed}|${todayString()}`;
+  const key = `${journal}|${tag}|${openAccess}|${openData}|${preregistered}|${query}|${data.shuffleSeed}|${todayString()}`;
   if (key === cacheKey) return cached;
-  const filtered = filterPapers(data.papers, criteria({ range, year, month }));
+  const filtered = filterPapers(data.papers, criteria());
   cached = orderPapers(filtered, { asOf: todayString(), seed: data.shuffleSeed }).ordered;
   cacheKey = key;
   return cached;
@@ -94,11 +86,6 @@ function writeUrl() {
   if (openData) params.set('data', '1');
   if (preregistered) params.set('prereg', '1');
   if (query) params.set('q', query);
-  if (range) params.set('range', range);
-  else if (year) {
-    params.set('year', year);
-    if (month) params.set('month', String(month));
-  }
   const search = params.toString();
   const next = `${location.pathname}${search ? `?${search}` : ''}${location.hash}`;
   history.replaceState(null, '', next);
@@ -122,12 +109,9 @@ function syncChips() {
     button.setAttribute('aria-pressed', String(on));
   });
   const scienceCount = (openAccess ? 1 : 0) + (openData ? 1 : 0) + (preregistered ? 1 : 0);
-  const dateCount = (range ? 1 : 0) + (year ? 1 : 0) + (month ? 1 : 0);
   setSectionCount('journals', journal ? 1 : 0);
-  setSectionCount('date', dateCount);
   setSectionCount('topics', tag ? 1 : 0);
   setSectionCount('science', scienceCount);
-  paintDates();
   const searchCount = document.querySelector('#search-count');
   const clear = document.querySelector('#search-clear');
   if (clear) clear.hidden = !query;
@@ -136,7 +120,7 @@ function syncChips() {
     const total = ordered().length;
     searchCount.textContent = `${total} ${total === 1 ? 'result' : 'results'}`;
   }
-  const count = (journal ? 1 : 0) + (tag ? 1 : 0) + scienceCount + dateCount + (query ? 1 : 0);
+  const count = (journal ? 1 : 0) + (tag ? 1 : 0) + scienceCount + (query ? 1 : 0);
   const badge = document.querySelector('#filter-count');
   if (badge) {
     badge.hidden = count === 0;
@@ -152,7 +136,7 @@ function syncChips() {
 }
 
 const SECTION_KEY = 'pp-filter-sections';
-const FILTER_SECTIONS = ['journals', 'date', 'topics', 'science'];
+const FILTER_SECTIONS = ['journals', 'topics', 'science'];
 
 function readSections() {
   const closed = Object.fromEntries(FILTER_SECTIONS.map((id) => [id, false]));
@@ -243,20 +227,6 @@ function closeOverlay() {
   if (wideQuery.matches) return;
   if (document.querySelector('#feed-root')?.dataset.drawer !== 'open') return;
   setDrawer(false, { restoreFocus: true });
-}
-
-function paintDates() {
-  const facets = dateFacets(filterPapers(data.papers, criteria()), todayString());
-  const html = renderDateFacets({ ...facets, range, year, month });
-  const ranges = document.querySelector('#date-ranges');
-  const years = document.querySelector('#date-years');
-  const months = document.querySelector('#date-months');
-  if (ranges) ranges.innerHTML = html.rangeHtml;
-  if (years) years.innerHTML = html.yearHtml;
-  if (months) {
-    months.innerHTML = html.monthHtml;
-    months.hidden = !html.showMonths;
-  }
 }
 
 function focusableIn(drawer) {
@@ -363,42 +333,6 @@ function selectPractice(name) {
   closeOverlay();
 }
 
-function selectRange(value) {
-  if (range === value) range = '';
-  else {
-    range = value;
-    year = '';
-    month = '';
-  }
-  writeUrl();
-  resetFeed();
-  closeOverlay();
-}
-
-function selectYear(value) {
-  const next = String(value);
-  if (year === next) {
-    year = '';
-    month = '';
-  } else {
-    year = next;
-    month = '';
-    range = '';
-  }
-  writeUrl();
-  resetFeed();
-  closeOverlay();
-}
-
-function selectMonth(value) {
-  const next = String(Number(value));
-  month = month === next ? '' : next;
-  range = '';
-  writeUrl();
-  resetFeed();
-  closeOverlay();
-}
-
 function applyQuery(value) {
   query = String(value || '').trim();
   writeUrl();
@@ -429,9 +363,6 @@ function revealPermalink() {
     openAccess = false;
     openData = false;
     preregistered = false;
-    range = '';
-    year = '';
-    month = '';
     query = '';
     const search = document.querySelector('#search');
     if (search) search.value = '';
@@ -476,21 +407,6 @@ function bind(root) {
     const sectionToggle = event.target.closest('[data-section-toggle]');
     if (sectionToggle) {
       toggleSection(sectionToggle.dataset.sectionToggle || '');
-      return;
-    }
-    const rangeButton = event.target.closest('[data-range]');
-    if (rangeButton) {
-      selectRange(rangeButton.dataset.range || '');
-      return;
-    }
-    const yearButton = event.target.closest('[data-year]');
-    if (yearButton) {
-      selectYear(yearButton.dataset.year || '');
-      return;
-    }
-    const monthButton = event.target.closest('[data-month]');
-    if (monthButton) {
-      selectMonth(monthButton.dataset.month || '');
       return;
     }
     const practiceButton = event.target.closest('[data-practice]');
@@ -602,14 +518,6 @@ async function start() {
   openAccess = params.get('oa') === '1';
   openData = params.get('data') === '1';
   preregistered = params.get('prereg') === '1';
-  const requestedRange = params.get('range') || '';
-  const requestedYear = params.get('year') || '';
-  const requestedMonth = Number(params.get('month') || '');
-  if (RANGE_IDS.has(requestedRange)) range = requestedRange;
-  else if (/^\d{4}$/.test(requestedYear)) {
-    year = requestedYear;
-    if (requestedMonth >= 1 && requestedMonth <= 12) month = String(requestedMonth);
-  }
   query = (params.get('q') || '').trim();
   const search = document.querySelector('#search');
   if (search) search.value = query;

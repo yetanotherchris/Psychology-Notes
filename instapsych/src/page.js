@@ -1,4 +1,3 @@
-import { matchesDate } from './date.js';
 import { matchesQuery } from './search.js';
 
 /** How many cards mount at once. The next batch is the same size. */
@@ -11,10 +10,6 @@ export function filterPapers(papers, {
   openData = false,
   preregistered = false,
   query = '',
-  range = '',
-  year = '',
-  month = '',
-  asOf = '',
 } = {}) {
   return papers.filter((paper) => {
     if (journalId && paper.journalId !== journalId) return false;
@@ -23,7 +18,6 @@ export function filterPapers(papers, {
     if (openData && !paper.openPractices?.openData) return false;
     if (preregistered && !paper.openPractices?.preregistered) return false;
     if (!matchesQuery(paper, query)) return false;
-    if (!matchesDate(paper, { range, year, month, asOf })) return false;
     return true;
   });
 }

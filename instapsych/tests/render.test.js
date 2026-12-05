@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { renderCard, renderDateFacets, renderShell } from '../src/render.js';
+import { renderCard, renderShell } from '../src/render.js';
 
 const paper = {
   id: 'W1',
@@ -134,30 +134,20 @@ test('journal and topic filters live in a drawer beside a wide feed', () => {
   assert.match(html, /class="site-title[^"]*"[^>]*>InstaPsych</);
   assert.match(html, /id="search"/);
   assert.match(html, /id="search-clear"/);
-  assert.match(html, /data-section-toggle="date"[^>]*aria-expanded="false"/);
-  assert.match(html, /By year/);
-  assert.match(html, /id="date-ranges"/);
-  assert.match(html, /id="date-months"/);
   assert.match(drawer, /Open science/);
   assert.match(drawer, /data-practice="access"/);
   assert.match(drawer, /data-practice="prereg"/);
-  const dates = renderDateFacets({
-    ranges: { week: 2, month: 4, '3m': 9, year: 20 },
-    years: [{ year: 2026, count: 12, months: [{ month: 12, label: 'Dec', count: 5 }, { month: 11, label: 'Nov', count: 7 }] }],
-    year: '2026',
-    month: '12',
-  });
-  assert.match(dates.rangeHtml, /data-range="week"[^>]*>Past week \(2\)/);
-  assert.match(dates.yearHtml, /data-year="2026"[^>]*aria-pressed="true"[^>]*>2026 \(12\)/);
-  assert.match(dates.monthHtml, /data-month="12"[^>]*aria-pressed="true"[^>]*>Dec \(5\)/);
-  assert.match(dates.monthHtml, /Nov \(7\)/);
-  assert.equal(dates.showMonths, true);
-  const ranged = renderDateFacets({
-    ranges: { week: 1, month: 1, '3m': 1, year: 1 },
-    years: [{ year: 2026, count: 3, months: [{ month: 12, label: 'Dec', count: 3 }] }],
-    range: 'week',
-    year: '2026',
-  });
-  assert.match(ranged.rangeHtml, /data-range="week"[^>]*aria-pressed="true"/);
-  assert.equal(ranged.showMonths, false);
+  const journalsAt = drawer.indexOf('>Journals<');
+  const aboutAt = drawer.indexOf('>About<');
+  const topicsAt = drawer.indexOf('>Topics<');
+  assert.ok(journalsAt > 0 && journalsAt < aboutAt && aboutAt < topicsAt);
+  assert.match(drawer, /id="about-title"/);
+  assert.match(drawer, /InstaPsych is plain-language summaries of recent and highly cited psychology papers from leading journals\. It is refreshed weekly\./);
+  assert.match(drawer, /class="about-link[^"]*"[^>]*href="https:\/\/github\.com\/yetanotherchris\/Psychology-Notes\/blob\/main\/instapsych\/README\.md"[^>]*target="_blank"[^>]*rel="noopener"[^>]*>Github</);
+  assert.doesNotMatch(html, /data-section-toggle="date"/);
+  assert.doesNotMatch(html, /By year/);
+  assert.doesNotMatch(html, /id="date-ranges"/);
+  assert.doesNotMatch(html, /id="date-months"/);
+  assert.doesNotMatch(html, /data-range=/);
+  assert.doesNotMatch(html, /Past week/);
 });

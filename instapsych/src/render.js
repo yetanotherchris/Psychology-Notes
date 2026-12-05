@@ -1,4 +1,3 @@
-import { DATE_RANGES } from './date.js';
 import { bucketOf } from './order.js';
 import { SITE_NAME, siteUrl } from './site.js';
 import { studyChipParts } from './study.js';
@@ -197,24 +196,17 @@ export function renderItems(all, start, slice, journalsById, asOf) {
   return html;
 }
 
-export function renderDateFacets({ ranges = {}, years = [], range = '', year = '', month = '' } = {}) {
-  const rangeHtml = DATE_RANGES.map((item) => {
-    const count = ranges[item.id] || 0;
-    const pressed = range === item.id;
-    return `<button type="button" data-range="${item.id}" class="${CHIP}" aria-pressed="${pressed}">${item.label} (${count})</button>`;
-  }).join('');
-  const yearHtml = years.map((item) => {
-    const pressed = !range && String(year) === String(item.year);
-    return `<button type="button" data-year="${item.year}" class="${CHIP}" aria-pressed="${pressed}">${item.year} (${item.count})</button>`;
-  }).join('');
-  const selected = !range && years.find((item) => String(item.year) === String(year));
-  const monthHtml = selected
-    ? selected.months.map((item) => {
-      const pressed = String(month) === String(item.month);
-      return `<button type="button" data-month="${item.month}" class="${CHIP}" aria-pressed="${pressed}">${escapeHtml(item.label)} (${item.count})</button>`;
-    }).join('')
-    : '';
-  return { rangeHtml, yearHtml, monthHtml, showMonths: Boolean(monthHtml) };
+const ABOUT_COPY = 'InstaPsych is plain-language summaries of recent and highly cited psychology papers from leading journals. It is refreshed weekly.';
+const ABOUT_HREF = 'https://github.com/yetanotherchris/Psychology-Notes/blob/main/instapsych/README.md';
+
+function aboutSection() {
+  return `<section class="about-section border-b border-zinc-200 py-3 dark:border-zinc-800" aria-labelledby="about-title">
+    <h2 id="about-title" class="text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500 dark:text-zinc-400">About</h2>
+    <p class="about-copy mt-2 text-sm leading-relaxed text-pretty text-zinc-600 dark:text-zinc-300">${escapeHtml(ABOUT_COPY)}</p>
+    <p class="mt-2">
+      <a class="about-link inline-flex text-sm font-semibold text-zinc-800 underline decoration-zinc-300 underline-offset-2 hover:decoration-zinc-800 dark:text-zinc-100 dark:decoration-zinc-600 dark:hover:decoration-zinc-100" href="${ABOUT_HREF}" target="_blank" rel="noopener">Github</a>
+    </p>
+  </section>`;
 }
 
 function filterSection(id, label, body) {
@@ -279,7 +271,7 @@ export function renderShell({ journals, tags }) {
           <p id="search-count" class="mt-1 text-xs text-zinc-500 dark:text-zinc-400" hidden></p>
         </div>
         ${filterSection('journals', 'Journals', journalChips)}
-        ${filterSection('date', 'Date', '<div id="date-ranges" class="flex flex-wrap gap-2"></div><p class="mb-2 mt-3 w-full text-xs font-semibold uppercase tracking-[0.14em] text-zinc-400">By year</p><div id="date-years" class="flex flex-wrap gap-2"></div><div id="date-months" class="mt-2 flex w-full flex-wrap gap-2" hidden></div>')}
+        ${aboutSection()}
         ${filterSection('topics', 'Topics', tagChips)}
         ${filterSection('science', 'Open science', [
           `<button type="button" data-practice="access" class="${CHIP}" aria-pressed="false">Open access</button>`,
