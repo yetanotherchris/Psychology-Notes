@@ -1,4 +1,3 @@
-import { DATE_RANGES } from './date.js';
 import { bucketOf } from './order.js';
 import { SITE_NAME, siteUrl } from './site.js';
 import { studyChipParts } from './study.js';
@@ -197,29 +196,23 @@ export function renderItems(all, start, slice, journalsById, asOf) {
   return html;
 }
 
-export function renderDateFacets({ ranges = {}, years = [], range = '', year = '', month = '' } = {}) {
-  const rangeHtml = DATE_RANGES.map((item) => {
-    const count = ranges[item.id] || 0;
-    const pressed = range === item.id;
-    return `<button type="button" data-range="${item.id}" class="${CHIP}" aria-pressed="${pressed}">${item.label} (${count})</button>`;
-  }).join('');
-  const yearHtml = years.map((item) => {
-    const pressed = !range && String(year) === String(item.year);
-    return `<button type="button" data-year="${item.year}" class="${CHIP}" aria-pressed="${pressed}">${item.year} (${item.count})</button>`;
-  }).join('');
-  const selected = !range && years.find((item) => String(item.year) === String(year));
-  const monthHtml = selected
-    ? selected.months.map((item) => {
-      const pressed = String(month) === String(item.month);
-      return `<button type="button" data-month="${item.month}" class="${CHIP}" aria-pressed="${pressed}">${escapeHtml(item.label)} (${item.count})</button>`;
-    }).join('')
-    : '';
-  return { rangeHtml, yearHtml, monthHtml, showMonths: Boolean(monthHtml) };
+const ABOUT_COPY = 'InstaPsych is plain-language summaries of recent and highly cited psychology papers from leading journals. It is refreshed weekly.';
+const ABOUT_HREF = 'https://github.com/yetanotherchris/Psychology-Notes/blob/main/instapsych/README.md';
+
+function aboutSection() {
+  const body = `<div class="w-full">
+      <p class="about-copy text-sm leading-relaxed text-pretty text-zinc-600 dark:text-zinc-300">${escapeHtml(ABOUT_COPY)}</p>
+      <p class="mt-2">
+        <a class="about-link inline-flex text-sm font-semibold text-zinc-800 underline decoration-zinc-300 underline-offset-2 hover:decoration-zinc-800 dark:text-zinc-100 dark:decoration-zinc-600 dark:hover:decoration-zinc-100" href="${ABOUT_HREF}" target="_blank" rel="noopener">Github</a>
+      </p>
+    </div>`;
+  return filterSection('about', 'About', body);
 }
 
 function filterSection(id, label, body) {
+  const title = id === 'about' ? ' id="about-title"' : '';
   return `<section class="filter-section border-b border-zinc-200 last:border-b-0 dark:border-zinc-800">
-    <button type="button" class="section-toggle flex w-full items-center gap-2 py-2.5 text-left text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500 dark:text-zinc-400" data-section-toggle="${id}" aria-expanded="false" aria-controls="section-${id}">
+    <button type="button"${title} class="section-toggle flex w-full items-center gap-2 py-2.5 text-left text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500 dark:text-zinc-400" data-section-toggle="${id}" aria-expanded="false" aria-controls="section-${id}">
       <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5 6 7.5 9 4.5"></path></svg>
       <span>${label}</span>
       <span class="section-count ml-auto min-w-5 rounded-full bg-zinc-900 px-1.5 py-0.5 text-center text-[11px] font-semibold normal-case tracking-normal text-white dark:bg-zinc-100 dark:text-zinc-900" data-section-count="${id}" hidden>0</span>
@@ -279,13 +272,13 @@ export function renderShell({ journals, tags }) {
           <p id="search-count" class="mt-1 text-xs text-zinc-500 dark:text-zinc-400" hidden></p>
         </div>
         ${filterSection('journals', 'Journals', journalChips)}
-        ${filterSection('date', 'Date', '<div id="date-ranges" class="flex flex-wrap gap-2"></div><p class="mb-2 mt-3 w-full text-xs font-semibold uppercase tracking-[0.14em] text-zinc-400">By year</p><div id="date-years" class="flex flex-wrap gap-2"></div><div id="date-months" class="mt-2 flex w-full flex-wrap gap-2" hidden></div>')}
         ${filterSection('topics', 'Topics', tagChips)}
         ${filterSection('science', 'Open science', [
           `<button type="button" data-practice="access" class="${CHIP}" aria-pressed="false">Open access</button>`,
           `<button type="button" data-practice="data" class="${CHIP}" aria-pressed="false">Open data</button>`,
           `<button type="button" data-practice="prereg" class="${CHIP}" aria-pressed="false">Preregistered</button>`,
         ].join(''))}
+        ${aboutSection()}
       </aside>
       <div id="feed-column" class="min-w-0 flex-1 px-4 pt-4 pb-16">
         <div class="mx-auto w-full max-w-[580px]">

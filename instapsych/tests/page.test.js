@@ -33,3 +33,16 @@ test('a filter restarts the page and keeps year, recent, then classic order', ()
   assert.equal(nextShown(PAGE_SIZE, ordered.ordered.length), Math.min(PAGE_SIZE * 2, ordered.ordered.length));
   assert.equal(nextShown(ordered.ordered.length, ordered.ordered.length), ordered.ordered.length);
 });
+
+test('old date filter fields are ignored', () => {
+  const all = filterPapers(data.papers, {});
+  const dated = filterPapers(data.papers, {
+    range: 'week',
+    year: '1990',
+    month: '1',
+    asOf: data.asOf,
+  });
+  assert.equal(dated.length, all.length);
+  assert.equal(dated[0]?.slug, all[0]?.slug);
+  assert.equal(dated.at(-1)?.slug, all.at(-1)?.slug);
+});
