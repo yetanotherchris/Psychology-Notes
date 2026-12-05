@@ -136,7 +136,7 @@ function syncChips() {
 }
 
 const SECTION_KEY = 'pp-filter-sections';
-const FILTER_SECTIONS = ['journals', 'topics', 'science'];
+const FILTER_SECTIONS = ['journals', 'topics', 'science', 'about'];
 
 function readSections() {
   const closed = Object.fromEntries(FILTER_SECTIONS.map((id) => [id, false]));

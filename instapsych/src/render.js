@@ -200,18 +200,19 @@ const ABOUT_COPY = 'InstaPsych is plain-language summaries of recent and highly 
 const ABOUT_HREF = 'https://github.com/yetanotherchris/Psychology-Notes/blob/main/instapsych/README.md';
 
 function aboutSection() {
-  return `<section class="about-section border-b border-zinc-200 py-3 dark:border-zinc-800" aria-labelledby="about-title">
-    <h2 id="about-title" class="text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500 dark:text-zinc-400">About</h2>
-    <p class="about-copy mt-2 text-sm leading-relaxed text-pretty text-zinc-600 dark:text-zinc-300">${escapeHtml(ABOUT_COPY)}</p>
-    <p class="mt-2">
-      <a class="about-link inline-flex text-sm font-semibold text-zinc-800 underline decoration-zinc-300 underline-offset-2 hover:decoration-zinc-800 dark:text-zinc-100 dark:decoration-zinc-600 dark:hover:decoration-zinc-100" href="${ABOUT_HREF}" target="_blank" rel="noopener">Github</a>
-    </p>
-  </section>`;
+  const body = `<div class="w-full">
+      <p class="about-copy text-sm leading-relaxed text-pretty text-zinc-600 dark:text-zinc-300">${escapeHtml(ABOUT_COPY)}</p>
+      <p class="mt-2">
+        <a class="about-link inline-flex text-sm font-semibold text-zinc-800 underline decoration-zinc-300 underline-offset-2 hover:decoration-zinc-800 dark:text-zinc-100 dark:decoration-zinc-600 dark:hover:decoration-zinc-100" href="${ABOUT_HREF}" target="_blank" rel="noopener">Github</a>
+      </p>
+    </div>`;
+  return filterSection('about', 'About', body);
 }
 
 function filterSection(id, label, body) {
+  const title = id === 'about' ? ' id="about-title"' : '';
   return `<section class="filter-section border-b border-zinc-200 last:border-b-0 dark:border-zinc-800">
-    <button type="button" class="section-toggle flex w-full items-center gap-2 py-2.5 text-left text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500 dark:text-zinc-400" data-section-toggle="${id}" aria-expanded="false" aria-controls="section-${id}">
+    <button type="button"${title} class="section-toggle flex w-full items-center gap-2 py-2.5 text-left text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500 dark:text-zinc-400" data-section-toggle="${id}" aria-expanded="false" aria-controls="section-${id}">
       <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5 6 7.5 9 4.5"></path></svg>
       <span>${label}</span>
       <span class="section-count ml-auto min-w-5 rounded-full bg-zinc-900 px-1.5 py-0.5 text-center text-[11px] font-semibold normal-case tracking-normal text-white dark:bg-zinc-100 dark:text-zinc-900" data-section-count="${id}" hidden>0</span>
@@ -271,13 +272,13 @@ export function renderShell({ journals, tags }) {
           <p id="search-count" class="mt-1 text-xs text-zinc-500 dark:text-zinc-400" hidden></p>
         </div>
         ${filterSection('journals', 'Journals', journalChips)}
-        ${aboutSection()}
         ${filterSection('topics', 'Topics', tagChips)}
         ${filterSection('science', 'Open science', [
           `<button type="button" data-practice="access" class="${CHIP}" aria-pressed="false">Open access</button>`,
           `<button type="button" data-practice="data" class="${CHIP}" aria-pressed="false">Open data</button>`,
           `<button type="button" data-practice="prereg" class="${CHIP}" aria-pressed="false">Preregistered</button>`,
         ].join(''))}
+        ${aboutSection()}
       </aside>
       <div id="feed-column" class="min-w-0 flex-1 px-4 pt-4 pb-16">
         <div class="mx-auto w-full max-w-[580px]">
