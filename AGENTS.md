@@ -158,3 +158,14 @@ The sitemap URL is referenced in robots.txt.
 - Questionnaires are based on SurveyJS and contain educational-use-only psychological assessments
 - nginx.conf includes cache headers for static assets
 - `llm-consensus-answers/*.html` files are committed to git (not gitignored)
+
+## InstaPsych
+
+InstaPsych is a second static site in this repo, not part of the notes build. Do not change `wrangler.jsonc`, `src/worker.mjs`, or `scripts/build.mjs` when working on it.
+
+- Source, tests, seed data, and `BOT_INSTRUCTIONS.md` are in `instapsych/`.
+- Public URL: `https://instapsych.yetanotherchris.dev` (`instapsych/config/site.json`).
+- `npm run dev:instapsych` serves the Vite app. `npm run build:instapsych` writes `instapsych/dist` (gitignored), including `_headers` so `*.md` is `text/markdown; charset=utf-8`.
+- `npm run deploy:instapsych` runs `wrangler deploy -c wrangler.instapsych.jsonc`.
+- The Worker entry is `src/instapsych.mjs`, a passthrough `env.ASSETS.fetch` in the same style as `src/worker.mjs`.
+- Feed refresh commands, from the repo root: `instapsych:queue`, `instapsych:merge`, `instapsych:validate`, `instapsych:fetch`. Follow `instapsych/BOT_INSTRUCTIONS.md`.

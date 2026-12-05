@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+data/raw-works.json
+data/batches/
+data/rewrites/
+data/pending/
+.DS_Store

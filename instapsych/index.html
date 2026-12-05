@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>InstaPsych</title>
+    <meta
+      name="description"
+      content="The latest papers from psychology journals, each with a plain-language finding and a link to the paper."
+    />
+    <meta property="og:title" content="InstaPsych" />
+    <meta property="og:description" content="The latest papers from psychology journals" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://instapsych.yetanotherchris.dev/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="InstaPsych" />
+    <meta name="twitter:description" content="The latest papers from psychology journals" />
+    <link rel="canonical" href="https://instapsych.yetanotherchris.dev/" />
+    <link rel="alternate" type="text/markdown" href="https://instapsych.yetanotherchris.dev/index.md" id="markdown-alternate" />
+    <meta name="pp-site" content="https://instapsych.yetanotherchris.dev" />
+    <meta name="theme-color" content="#09090b" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script>
+      try {
+        const explicit = localStorage.getItem('pp-theme-explicit') === '1';
+        const stored = localStorage.getItem('pp-theme') || '';
+        const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const theme = explicit && (stored === 'light' || stored === 'dark')
+          ? stored
+          : (systemDark ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+        const meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.content = theme === 'dark' ? '#09090b' : '#fafafa';
+      } catch (error) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app">
+      <p class="mx-auto max-w-xl px-4 py-16 text-zinc-500">Loading papers…</p>
+    </div>
+    <noscript>InstaPsych needs JavaScript to load the paper feed.</noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

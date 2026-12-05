@@ -1,0 +1,153 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme {
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Literata", ui-serif, Georgia, serif;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fafafa;
+  color: #18181b;
+  font-family: var(--font-sans);
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] body {
+  background: #09090b;
+  color: #fafafa;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+}
+
+/* Literata descenders sit below a tight line box. Keep the title fully visible. */
+.site-title {
+  overflow: visible;
+  line-height: 1.45;
+  padding-bottom: 0.06em;
+}
+
+.section-toggle .chevron {
+  width: 0.75rem;
+  height: 0.75rem;
+  flex: none;
+  transform: rotate(-90deg);
+  transition: transform 160ms ease;
+}
+
+.section-toggle[aria-expanded="true"] .chevron {
+  transform: rotate(0deg);
+}
+
+/* The track is three panels wide. Each face is one third of the track,
+   so one step is translateX(-33.333%). */
+.track {
+  display: flex;
+  width: 300%;
+  transition: transform 220ms ease;
+}
+
+.panel {
+  width: 33.333333%;
+  flex: none;
+}
+
+/* The hidden face does not stretch the card to the longer abstract. */
+.panel[aria-hidden="true"] {
+  height: 0;
+  margin: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+
+.track[data-panel="1"] {
+  transform: translateX(-33.333333%);
+}
+
+.track[data-panel="2"] {
+  transform: translateX(-66.666666%);
+}
+
+.filters-backdrop {
+  position: fixed;
+  z-index: 40;
+  inset: 0;
+  background: rgb(0 0 0 / 0.55);
+}
+
+.filters-drawer {
+  position: fixed;
+  z-index: 50;
+  inset: 0 auto 0 0;
+  width: min(20rem, 88vw);
+  padding: 1rem 1rem 2rem;
+  overflow-y: auto;
+  background: #fafafa;
+  border-right: 1px solid #e4e4e7;
+  transform: translateX(-105%);
+  transition: transform 200ms ease;
+}
+
+html[data-theme="dark"] .filters-drawer {
+  background: #09090b;
+  border-right-color: #27272a;
+}
+
+#feed-root[data-drawer="open"] .filters-drawer {
+  transform: translateX(0);
+}
+
+@media (min-width: 1280px) {
+  .filters-backdrop {
+    display: none !important;
+  }
+
+  .filters-drawer {
+    position: sticky;
+    z-index: 10;
+    top: 5.5rem;
+    height: calc(100dvh - 5.5rem);
+    width: 16.5rem;
+    flex: none;
+    transform: none;
+    transition: width 200ms ease, padding 200ms ease;
+  }
+
+  #feed-root[data-drawer="closed"] .filters-drawer {
+    width: 0;
+    padding-left: 0;
+    padding-right: 0;
+    overflow: hidden;
+    border-right-width: 0;
+  }
+
+  /* The title starts on the drawer's right border, which is also the
+     main column's left edge. The Filters button stays above the drawer. */
+  #feed-root[data-drawer="open"] #site-header {
+    gap: 0;
+    padding-left: 0;
+  }
+
+  #feed-root[data-drawer="open"] .header-filters {
+    width: 16.5rem;
+    padding-left: 1rem;
+  }
+
+  #feed-root[data-drawer="open"] .header-main {
+    padding-left: 0;
+  }
+}

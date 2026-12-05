@@ -1,0 +1,79 @@
+{
+  "perJournal": {
+    "lastYear": 6,
+    "oneToFiveYears": 6,
+    "older": 4
+  },
+  "journals": [
+    {
+      "id": "psychological-bulletin",
+      "name": "Psychological Bulletin",
+      "shortName": "Psych. Bulletin",
+      "issn": ["0033-2909", "1939-1455"],
+      "color": "#d08948"
+    },
+    {
+      "id": "psychological-science",
+      "name": "Psychological Science",
+      "shortName": "Psych. Science",
+      "issn": ["0956-7976", "1467-9280"],
+      "color": "#6d9478"
+    },
+    {
+      "id": "annual-review-psychology",
+      "name": "Annual Review of Psychology",
+      "shortName": "Ann. Review",
+      "issn": ["0066-4308", "1545-2085"],
+      "color": "#c46b6b"
+    },
+    {
+      "id": "jpsp",
+      "name": "Journal of Personality and Social Psychology",
+      "shortName": "JPSP",
+      "issn": ["0022-3514", "1939-1315"],
+      "color": "#6f86c4"
+    },
+    {
+      "id": "trends-cognitive-sciences",
+      "name": "Trends in Cognitive Sciences",
+      "shortName": "Trends Cog. Sci.",
+      "issn": ["1364-6613", "1879-307X"],
+      "color": "#c47aae"
+    },
+    {
+      "id": "psychological-review",
+      "name": "Psychological Review",
+      "shortName": "Psych. Review",
+      "issn": ["0033-295X", "1939-1471"],
+      "color": "#b9a15a"
+    },
+    {
+      "id": "nature-human-behaviour",
+      "name": "Nature Human Behaviour",
+      "shortName": "Nat. Hum. Behav.",
+      "issn": ["2397-3374"],
+      "color": "#5aa8a0"
+    },
+    {
+      "id": "clinical-psychological-science",
+      "name": "Clinical Psychological Science",
+      "shortName": "Clinical Psych. Sci.",
+      "issn": ["2167-7026", "2167-7034"],
+      "color": "#8d7cc4"
+    },
+    {
+      "id": "jep-general",
+      "name": "Journal of Experimental Psychology: General",
+      "shortName": "JEP: General",
+      "issn": ["0096-3445", "1939-2222"],
+      "color": "#d08a62"
+    },
+    {
+      "id": "american-psychologist",
+      "name": "American Psychologist",
+      "shortName": "Amer. Psychologist",
+      "issn": ["0003-066X", "1935-990X"],
+      "color": "#7ea36a"
+    }
+  ]
+}

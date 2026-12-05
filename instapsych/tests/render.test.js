@@ -1,0 +1,163 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { renderCard, renderDateFacets, renderShell } from '../src/render.js';
+
+const paper = {
+  id: 'W1',
+  headline: 'Anxiety drops after people partner up',
+  plainSummary: 'People felt less anxious once they were in a relationship. Anxiety rose again after a breakup.',
+  bullets: ['Couples were followed for two years.', 'Anxiety fell after pairing up.', 'It rose again after a breakup.'],
+  quickSummary: 'Starting a relationship eased anxiety. Ending one brought it back.',
+  quickPoints: ['Anxiety fell after pairing up', 'It rose again after a breakup', 'Couples were followed two years'],
+  tags: ['attachment', 'emotion'],
+  title: 'Of break-ups and new beginnings.',
+  abstract: 'Full abstract text here about attachment dynamics over time in a long study of couples.',
+  authors: ['Alex Example', 'Sam Rivera'],
+  journal: 'Journal of Personality and Social Psychology',
+  journalId: 'jpsp',
+  published: '2026-12-03',
+  url: 'https://doi.org/10.1000/example',
+  doi: '10.1000/example',
+  citedByCount: 4,
+  slug: 'anxiety-drops',
+  openAccess: { isOa: true, status: 'green', freeUrl: 'https://example.org/free.pdf', source: 'openalex' },
+  openPractices: {
+    preregistered: { evidence: 'The study was preregistered.', url: null, source: 'abstract' },
+  },
+  studyDetails: {
+    approach: { value: 'quantitative', label: 'Quantitative', source: 'abstract', evidence: 'experiment' },
+    participants: { n: 1717, k: null, label: 'N=1,717', source: 'abstract', evidence: 'N=1,717' },
+    design: { value: 'longitudinal', label: 'Longitudinal', source: 'abstract', evidence: 'longitudinal' },
+    effectSize: { type: null, value: null, label: 'Not reported', source: 'not reported', evidence: '' },
+    significance: { label: 'Not reported', source: 'not reported', evidence: '' },
+  },
+};
+
+test('Quick is the first face, Findings keeps the longer card, and Abstract has the real title', () => {
+  const html = renderCard(paper, { shortName: 'JPSP', color: '#6f86c4' });
+  const quickAt = html.indexOf('data-face="quick"');
+  const findingsAt = html.indexOf('data-face="findings"');
+  const paperAt = html.indexOf('data-face="paper"');
+  assert.ok(quickAt > 0 && quickAt < findingsAt && findingsAt < paperAt);
+  assert.match(html, /data-go="0"[^>]*>Quick</);
+  assert.match(html, /aria-pressed="true"[^>]*>Quick</);
+  const quick = html.slice(quickAt, findingsAt);
+  const findings = html.slice(findingsAt, paperAt);
+  const footerAt = html.indexOf('<footer');
+  const paperFace = html.slice(paperAt, footerAt);
+  const footer = html.slice(footerAt);
+  const header = html.slice(0, html.indexOf('role="tablist"'));
+
+  assert.match(quick, /class="quick-title[^"]*"[^>]*>Anxiety drops after people partner up</);
+  assert.match(quick, /class="quick-summary[^"]*"[^>]*>Starting a relationship eased anxiety/);
+  assert.match(quick, /Anxiety fell after pairing up/);
+  assert.doesNotMatch(quick, /People felt less anxious once they were in a relationship/);
+
+  assert.match(findings, /class="findings-title[^"]*"[^>]*>Anxiety drops after people partner up</);
+  assert.match(findings, /People felt less anxious once they were in a relationship/);
+  assert.doesNotMatch(findings, /Of break-ups and new beginnings/);
+  assert.doesNotMatch(findings, /Full abstract text here/);
+  assert.match(header, /class="card-date[^"]*"[^>]*>3 Dec 2026/);
+  const tagsAt = header.indexOf('data-tag=');
+  const dateAt = header.indexOf('card-date');
+  assert.ok(dateAt > 0 && dateAt < tagsAt);
+  assert.match(header, /title="Green open access"/);
+  assert.match(header, /Open access/);
+  assert.match(header, /Preregistered/);
+  const row = header.slice(header.indexOf('flex flex-wrap'));
+  assert.ok(row.indexOf('data-tag=') < row.indexOf('oa-badge'));
+  assert.ok(row.indexOf('oa-badge') < row.indexOf('practice-badge'));
+  assert.match(header, /data-tag="attachment"[^>]*rounded-full[^>]*cursor-pointer/);
+  assert.match(header, /data-practice="access"/);
+  assert.match(header, /data-practice="prereg"/);
+  assert.match(html, /data-go="0"[^>]*bg-transparent/);
+  assert.match(html, /data-go="0"[^>]*aria-pressed:bg-zinc-500/);
+  assert.match(html, /data-go="0"[^>]*aria-pressed:text-white/);
+  assert.match(html, /data-go="0"[^>]*rounded-md/);
+  assert.doesNotMatch(html.match(/data-go="0"[^>]*/)[0], /bg-zinc-900/);
+  assert.doesNotMatch(html, /data-step/);
+  assert.doesNotMatch(html, /Previous panel/);
+  assert.doesNotMatch(html, /Next panel/);
+  assert.match(quick, /study-chips/);
+  assert.match(quick, /<\/span> <span[^>]*class="[^"]*max-w-full/);
+  assert.match(quick, />Quantitative</);
+  assert.match(quick, />1,717 participants</);
+  assert.doesNotMatch(quick, />Quant</);
+  assert.doesNotMatch(quick, /N=1,717/);
+  assert.match(findings, /Study details/);
+  assert.match(findings, /Not reported/);
+  assert.match(footer, /journal-badge/);
+  assert.match(footer, /JPSP/);
+  assert.doesNotMatch(footer, /Dec 2026/);
+  assert.match(footer, /class="doi-link[^"]*" href="https:\/\/doi\.org\/10\.1000\/example">doi:10\.1000\/example/);
+  assert.match(footer, /class="read-paper[^"]*rounded-md[^"]*" href="https:\/\/example\.org\/free\.pdf"[^>]*>Read the paper/);
+  assert.match(footer, /journal-badge[^"]*rounded-full/);
+
+  assert.match(paperFace, /class="markdown-link[^"]*"[^>]*href="https:\/\/instapsych\.yetanotherchris\.dev\/papers\/anxiety-drops\.md"/);
+  assert.match(html, /data-slug="anxiety-drops"/);
+  assert.match(paperFace, /class="paper-title[^"]*"[^>]*>Of break-ups and new beginnings</);
+  assert.match(paperFace, /class="original-abstract[^"]*"[^>]*>Full abstract text here about attachment dynamics/);
+  assert.match(paperFace, /Alex Example and Sam Rivera/);
+  assert.match(paperFace, /Journal of Personality and Social Psychology/);
+  assert.doesNotMatch(paperFace, /Read the paper/);
+  assert.doesNotMatch(paperFace, /Anxiety drops after people partner up/);
+});
+
+test('journal and topic filters live in a drawer beside a wide feed', () => {
+  const html = renderShell({
+    journals: [{ id: 'jpsp', shortName: 'JPSP', color: '#6f86c4' }],
+    tags: ['attachment', 'emotion'],
+  });
+  const headerEnd = html.indexOf('</header>');
+  const header = html.slice(0, headerEnd);
+  const drawerStart = html.indexOf('id="filters"');
+  const drawerEnd = html.indexOf('id="feed-column"');
+  const drawer = html.slice(drawerStart, drawerEnd);
+  assert.match(header, /id="filters-toggle"/);
+  assert.match(header, /aria-expanded="false"/);
+  assert.match(header, /aria-controls="filters"/);
+  assert.match(header, />Filters</);
+  assert.doesNotMatch(header, /data-journal=/);
+  assert.match(drawer, /Journals/);
+  assert.match(drawer, /Topics/);
+  assert.match(drawer, /data-journal="jpsp"/);
+  assert.match(drawer, /data-tag="attachment"/);
+  assert.match(drawer, /id="filters-close"/);
+  assert.match(html, /max-w-\[1030px\]/);
+  assert.match(html, /id="feed" class="flex flex-col gap-4"/);
+  assert.doesNotMatch(html, /xl:grid-cols-2/);
+  assert.match(html, /max-w-\[580px\]/);
+  assert.match(html, /class="header-filters/);
+  assert.match(html, /data-section-toggle="journals"[^>]*aria-expanded="false"/);
+  assert.match(html, /data-section-toggle="topics"/);
+  assert.match(html, /data-section-toggle="science"/);
+  assert.match(html, /class="site-title[^"]*"[^>]*>InstaPsych</);
+  assert.match(html, /id="search"/);
+  assert.match(html, /id="search-clear"/);
+  assert.match(html, /data-section-toggle="date"[^>]*aria-expanded="false"/);
+  assert.match(html, /By year/);
+  assert.match(html, /id="date-ranges"/);
+  assert.match(html, /id="date-months"/);
+  assert.match(drawer, /Open science/);
+  assert.match(drawer, /data-practice="access"/);
+  assert.match(drawer, /data-practice="prereg"/);
+  const dates = renderDateFacets({
+    ranges: { week: 2, month: 4, '3m': 9, year: 20 },
+    years: [{ year: 2026, count: 12, months: [{ month: 12, label: 'Dec', count: 5 }, { month: 11, label: 'Nov', count: 7 }] }],
+    year: '2026',
+    month: '12',
+  });
+  assert.match(dates.rangeHtml, /data-range="week"[^>]*>Past week \(2\)/);
+  assert.match(dates.yearHtml, /data-year="2026"[^>]*aria-pressed="true"[^>]*>2026 \(12\)/);
+  assert.match(dates.monthHtml, /data-month="12"[^>]*aria-pressed="true"[^>]*>Dec \(5\)/);
+  assert.match(dates.monthHtml, /Nov \(7\)/);
+  assert.equal(dates.showMonths, true);
+  const ranged = renderDateFacets({
+    ranges: { week: 1, month: 1, '3m': 1, year: 1 },
+    years: [{ year: 2026, count: 3, months: [{ month: 12, label: 'Dec', count: 3 }] }],
+    range: 'week',
+    year: '2026',
+  });
+  assert.match(ranged.rangeHtml, /data-range="week"[^>]*aria-pressed="true"/);
+  assert.equal(ranged.showMonths, false);
+});

@@ -9,9 +9,24 @@
     "dev": "wrangler dev",
     "preview": "wrangler dev",
     "deploy": "wrangler deploy",
-    "cf-typegen": "wrangler types"
+    "cf-typegen": "wrangler types",
+    "dev:instapsych": "vite --config instapsych/vite.config.js",
+    "build:instapsych": "node instapsych/scripts/generate-agent-docs.mjs && vite build --config instapsych/vite.config.js",
+    "deploy:instapsych": "wrangler deploy -c wrangler.instapsych.jsonc",
+    "instapsych:fetch": "node instapsych/scripts/fetch-papers.mjs",
+    "instapsych:queue": "node instapsych/scripts/fetch-papers.mjs --queue",
+    "instapsych:merge": "node instapsych/scripts/merge-rewrites.mjs",
+    "instapsych:validate": "node instapsych/scripts/validate-feed.mjs",
+    "test:instapsych": "node --test instapsych/tests/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource/literata": "^5.2.5",
+    "@fontsource/source-sans-3": "^5.2.5"
   },
   "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^6.3.5",
     "wrangler": "^4.146.0"
   }
 }

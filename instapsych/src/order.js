@@ -1,0 +1,148 @@
+/**
+ * Feed order:
+ * 1. Published in the last year, newest first.
+ * 2. Published one to five years ago, newest first.
+ * 3. Older than five years, in a seeded shuffle. Citation count is the
+ *    interest weight (square root, so a widely cited paper tends to rise
+ *    without locking the list into a citation ranking).
+ */
+
+export function utcDay(value) {
+  if (value instanceof Date && !Number.isNaN(value.getTime())) {
+    return new Date(Date.UTC(value.getFullYear(), value.getMonth(), value.getDate()));
+  }
+  const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(value ?? ''));
+  if (!match) return null;
+  const year = Number(match[1]);
+  const month = Number(match[2]);
+  const day = Number(match[3]);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  if (
+    date.getUTCFullYear() !== year ||
+    date.getUTCMonth() !== month - 1 ||
+    date.getUTCDate() !== day
+  ) {
+    return null;
+  }
+  return date;
+}
+
+export function addYears(date, delta) {
+  const year = date.getUTCFullYear() + delta;
+  const month = date.getUTCMonth();
+  const day = date.getUTCDate();
+  const shifted = new Date(Date.UTC(year, month, day));
+  if (shifted.getUTCMonth() !== month) {
+    return new Date(Date.UTC(year, month + 1, 0));
+  }
+  return shifted;
+}
+
+export function addDays(date, delta) {
+  const next = new Date(date.getTime());
+  next.setUTCDate(next.getUTCDate() + delta);
+  return next;
+}
+
+export function formatDay(date) {
+  const year = date.getUTCFullYear();
+  const month = String(date.getUTCMonth() + 1).padStart(2, '0');
+  const day = String(date.getUTCDate()).padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
+
+export function bucketCutoffs(asOf) {
+  const day = utcDay(asOf);
+  if (!day) throw new Error(`Invalid asOf date: ${asOf}`);
+  const oneYearAgo = addYears(day, -1);
+  const fiveYearsAgo = addYears(day, -5);
+  return {
+    asOf: formatDay(day),
+    yearFrom: formatDay(oneYearAgo),
+    recentFrom: formatDay(fiveYearsAgo),
+    recentTo: formatDay(addDays(oneYearAgo, -1)),
+    classicTo: formatDay(addDays(fiveYearsAgo, -1)),
+  };
+}
+
+export function bucketOf(published, asOf) {
+  const publishedDay = utcDay(published);
+  if (!publishedDay) return 'classic';
+  const cutoffs = bucketCutoffs(asOf);
+  if (publishedDay >= utcDay(cutoffs.yearFrom)) return 'year';
+  if (publishedDay >= utcDay(cutoffs.recentFrom)) return 'recent';
+  return 'classic';
+}
+
+export function mulberry32(seed) {
+  let state = seed >>> 0;
+  return function rng() {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let t = state;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+export function hashSeed(text) {
+  let hash = 2166136261;
+  const value = String(text);
+  for (let i = 0; i < value.length; i += 1) {
+    hash ^= value.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  return hash >>> 0;
+}
+
+/** Square-root citation weight. A paper with 0 citations still has weight 1. */
+export function interestWeight(citedByCount) {
+  const cites = Math.max(0, Number(citedByCount) || 0);
+  return Math.sqrt(cites) + 1;
+}
+
+/**
+ * Efraimidis–Spirakis weighted random order.
+ * key = U ^ (1 / weight), sorted high to low.
+ */
+export function weightedShuffle(papers, rng) {
+  return papers
+    .map((paper, index) => {
+      const weight = interestWeight(paper.citedByCount);
+      const roll = Math.min(1 - 1e-12, Math.max(1e-12, rng()));
+      const key = roll ** (1 / weight);
+      return { paper, key, index };
+    })
+    .sort((a, b) => b.key - a.key || a.index - b.index)
+    .map((row) => row.paper);
+}
+
+function byDateDesc(a, b) {
+  const byDate = String(b.published).localeCompare(String(a.published));
+  if (byDate !== 0) return byDate;
+  return String(a.id).localeCompare(String(b.id));
+}
+
+export function orderPapers(papers, { asOf, seed } = {}) {
+  const year = [];
+  const recent = [];
+  const classic = [];
+  for (const paper of papers) {
+    const bucket = bucketOf(paper.published, asOf);
+    if (bucket === 'year') year.push(paper);
+    else if (bucket === 'recent') recent.push(paper);
+    else classic.push(paper);
+  }
+  year.sort(byDateDesc);
+  recent.sort(byDateDesc);
+  const numericSeed = typeof seed === 'number' && Number.isFinite(seed)
+    ? seed
+    : hashSeed(seed ?? asOf ?? 'classics');
+  const shuffled = weightedShuffle(classic, mulberry32(numericSeed));
+  return {
+    year,
+    recent,
+    classic: shuffled,
+    ordered: [...year, ...recent, ...shuffled],
+  };
+}
