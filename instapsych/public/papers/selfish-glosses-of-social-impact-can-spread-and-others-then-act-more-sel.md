@@ -13,7 +13,7 @@
 Unclear social consequences let people describe their own choice in a flattering way. The selfish version of that description rubbed off on others.
 
 - Selfish people blurred the two options
-- Prosocial people stressed their own benefit
+- Prosocial people stressed social benefit
 - Others copied the selfish spin
 
 ## Findings

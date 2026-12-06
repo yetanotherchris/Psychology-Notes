@@ -12,13 +12,13 @@
 
 Teens were more likely to start substance use when they felt parents knew less, and more likely to stop when that awareness grew.
 
-- Less perceived knowledge preceded new use
-- More knowledge preceded stopping
+- Less felt knowledge lined up with new use
+- More felt knowledge lined up with stopping
 - The pattern fits a causal hypothesis
 
 ## Findings
 
-Within the same families, early adolescents were more likely to begin reporting recent substance use after they felt their parents knew less about their activities. They were more likely to stop reporting use after that sense of being known increased.
+Within the same families, early adolescents were more likely to begin reporting recent substance use when they felt their parents knew less about their activities. They were more likely to stop reporting use when that sense of being known increased.
 
 - The sample was 8,780 youth aged 10.5 to 15.6 years at 21 US sites, surveyed up to seven times across 12 months.
 - Youth described how much parents knew about their activities and whether they had used substances in the past month.

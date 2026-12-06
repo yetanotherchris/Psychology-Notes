@@ -2127,10 +2127,10 @@
         "perception",
         "methods"
       ],
-      "quickSummary": "How sure people feel clusters within seeing tasks and within thinking tasks, with only a weak bridge between them.",
+      "quickSummary": "How sure people feel clusters within perceptual tasks and within thinking tasks, with only a weak bridge between them.",
       "quickPoints": [
         "Ten tasks in two countries",
-        "Seeing and thinking split apart",
+        "Perceptual and thinking tasks split apart",
         "Hierarchical scores agreed more"
       ],
       "openAccess": {
@@ -2489,10 +2489,10 @@
         "neuroscience",
         "emotion"
       ],
-      "quickSummary": "Brand-new tunes grow pleasant once people learn their pattern and the brain treats repetition and surprise as reward.",
+      "quickSummary": "Brand-new tunes grew more pleasant with exposure, and prediction errors also shaped liking. Brain links tracked both.",
       "quickPoints": [
         "Nine studies and 1,185 adults",
-        "Repetition and surprises raised liking",
+        "Exposure and prediction errors shaped liking",
         "American and Chinese listeners matched"
       ],
       "openAccess": {
@@ -5845,7 +5845,7 @@
       "summary": "Six theory-based parts of living well were made into self-report scales and completed by 321 younger, middle-aged, and older adults, along with six earlier tests. Feeling connected to other people, choosing for oneself, having a purpose, and growing as a person were only loosely linked to those earlier tests, and differences by age were sharper than past work had shown.",
       "summaryMode": "llm",
       "summaryProvider": "llm",
-      "slug": "after-heavy-rains-a-notable-share-of-teens-felt-okay-in-parts-of-life-bu"
+      "slug": "purpose-growth-autonomy-and-close-ties-were-not-strongly-tied-to-older-t"
     },
     {
       "id": "W2127662631",
@@ -8865,7 +8865,7 @@
       "quickSummary": "Unclear social consequences let people describe their own choice in a flattering way. The selfish version of that description rubbed off on others.",
       "quickPoints": [
         "Selfish people blurred the two options",
-        "Prosocial people stressed their own benefit",
+        "Prosocial people stressed social benefit",
         "Others copied the selfish spin"
       ],
       "openAccess": {
@@ -11338,7 +11338,7 @@
         "clinical",
         "mental-health"
       ],
-      "quickSummary": "A brief intermittent stimulation pattern, followed by habit practice, strengthened resting connections within orbitofrontal cortex. Continuous stimulation was the comparison.",
+      "quickSummary": "A brief intermittent stimulation pattern, followed by habit practice, strengthened resting connections between right orbitofrontal cortex and other brain areas. Continuous stimulation was the comparison.",
       "quickPoints": [
         "69 adults with compulsive behaviors",
         "Intermittent bursts versus continuous bursts",
@@ -13964,7 +13964,7 @@
         "mental-health",
         "wellbeing"
       ],
-      "quickSummary": "The same way of handling feelings can relate to mental health differently depending on the culture. Turning to other people for support was the most consistent plus.",
+      "quickSummary": "The same way of handling feelings can relate to mental health differently depending on the culture. Seeking support from other people showed the most consistent cross-cultural pattern.",
       "quickPoints": [
         "3,960 people were surveyed in 19 countries",
         "Rumination and suppression depended on culture",
@@ -14237,11 +14237,11 @@
         "mental-health",
         "stress"
       ],
-      "quickSummary": "Peer discrimination lined up with earlier puberty in U.S. Mexican boys. Neighborhood Latinx concentration changed which later symptoms rose.",
+      "quickSummary": "Peer discrimination lined up with earlier puberty only among U.S. Mexican boys in higher-Latinx neighborhoods. Neighborhood makeup also changed which later symptoms rose.",
       "quickPoints": [
         "383 boys were followed across three grades",
-        "Discrimination predicted earlier puberty",
-        "Neighborhood makeup changed later symptoms"
+        "Puberty link held only in higher-Latinx areas",
+        "Later symptoms also depended on the neighborhood"
       ],
       "openAccess": {
         "isOa": true,
@@ -20171,7 +20171,7 @@
       "bullets": [
         "The MSCEIT was checked as a test of emotional-intelligence skills",
         "Twenty-one emotion experts and 2,112 standardization respondents often endorsed the same answers",
-        "Expert agreement was higher when research made the answer clearer, especially for faces",
+        "Expert agreement was higher when research made the answer clearer, such as reading faces",
         "The test achieved reasonable reliability",
         "Confirmatory factor analysis supported theoretical models of emotional intelligence"
       ],
@@ -20183,7 +20183,7 @@
       "quickSummary": "Specialists and everyday test-takers often agreed on emotional-intelligence items. The scale held together and matched the structure the theory expects.",
       "quickPoints": [
         "Experts and 2,112 others often matched",
-        "Face items drew the clearest consensus",
+        "Agreement rose where answers are clearer",
         "Scores fit the proposed structure"
       ],
       "openAccess": {
@@ -20262,7 +20262,7 @@
         "Eighty-six students recorded emotions every day for one month",
         "Life satisfaction and trait resilience were measured at the start and at the end",
         "Positive feelings predicted gains in both resilience and life satisfaction",
-        "Negative feelings were weak or absent and did not cancel the benefits",
+        "Negative emotions showed only weak or null effects and did not undo the gains",
         "The increase in resilience accounted for the link from positive feelings to greater satisfaction"
       ],
       "tags": [
@@ -23066,14 +23066,14 @@
       "citationSource": "openalex",
       "abstract": "This essay is based on the assumption that a long-neglected topic of socialization, the determinants of individual differences in parental functioning, is illuminated by research on the etiology of child maltreatment. Three domains of determinants are identified (personal psychological resources of parents, characteristics of the child, and contextual sources of stress and support), and a process model of competent parental functioning is offered on the basis of the analysis. The model presumes that parental functioning is multiply determined, that sources of contextual stress and support can directly affect parenting or indirectly affect parenting by first influencing individual psychological well-being, that personality influences contextual support/stress, which feeds back to shape parenting, and that, in order of importance, the personal psychological resources of the parent are more effective in buffering the parent-child relation from stress than are contextual sources of support, which are themselves more effective than characteristics of the child.",
       "abstractSource": "openalex",
-      "headline": "A parent's inner resources buffer stress more than support or the child",
-      "plainSummary": "Differences in competent parenting are traced to the parent's psychological resources, features of the child, and stress or support in the surrounding setting, using research on why maltreatment happens as the guide. Inner resources are ranked as the strongest shield of the parent-child bond under strain, ahead of outside support and then the child's characteristics, while context can act directly or by first changing the parent's well-being and personality helps shape that context.",
+      "headline": "A parenting model presumes inner resources buffer stress more than support or the child",
+      "plainSummary": "Differences in competent parenting are traced to the parent's psychological resources, features of the child, and stress or support in the surrounding setting, using research on why maltreatment happens as the guide. The model presumes inner resources are the strongest shield of the parent-child bond under strain, ahead of outside support and then the child's characteristics, while context can act directly or by first changing the parent's well-being and personality helps shape that context.",
       "bullets": [
         "The essay uses the causes of child maltreatment to explain why parents differ in how well they function.",
         "Three determinants are parents' personal psychological resources, child characteristics, and contextual sources of stress and support.",
         "Contextual stress and support can affect parenting directly or indirectly by first influencing psychological well-being.",
         "Personality influences contextual support and stress, which then feeds back to shape parenting.",
-        "For buffering the parent-child relation from stress, parent resources outrank contextual support, which outranks child characteristics."
+        "The proposed model presumes parent resources outrank outside support, which outranks the child's characteristics, when shielding the bond from stress."
       ],
       "tags": [
         "development",
@@ -23081,11 +23081,11 @@
         "stress",
         "personality"
       ],
-      "quickSummary": "Parenting quality depends on the adult, the child, and the setting, and the adult's own resources do the most to cushion stress.",
+      "quickSummary": "A model of how parents function weighs the adult, the child, and the setting. It presumes the adult's own resources do the most to cushion stress.",
       "quickPoints": [
         "Three forces shape how parents function",
         "Context acts directly or via well-being",
-        "Parent resources buffer stress most"
+        "The model ranks parent resources first"
       ],
       "openAccess": {
         "isOa": false,
@@ -23132,7 +23132,7 @@
           "evidence": "This essay"
         }
       },
-      "summary": "Differences in competent parenting are traced to the parent's psychological resources, features of the child, and stress or support in the surrounding setting, using research on why maltreatment happens as the guide. Inner resources are ranked as the strongest shield of the parent-child bond under strain, ahead of outside support and then the child's characteristics, while context can act directly or by first changing the parent's well-being and personality helps shape that context.",
+      "summary": "Differences in competent parenting are traced to the parent's psychological resources, features of the child, and stress or support in the surrounding setting, using research on why maltreatment happens as the guide. The model presumes inner resources are the strongest shield of the parent-child bond under strain, ahead of outside support and then the child's characteristics, while context can act directly or by first changing the parent's well-being and personality helps shape that context.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "a-parent-s-inner-resources-buffer-stress-more-than-support-or-the-child"
@@ -24279,7 +24279,7 @@
         "perception",
         "clinical"
       ],
-      "quickSummary": "How an infant's brain handled faces at eight months signaled social development and an autism diagnosis three years later.",
+      "quickSummary": "How an infant's brain handled faces at eight months signaled social development and an autism diagnosis at age three.",
       "quickPoints": [
         "Infants tested at eight months",
         "Face brainwaves forecast age-three autism",
@@ -26652,7 +26652,7 @@
       "abstract": "OBJECTIVE: Many studies have shown that parental knowledge/monitoring is correlated with adolescent substance use, but the association may be confounded by the many preexisting differences between families with low versus high monitoring. We attempted to produce more rigorous evidence for a causal relation using a longitudinal design that took advantage of within-family fluctuations in knowledge/monitoring during the COVID-19 pandemic. METHOD: Youth (N = 8,780, age range = 10.5-15.6 years) at 21 sites across the United States completed up to seven surveys over 12 months. Youth reported on their parents' knowledge/monitoring of their activities and their substance use in the past month. Regressions were fit to within-family changes in youth-perceived knowledge/monitoring and substance use between survey waves. By analyzing within-family changes over time, we controlled for all stable, a priori differences that exist between families with low versus high levels of youth-perceived knowledge/monitoring. RESULTS: Youth initially denying substance use were significantly more likely to start reporting use when they experienced a decrease in the level of perceived knowledge/monitoring (relative risk [RR] = 1.18, p <.001). Youth initially endorsing substance use were significantly more likely to stop reporting use when they experienced an increase in the level of perceived knowledge/monitoring (RR = 1.06; p <.001). Associations were similar or larger when adjusting for several time-varying potential confounders. CONCLUSION: In a large, sociodemographically diverse sample, within-family changes in youth-perceived parental knowledge/monitoring over time were robustly associated with changes in youths' engagement in substance use. Findings lend support to the hypothesis that parent knowledge/monitoring is causally related to substance involvement in early adolescence.",
       "abstractSource": "openalex",
       "headline": "Shifts in how much parents seem to know track teen substance use",
-      "plainSummary": "Within the same families, early adolescents were more likely to begin reporting recent substance use after they felt their parents knew less about their activities. They were more likely to stop reporting use after that sense of being known increased.",
+      "plainSummary": "Within the same families, early adolescents were more likely to begin reporting recent substance use when they felt their parents knew less about their activities. They were more likely to stop reporting use when that sense of being known increased.",
       "bullets": [
         "The sample was 8,780 youth aged 10.5 to 15.6 years at 21 US sites, surveyed up to seven times across 12 months.",
         "Youth described how much parents knew about their activities and whether they had used substances in the past month.",
@@ -26667,8 +26667,8 @@
       ],
       "quickSummary": "Teens were more likely to start substance use when they felt parents knew less, and more likely to stop when that awareness grew.",
       "quickPoints": [
-        "Less perceived knowledge preceded new use",
-        "More knowledge preceded stopping",
+        "Less felt knowledge lined up with new use",
+        "More felt knowledge lined up with stopping",
         "The pattern fits a causal hypothesis"
       ],
       "openAccess": {
@@ -26716,7 +26716,7 @@
           "evidence": "e risk [RR] = 1.18, p <.001). Youth initial"
         }
       },
-      "summary": "Within the same families, early adolescents were more likely to begin reporting recent substance use after they felt their parents knew less about their activities. They were more likely to stop reporting use after that sense of being known increased.",
+      "summary": "Within the same families, early adolescents were more likely to begin reporting recent substance use when they felt their parents knew less about their activities. They were more likely to stop reporting use when that sense of being known increased.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "shifts-in-how-much-parents-seem-to-know-track-teen-substance-use"

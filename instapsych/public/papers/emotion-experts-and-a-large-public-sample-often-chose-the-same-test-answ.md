@@ -12,7 +12,7 @@
 Specialists and everyday test-takers often agreed on emotional-intelligence items. The scale held together and matched the structure the theory expects.
 
 - Experts and 2,112 others often matched
-- Face items drew the clearest consensus
+- Agreement rose where answers are clearer
 - Scores fit the proposed structure
 
 ## Findings
@@ -21,7 +21,7 @@ On an ability measure of emotional intelligence, 21 specialists and 2,112 people
 
 - The MSCEIT was checked as a test of emotional-intelligence skills
 - Twenty-one emotion experts and 2,112 standardization respondents often endorsed the same answers
-- Expert agreement was higher when research made the answer clearer, especially for faces
+- Expert agreement was higher when research made the answer clearer, such as reading faces
 - The test achieved reasonable reliability
 - Confirmatory factor analysis supported theoretical models of emotional intelligence
 

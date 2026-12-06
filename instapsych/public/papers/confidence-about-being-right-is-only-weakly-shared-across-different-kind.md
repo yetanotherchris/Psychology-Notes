@@ -10,10 +10,10 @@
 
 ## Quick
 
-How sure people feel clusters within seeing tasks and within thinking tasks, with only a weak bridge between them.
+How sure people feel clusters within perceptual tasks and within thinking tasks, with only a weak bridge between them.
 
 - Ten tasks in two countries
-- Seeing and thinking split apart
+- Perceptual and thinking tasks split apart
 - Hierarchical scores agreed more
 
 ## Findings

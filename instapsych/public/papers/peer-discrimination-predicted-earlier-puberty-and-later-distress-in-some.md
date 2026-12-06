@@ -10,11 +10,11 @@
 
 ## Quick
 
-Peer discrimination lined up with earlier puberty in U.S. Mexican boys. Neighborhood Latinx concentration changed which later symptoms rose.
+Peer discrimination lined up with earlier puberty only among U.S. Mexican boys in higher-Latinx neighborhoods. Neighborhood makeup also changed which later symptoms rose.
 
 - 383 boys were followed across three grades
-- Discrimination predicted earlier puberty
-- Neighborhood makeup changed later symptoms
+- Puberty link held only in higher-Latinx areas
+- Later symptoms also depended on the neighborhood
 
 ## Findings
 

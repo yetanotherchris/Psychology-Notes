@@ -10,10 +10,10 @@
 
 ## Quick
 
-Brand-new tunes grow pleasant once people learn their pattern and the brain treats repetition and surprise as reward.
+Brand-new tunes grew more pleasant with exposure, and prediction errors also shaped liking. Brain links tracked both.
 
 - Nine studies and 1,185 adults
-- Repetition and surprises raised liking
+- Exposure and prediction errors shaped liking
 - American and Chinese listeners matched
 
 ## Findings

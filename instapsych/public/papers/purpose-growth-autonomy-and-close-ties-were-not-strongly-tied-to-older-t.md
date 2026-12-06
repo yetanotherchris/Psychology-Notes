@@ -39,5 +39,5 @@ Six theory-based parts of living well were made into self-report scales and comp
 
 Reigning measures of psychological well-being have little theoretical grounding, despite an extensive literature on the contours of positive functioning. Aspects of well-being derived from this literature (i.e., self-acceptance, positive relations with others, autonomy, environmental mastery, purpose in life, and personal growth) were operationalized. Three hundred and twenty-one men and women, divided among young, middle-aged, and older adults, rated themselves on these measures along with six instruments prominent in earlier studies (i.e., affect balance, life satisfaction, self-esteem, morale, locus of control, depression). Results revealed that positive relations with others, autonomy, purpose in life, and personal growth were not strongly tied to prior assessment indexes, thereby supporting the claim that key aspects of positive functioning have not been represented in the empirical arena. Furthermore, age profiles revealed a more differentiated pattern of well-being than is evident in prior research.
 
-Permalink: https://instapsych.yetanotherchris.dev/#/p/after-heavy-rains-a-notable-share-of-teens-felt-okay-in-parts-of-life-bu
+Permalink: https://instapsych.yetanotherchris.dev/#/p/purpose-growth-autonomy-and-close-ties-were-not-strongly-tied-to-older-t
 

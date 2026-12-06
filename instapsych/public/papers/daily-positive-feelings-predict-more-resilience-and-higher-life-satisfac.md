@@ -23,7 +23,7 @@ Students who felt good more often across a month became more resilient and more 
 - Eighty-six students recorded emotions every day for one month
 - Life satisfaction and trait resilience were measured at the start and at the end
 - Positive feelings predicted gains in both resilience and life satisfaction
-- Negative feelings were weak or absent and did not cancel the benefits
+- Negative emotions showed only weak or null effects and did not undo the gains
 - The increase in resilience accounted for the link from positive feelings to greater satisfaction
 
 ## Study details

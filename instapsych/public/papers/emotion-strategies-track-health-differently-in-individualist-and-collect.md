@@ -10,7 +10,7 @@
 
 ## Quick
 
-The same way of handling feelings can relate to mental health differently depending on the culture. Turning to other people for support was the most consistent plus.
+The same way of handling feelings can relate to mental health differently depending on the culture. Seeking support from other people showed the most consistent cross-cultural pattern.
 
 - 3,960 people were surveyed in 19 countries
 - Rumination and suppression depended on culture

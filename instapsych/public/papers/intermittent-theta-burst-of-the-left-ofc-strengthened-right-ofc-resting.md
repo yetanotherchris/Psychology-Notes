@@ -10,7 +10,7 @@
 
 ## Quick
 
-A brief intermittent stimulation pattern, followed by habit practice, strengthened resting connections within orbitofrontal cortex. Continuous stimulation was the comparison.
+A brief intermittent stimulation pattern, followed by habit practice, strengthened resting connections between right orbitofrontal cortex and other brain areas. Continuous stimulation was the comparison.
 
 - 69 adults with compulsive behaviors
 - Intermittent bursts versus continuous bursts

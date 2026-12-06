@@ -1,4 +1,4 @@
-# A parent's inner resources buffer stress more than support or the child
+# A parenting model presumes inner resources buffer stress more than support or the child
 
 - **Date:** 1 Feb 1984
 - **Journal:** Child Development
@@ -9,21 +9,21 @@
 
 ## Quick
 
-Parenting quality depends on the adult, the child, and the setting, and the adult's own resources do the most to cushion stress.
+A model of how parents function weighs the adult, the child, and the setting. It presumes the adult's own resources do the most to cushion stress.
 
 - Three forces shape how parents function
 - Context acts directly or via well-being
-- Parent resources buffer stress most
+- The model ranks parent resources first
 
 ## Findings
 
-Differences in competent parenting are traced to the parent's psychological resources, features of the child, and stress or support in the surrounding setting, using research on why maltreatment happens as the guide. Inner resources are ranked as the strongest shield of the parent-child bond under strain, ahead of outside support and then the child's characteristics, while context can act directly or by first changing the parent's well-being and personality helps shape that context.
+Differences in competent parenting are traced to the parent's psychological resources, features of the child, and stress or support in the surrounding setting, using research on why maltreatment happens as the guide. The model presumes inner resources are the strongest shield of the parent-child bond under strain, ahead of outside support and then the child's characteristics, while context can act directly or by first changing the parent's well-being and personality helps shape that context.
 
 - The essay uses the causes of child maltreatment to explain why parents differ in how well they function.
 - Three determinants are parents' personal psychological resources, child characteristics, and contextual sources of stress and support.
 - Contextual stress and support can affect parenting directly or indirectly by first influencing psychological well-being.
 - Personality influences contextual support and stress, which then feeds back to shape parenting.
-- For buffering the parent-child relation from stress, parent resources outrank contextual support, which outranks child characteristics.
+- The proposed model presumes parent resources outrank outside support, which outranks the child's characteristics, when shielding the bond from stress.
 
 ## Study details
 

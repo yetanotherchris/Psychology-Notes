@@ -10,7 +10,7 @@
 
 ## Quick
 
-How an infant's brain handled faces at eight months signaled social development and an autism diagnosis three years later.
+How an infant's brain handled faces at eight months signaled social development and an autism diagnosis at age three.
 
 - Infants tested at eight months
 - Face brainwaves forecast age-three autism
