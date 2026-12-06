@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { extractiveSummary, stripNoise } from '../src/summary.js';
-import { reconstructAbstract, splitSentences, stripJats } from '../src/text.js';
+import { abstractDisagreesWithTitle, reconstructAbstract, splitSentences, stripJats } from '../src/text.js';
 
 test('reconstructed abstracts keep word order and punctuation', () => {
   const text = reconstructAbstract({
@@ -61,6 +61,22 @@ test('publisher boilerplate is left out of the summary', () => {
   const summary = extractiveSummary(abstract);
   assert.doesNotMatch(summary, /PsycInfo|all rights reserved/i);
   assert.match(summary, /remember stories/i);
+});
+
+test('an English title rejects an abstract in another language', () => {
+  const title = 'Happiness is everything, or is it? Explorations on the meaning of psychological well-being.';
+  const spanish = 'El objetivo de la investigacion que dio origen a este articulo fue caracterizar las condiciones de vida y el bienestar de los adolescentes damnificados por las altas lluvias en un municipio del departamento, como primera fase de un proyecto de intervencion.';
+  const english = 'Reigning measures of psychological well-being have little theoretical grounding, despite an extensive literature on the contours of positive functioning. Three hundred and twenty-one men and women rated themselves on these measures.';
+  assert.equal(abstractDisagreesWithTitle(title, spanish), true);
+  assert.equal(abstractDisagreesWithTitle(title, english), false);
+  assert.equal(
+    abstractDisagreesWithTitle('Psicología y Pueblos Indígenas', spanish),
+    false,
+  );
+  assert.equal(
+    abstractDisagreesWithTitle('Perceived organizational support.', 'Deux etudes mettent a l epreuve plusieurs hypotheses.'),
+    false,
+  );
 });
 
 test('papers with no usable abstract are skipped', () => {

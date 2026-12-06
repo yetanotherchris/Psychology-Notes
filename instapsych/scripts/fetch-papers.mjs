@@ -20,7 +20,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { bucketCutoffs, bucketOf } from '../src/order.js';
 import { selectSpread, windowPlans } from '../src/select.js';
-import { decodeText, reconstructAbstract, stripJats } from '../src/text.js';
+import { abstractDisagreesWithTitle, decodeText, reconstructAbstract, stripJats } from '../src/text.js';
 import { rewriteCard, detectProvider } from '../src/llm.js';
 import { cleanAbstract } from '../src/summary.js';
 import { classifyRefresh, thinSelection } from '../src/refresh.js';
@@ -218,9 +218,13 @@ function normalizeCrossref(item, journal) {
   if (title.length < 12 || SKIP_TITLE.test(title)) return null;
   const abstract = stripJats(item.abstract || '');
   if (abstract.length < 80) return null;
+  const doi = doiKey(item.DOI);
+  if (doi && abstractDisagreesWithTitle(title, abstract)) {
+    console.warn(`Skipping crossref ${doi}: abstract language does not match the title`);
+    return null;
+  }
   const published = crossrefDate(item);
   if (!published) return null;
-  const doi = doiKey(item.DOI);
   if (!doi) return null;
   const authors = (item.author || [])
     .map((author) => [author.given, author.family].filter(Boolean).join(' '))
@@ -276,11 +280,19 @@ function takeUnique(papers, limit) {
 }
 
 function overlayAbstract(paper, crossrefByDoi) {
-  if (!paper.doi) return paper;
-  const extra = crossrefByDoi.get(paper.doi);
-  if (!extra) return paper;
-  if (extra.abstract.length >= 80 && extra.abstract.length >= paper.abstract.length * 0.7) {
+  const mismatch = abstractDisagreesWithTitle(paper.title, paper.abstract);
+  const extra = paper.doi ? crossrefByDoi.get(paper.doi) : null;
+  const crossrefOk = Boolean(
+    extra
+    && extra.abstract.length >= 80
+    && !abstractDisagreesWithTitle(paper.title, extra.abstract),
+  );
+  if (crossrefOk && (mismatch || extra.abstract.length >= paper.abstract.length * 0.7)) {
     return { ...paper, abstract: extra.abstract, abstractSource: 'crossref' };
+  }
+  if (mismatch) {
+    console.warn(`Skipping ${paper.id}: abstract language does not match the title`);
+    return null;
   }
   return paper;
 }
@@ -391,11 +403,12 @@ async function fetchJournal(journal, cutoffs, limits) {
 
   const byDateDesc = (a, b) => String(b.published).localeCompare(String(a.published));
   const byCites = (a, b) => b.citedByCount - a.citedByCount || byDateDesc(a, b);
+  const keepAbstract = (paper) => overlayAbstract(paper, crossrefByDoi);
   const buckets = {
-    year: yearWorks.map((paper) => overlayAbstract(paper, crossrefByDoi)),
-    recent: recentWorks.map((paper) => overlayAbstract(paper, crossrefByDoi)),
+    year: yearWorks.map(keepAbstract).filter(Boolean),
+    recent: recentWorks.map(keepAbstract).filter(Boolean),
     classic: takeUnique(
-      classicWorks.map((paper) => overlayAbstract(paper, crossrefByDoi)).sort(byCites),
+      classicWorks.map(keepAbstract).filter(Boolean).sort(byCites),
       limits.older,
     ),
   };

@@ -53,6 +53,45 @@ export function stripJats(xml) {
 
 const ABBREVIATION = /\b(e\.g|i\.e|vs|cf|Dr|Mr|Ms|Mrs|Prof|Jr|Sr|St|Fig|Eq|Vol|pp|ca|approx|al)\./gi;
 
+const ENGLISH_WORDS = new Set(
+  'the of and to in that for with was were from this these their not or as on by are is be an its which have has had been who into about than can may we our they them it at but'.split(' '),
+);
+const OTHER_WORDS = new Set(
+  'de del que una se por con para como sus este esta pero los las fue entre sobre dos uma pela pelo el la les dans pour par sur avec sont cette qui du au aux und den dem des ein eine nicht mit auf von ist sind sich auch der das'.split(' '),
+);
+const NON_ENGLISH_MARK = /[áéíóúñüàèòçâêîôûäëïö]/i;
+
+function languageScores(text) {
+  const words = String(text || '')
+    .toLowerCase()
+    .replace(/[^a-záéíóúüñàèòçâêîôûäëïö]+/giu, ' ')
+    .split(/\s+/)
+    .filter(Boolean);
+  let english = 0;
+  let other = 0;
+  for (const word of words) {
+    if (ENGLISH_WORDS.has(word)) english += 1;
+    if (OTHER_WORDS.has(word)) other += 1;
+  }
+  return { english, other };
+}
+
+/**
+ * True when an English title is paired with an abstract in another language.
+ * OpenAlex sometimes attaches a different repository article's abstract to a
+ * work. A translated abstract that is too short to judge is left alone, and a
+ * title that is itself in that other language is not flagged.
+ */
+export function abstractDisagreesWithTitle(title, abstract) {
+  const titleScores = languageScores(title);
+  const abstractScores = languageScores(abstract);
+  const titleNonEnglish = titleScores.other > titleScores.english || NON_ENGLISH_MARK.test(title);
+  if (titleNonEnglish && titleScores.english < 2) return false;
+  return abstractScores.other >= 12
+    && abstractScores.other >= abstractScores.english * 2
+    && abstractScores.english < 8;
+}
+
 export function splitSentences(text) {
   const cleaned = tidyAbstract(text);
   if (!cleaned) return [];

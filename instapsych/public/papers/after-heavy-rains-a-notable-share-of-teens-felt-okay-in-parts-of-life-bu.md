@@ -1,30 +1,29 @@
-# After heavy rains, a notable share of teens felt okay in parts of life but not about money
+# Purpose, growth, autonomy, and close ties were not strongly tied to older tests
 
 - **Date:** 1 Dec 1989
 - **Journal:** Journal of Personality and Social Psychology
 - **DOI:** https://doi.org/10.1037/0022-3514.57.6.1069
 - **Paper:** https://doi.org/10.1037/0022-3514.57.6.1069
-- **Free copy:** https://revistascientificas.cuc.edu.co/culturaeducacionysociedad/article/view/958
-- **Tags:** #wellbeing #development #stress #relationships
-- **Open science:** Open access (green)
+- **Tags:** #wellbeing #development #personality
+- **Open science:** None reported
 
 ## Quick
 
-After heavy rains, many teens felt okay in parts of life but not about money.
+New living-well scales were only loosely linked to older tests, and age differences stood out more.
 
-- 228 students aged 13 to 18 were surveyed
-- A notable share was satisfied in several areas
-- Money, autonomy, and school spaces were weak spots
+- 321 adults filled out the new scales
+- Four sides only loosely matched older tests
+- Age patterns were more varied than before
 
 ## Findings
 
-A descriptive survey, the first phase of a planned intervention, looked at living conditions and psychological well-being among 228 students aged 13 to 18 in Campo de la Cruz, Atlántico, after heavy rains. A notable share said they were satisfied in several areas of life, yet they described weak autonomy and personal relationships and were unhappy with their finances and with the spaces they had for schoolwork.
+Six theory-based parts of living well were made into self-report scales and completed by 321 younger, middle-aged, and older adults, along with six earlier tests. Feeling connected to other people, choosing for oneself, having a purpose, and growing as a person were only loosely linked to those earlier tests, and differences by age were sharper than past work had shown.
 
-- Quantitative descriptive study of well-being after a disaster, a setting the write-up says has been studied less than well-being in general
-- 228 students between 13 and 18 who were affected by heavy rains in Campo de la Cruz, Atlántico
-- Framed as the opening phase of an intervention project
-- After the disaster, a sizable group reported satisfaction across various parts of life
-- They also reported gaps in autonomy and personal relationships, plus dissatisfaction with money and with places for school activities
+- The scales asked about self-acceptance, relations with other people, autonomy, mastery of the surroundings, a sense of purpose, and personal growth.
+- 321 men and women from young, middle-aged, and older groups rated those scales plus six earlier instruments.
+- Earlier tests included affect balance and life satisfaction, plus self-esteem and morale, along with locus of control and depression.
+- The links were weak for relationships, autonomy, purpose, and growth, compared with those earlier scores.
+- How the scores changed with age was more varied than earlier well-being research had found.
 
 ## Study details
 
@@ -38,7 +37,7 @@ A descriptive survey, the first phase of a planned intervention, looked at livin
 
 **Title:** Happiness is everything, or is it? Explorations on the meaning of psychological well-being.
 
-El Bienestar Psicológico ha sido ampliamente abordado en la Psicología; sin embargo, poco estudiado desde la Psicología de las emergencias y desastres. El objetivo de la investigación que dio origen a este artículo fue caracterizar las condiciones de vida y el bienestar psicológico de los adolescentes damnificados por las altas lluvias en Campo de la Cruz, municipio del departamento del Atlántico, como primera fase de un proyecto de intervención. Se realizó una investigación de tipo cuantitativo, descriptivo, en la que participaron 228 estudiantes entre los 13 y los 18 años de edad. Se concluye que después del desastre, un grupo significativo de los adolescentes reporta satisfacción respecto a diversas áreas de la vida, pero señalan falencias en la autonomía y relaciones personales, y no están satisfechos con sus condiciones económicas, ni con los espacios de los que disponen para realizar sus actividades educativas.
+Reigning measures of psychological well-being have little theoretical grounding, despite an extensive literature on the contours of positive functioning. Aspects of well-being derived from this literature (i.e., self-acceptance, positive relations with others, autonomy, environmental mastery, purpose in life, and personal growth) were operationalized. Three hundred and twenty-one men and women, divided among young, middle-aged, and older adults, rated themselves on these measures along with six instruments prominent in earlier studies (i.e., affect balance, life satisfaction, self-esteem, morale, locus of control, depression). Results revealed that positive relations with others, autonomy, purpose in life, and personal growth were not strongly tied to prior assessment indexes, thereby supporting the claim that key aspects of positive functioning have not been represented in the empirical arena. Furthermore, age profiles revealed a more differentiated pattern of well-being than is evident in prior research.
 
 Permalink: https://instapsych.yetanotherchris.dev/#/p/after-heavy-rains-a-notable-share-of-teens-felt-okay-in-parts-of-life-bu
 

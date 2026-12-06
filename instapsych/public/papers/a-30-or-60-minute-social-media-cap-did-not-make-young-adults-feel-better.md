@@ -18,7 +18,7 @@ Four studies failed to repeat a cited result, and caps did not beat usual use fo
 
 ## Findings
 
-Four studies failed to repeat a widely cited result in which young adults felt better after a social-media cap. Staying at or under 30 or 60 minutes a day did not improve well-being compared with usual use, including checks of different instructions and of anonymity and student status over three weeks, and compliance was poor: daily reminders still left close to 95% of people over the limit.
+Four studies failed to repeat a widely cited result in which young adults felt better after a social-media cap. Asking young adults to stay at or under 30 or 60 minutes a day did not improve well-being compared with usual use, including checks of different instructions and of anonymity and student status over three weeks, and compliance was poor: daily reminders still left close to 95% of people over the limit.
 
 - Four studies with young adults tried to replicate a social-media time-limit intervention
 - Caps of 30 or 60 minutes a day did not improve well-being versus using apps as usual

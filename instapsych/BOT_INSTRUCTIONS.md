@@ -160,10 +160,10 @@ Each object:
     "Speech to pets mainly raised average pitch, with little change in the other sound features.",
     "How large the changes were depended on the language, the speaker's gender, the setting, the speaking task, and whether recordings came earlier or later."
   ],
-  "quickSummary": "Grown-ups change their voices differently for babies, outsiders, and pets.",
+  "quickSummary": "Grown-ups change their voices differently for babies, non-native speakers, and pets.",
   "quickPoints": [
     "Infant speech shifts pitch, timing, and vowels",
-    "Speech to outsiders gets clearer and slower",
+    "Speech to non-native speakers gets clearer and slower",
     "Talk to pets mainly climbs in pitch"
   ],
   "tags": ["language", "social", "development", "culture"]
@@ -237,10 +237,10 @@ Title: "Decoding speech modulation across registers: A Bayesian network meta-ana
     "Speech to pets mainly raised average pitch, with little change in the other sound features.",
     "How large the changes were depended on the language, the speaker's gender, the setting, the speaking task, and whether recordings came earlier or later."
   ],
-  "quickSummary": "Grown-ups change their voices differently for babies, outsiders, and pets.",
+  "quickSummary": "Grown-ups change their voices differently for babies, non-native speakers, and pets.",
   "quickPoints": [
     "Infant speech shifts pitch, timing, and vowels",
-    "Speech to outsiders gets clearer and slower",
+    "Speech to non-native speakers gets clearer and slower",
     "Talk to pets mainly climbs in pitch"
   ],
   "tags": ["language", "social", "development", "culture"]

@@ -10,10 +10,10 @@
 
 ## Quick
 
-Grown-ups change their voices differently for babies, outsiders, and pets.
+Grown-ups change their voices differently for babies, non-native speakers, and pets.
 
 - Infant speech shifts pitch, timing, and vowels
-- Speech to outsiders gets clearer and slower
+- Speech to non-native speakers gets clearer and slower
 - Talk to pets mainly climbs in pitch
 
 ## Findings

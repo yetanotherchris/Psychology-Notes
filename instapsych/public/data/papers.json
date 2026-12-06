@@ -241,10 +241,10 @@
         "development",
         "culture"
       ],
-      "quickSummary": "Grown-ups change their voices differently for babies, outsiders, and pets.",
+      "quickSummary": "Grown-ups change their voices differently for babies, non-native speakers, and pets.",
       "quickPoints": [
         "Infant speech shifts pitch, timing, and vowels",
-        "Speech to outsiders gets clearer and slower",
+        "Speech to non-native speakers gets clearer and slower",
         "Talk to pets mainly climbs in pitch"
       ],
       "openAccess": {
@@ -5775,33 +5775,32 @@
       "year": 1989,
       "citedByCount": 23760,
       "citationSource": "openalex",
-      "abstract": "El Bienestar Psicológico ha sido ampliamente abordado en la Psicología; sin embargo, poco estudiado desde la Psicología de las emergencias y desastres. El objetivo de la investigación que dio origen a este artículo fue caracterizar las condiciones de vida y el bienestar psicológico de los adolescentes damnificados por las altas lluvias en Campo de la Cruz, municipio del departamento del Atlántico, como primera fase de un proyecto de intervención. Se realizó una investigación de tipo cuantitativo, descriptivo, en la que participaron 228 estudiantes entre los 13 y los 18 años de edad. Se concluye que después del desastre, un grupo significativo de los adolescentes reporta satisfacción respecto a diversas áreas de la vida, pero señalan falencias en la autonomía y relaciones personales, y no están satisfechos con sus condiciones económicas, ni con los espacios de los que disponen para realizar sus actividades educativas.",
-      "abstractSource": "openalex",
-      "headline": "After heavy rains, a notable share of teens felt okay in parts of life but not about money",
-      "plainSummary": "A descriptive survey, the first phase of a planned intervention, looked at living conditions and psychological well-being among 228 students aged 13 to 18 in Campo de la Cruz, Atlántico, after heavy rains. A notable share said they were satisfied in several areas of life, yet they described weak autonomy and personal relationships and were unhappy with their finances and with the spaces they had for schoolwork.",
+      "abstract": "Reigning measures of psychological well-being have little theoretical grounding, despite an extensive literature on the contours of positive functioning. Aspects of well-being derived from this literature (i.e., self-acceptance, positive relations with others, autonomy, environmental mastery, purpose in life, and personal growth) were operationalized. Three hundred and twenty-one men and women, divided among young, middle-aged, and older adults, rated themselves on these measures along with six instruments prominent in earlier studies (i.e., affect balance, life satisfaction, self-esteem, morale, locus of control, depression). Results revealed that positive relations with others, autonomy, purpose in life, and personal growth were not strongly tied to prior assessment indexes, thereby supporting the claim that key aspects of positive functioning have not been represented in the empirical arena. Furthermore, age profiles revealed a more differentiated pattern of well-being than is evident in prior research.",
+      "abstractSource": "semanticscholar",
+      "headline": "Purpose, growth, autonomy, and close ties were not strongly tied to older tests",
+      "plainSummary": "Six theory-based parts of living well were made into self-report scales and completed by 321 younger, middle-aged, and older adults, along with six earlier tests. Feeling connected to other people, choosing for oneself, having a purpose, and growing as a person were only loosely linked to those earlier tests, and differences by age were sharper than past work had shown.",
       "bullets": [
-        "Quantitative descriptive study of well-being after a disaster, a setting the write-up says has been studied less than well-being in general",
-        "228 students between 13 and 18 who were affected by heavy rains in Campo de la Cruz, Atlántico",
-        "Framed as the opening phase of an intervention project",
-        "After the disaster, a sizable group reported satisfaction across various parts of life",
-        "They also reported gaps in autonomy and personal relationships, plus dissatisfaction with money and with places for school activities"
+        "The scales asked about self-acceptance, relations with other people, autonomy, mastery of the surroundings, a sense of purpose, and personal growth.",
+        "321 men and women from young, middle-aged, and older groups rated those scales plus six earlier instruments.",
+        "Earlier tests included affect balance and life satisfaction, plus self-esteem and morale, along with locus of control and depression.",
+        "The links were weak for relationships, autonomy, purpose, and growth, compared with those earlier scores.",
+        "How the scores changed with age was more varied than earlier well-being research had found."
       ],
       "tags": [
         "wellbeing",
         "development",
-        "stress",
-        "relationships"
+        "personality"
       ],
-      "quickSummary": "After heavy rains, many teens felt okay in parts of life but not about money.",
+      "quickSummary": "New living-well scales were only loosely linked to older tests, and age differences stood out more.",
       "quickPoints": [
-        "228 students aged 13 to 18 were surveyed",
-        "A notable share was satisfied in several areas",
-        "Money, autonomy, and school spaces were weak spots"
+        "321 adults filled out the new scales",
+        "Four sides only loosely matched older tests",
+        "Age patterns were more varied than before"
       ],
       "openAccess": {
-        "isOa": true,
-        "status": "green",
-        "freeUrl": "https://revistascientificas.cuc.edu.co/culturaeducacionysociedad/article/view/958",
+        "isOa": false,
+        "status": "closed",
+        "freeUrl": null,
         "source": "openalex"
       },
       "openPractices": {
@@ -5843,7 +5842,7 @@
           "evidence": ""
         }
       },
-      "summary": "A descriptive survey, the first phase of a planned intervention, looked at living conditions and psychological well-being among 228 students aged 13 to 18 in Campo de la Cruz, Atlántico, after heavy rains. A notable share said they were satisfied in several areas of life, yet they described weak autonomy and personal relationships and were unhappy with their finances and with the spaces they had for schoolwork.",
+      "summary": "Six theory-based parts of living well were made into self-report scales and completed by 321 younger, middle-aged, and older adults, along with six earlier tests. Feeling connected to other people, choosing for oneself, having a purpose, and growing as a person were only loosely linked to those earlier tests, and differences by age were sharper than past work had shown.",
       "summaryMode": "llm",
       "summaryProvider": "llm",
       "slug": "after-heavy-rains-a-notable-share-of-teens-felt-okay-in-parts-of-life-bu"
@@ -10287,7 +10286,7 @@
       "abstract": "Concerns about the impact of social media on young-adult mental health persists despite weak and inconclusive empirical evidence. In this study, we aimed to replicate a highly cited study showing improved well-being after limiting time on social media. Contrary to the original findings, instructing young adults to limit social media use to 30 min or 60 min a day did not enhance well-being compared with young adults using it as usual. In three studies, we tested sources of heterogeneity in study instructions (e.g., limiting social media to real-life acquaintances) and individual differences (online anonymity, student status) and found no evidence of impact on well-being over 3 weeks. A key problem was low adherence to time limits. In a fourth study, we added daily reminders, but close to 95% of participants still failed to adhere to social media time limits. The practicality of social media time limits as an intervention to enhance well-being is discussed.",
       "abstractSource": "crossref",
       "headline": "A 30- or 60-minute social-media cap did not make young adults feel better",
-      "plainSummary": "Four studies failed to repeat a widely cited result in which young adults felt better after a social-media cap. Staying at or under 30 or 60 minutes a day did not improve well-being compared with usual use, including checks of different instructions and of anonymity and student status over three weeks, and compliance was poor: daily reminders still left close to 95% of people over the limit.",
+      "plainSummary": "Four studies failed to repeat a widely cited result in which young adults felt better after a social-media cap. Asking young adults to stay at or under 30 or 60 minutes a day did not improve well-being compared with usual use, including checks of different instructions and of anonymity and student status over three weeks, and compliance was poor: daily reminders still left close to 95% of people over the limit.",
       "bullets": [
         "Four studies with young adults tried to replicate a social-media time-limit intervention",
         "Caps of 30 or 60 minutes a day did not improve well-being versus using apps as usual",
@@ -10353,7 +10352,7 @@
           "evidence": ""
         }
       },
-      "summary": "Four studies failed to repeat a widely cited result in which young adults felt better after a social-media cap. Staying at or under 30 or 60 minutes a day did not improve well-being compared with usual use, including checks of different instructions and of anonymity and student status over three weeks, and compliance was poor: daily reminders still left close to 95% of people over the limit.",
+      "summary": "Four studies failed to repeat a widely cited result in which young adults felt better after a social-media cap. Asking young adults to stay at or under 30 or 60 minutes a day did not improve well-being compared with usual use, including checks of different instructions and of anonymity and student status over three weeks, and compliance was poor: daily reminders still left close to 95% of people over the limit.",
       "summaryMode": "llm",
       "summaryProvider": "llm",
       "slug": "a-30-or-60-minute-social-media-cap-did-not-make-young-adults-feel-better"
