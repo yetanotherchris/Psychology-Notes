@@ -98,9 +98,28 @@ Monday runs in this order:
 
 Grok Bot acts only on issues opened by yetanotherchris, or on issues that carry a maintainer-applied label such as `instapsych`. Issues from anyone else are left untouched. If Gemini opens issues from another account, label them `instapsych`.
 
+## Auditing
+
+Audits compare each paper's AI-generated **Quick** and **Findings** fields in `public/data/papers.json` against its source `title` and `abstract` for factual errors, invented claims, wrong numbers, reversed effects, or overstatements.
+
+When opening a GitHub issue for problems found during an audit, use this template:
+
+- **Title:** `InstaPsych: <brief summary of issues> (YYYY-MM-DD)` — always start with `InstaPsych: ` and put the audit date in brackets at the end.
+- **Description:** Include the audit date near the top (e.g. `**Audit date:** YYYY-MM-DD`), followed by a brief summary and each flagged paper with its `id`/`slug`, the affected field (`headline`, `quickSummary`, `quickPoints`, `plainSummary`, or `bullets`), what conflicts with the abstract, and the relevant quote or correction.
+
 ## Plain-language cards
 
 The committed seed is already rewritten: every paper has a findings headline, a one-to-two sentence summary, bullets, a shorter Quick overview with three points, and topic tags (`summaryMode` is `llm`). Those rewrites are stored in `public/data/papers.json`.
+
+### `papers.json` card structure
+
+`public/data/papers.json` holds top-level feed metadata (`generatedAt`, `asOf`, `shuffleSeed`, `journals`) and a `papers` array. Each paper entry maps to the three card faces:
+
+- **Quick:** `headline`, `quickSummary`, `quickPoints` (3 one-line points)
+- **Findings:** `headline`, `plainSummary` (also mirrored in `summary`), `bullets` (3–5 key facts)
+- **Abstract:** `title`, `abstract`, `authors`, `journal`, `published`, `doi`, `url`, `studyDetails`, `openAccess`, `openPractices`
+
+Full field rules live in [`BOT_INSTRUCTIONS.md`](BOT_INSTRUCTIONS.md).
 
 A later fetch uses a chat model when a key is set. Copy `.env.example` to `.env` and set one key. The provider is chosen automatically from whichever key is present, or you can force it:
 
