@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2025.11.003
 - **Paper:** https://doi.org/10.1016/j.tics.2025.11.003
 - **Free copy:** https://doi.org/10.1016/j.tics.2025.11.003
-- **Tags:** #wellbeing #emotion #health
+- **Tags:** #wellbeing #emotion #health #learning
 - **Open science:** Open access (hybrid)
 
 ## Quick

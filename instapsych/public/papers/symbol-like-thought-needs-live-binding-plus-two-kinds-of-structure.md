@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000592
 - **Paper:** https://doi.org/10.1037/rev0000592
 - **Free copy:** https://doi.org/10.1037/rev0000592
-- **Tags:** #cognition #learning #neuroscience
+- **Tags:** #cognition #learning #neuroscience #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

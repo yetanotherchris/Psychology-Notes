@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291726103948
 - **Paper:** https://doi.org/10.1017/s0033291726103948
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4EEDAF5FC540D1EDB831F0EBC6F9DB25/S0033291726103948a.pdf/div-class-title-elevated-c-reactive-protein-is-associated-with-suicide-attempts-in-youth-with-bipolar-disorder-div.pdf
-- **Tags:** #mental-health #clinical #health #development
+- **Tags:** #mental health #clinical #health #development #depression #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70160
 - **Paper:** https://doi.org/10.1111/desc.70160
 - **Free copy:** https://doi.org/10.1111/desc.70160
-- **Tags:** #development #memory #cognition
+- **Tags:** #development #memory #cognition #perception #bias
 - **Open science:** Open access (hybrid)
 
 ## Quick

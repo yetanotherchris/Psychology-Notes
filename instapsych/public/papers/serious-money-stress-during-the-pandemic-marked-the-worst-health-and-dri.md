@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/amp0001044
 - **Paper:** https://doi.org/10.1037/amp0001044
 - **Free copy:** https://doi.org/10.1037/amp0001044
-- **Tags:** #stress #mental-health #health #social
+- **Tags:** #stress #mental health #health #social #therapy #depression
 - **Open science:** Open access (hybrid)
 
 ## Quick

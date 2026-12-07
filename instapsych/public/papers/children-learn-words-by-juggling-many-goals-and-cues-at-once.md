@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2025.12.005
 - **Paper:** https://doi.org/10.1016/j.tics.2025.12.005
 - **Free copy:** https://doi.org/10.1016/j.tics.2025.12.005
-- **Tags:** #language #learning #development #cognition
+- **Tags:** #language #learning #development #cognition #motivation #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

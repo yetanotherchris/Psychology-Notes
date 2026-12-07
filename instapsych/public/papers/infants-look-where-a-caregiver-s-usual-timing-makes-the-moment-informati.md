@@ -4,7 +4,7 @@
 - **Journal:** Child Development
 - **DOI:** https://doi.org/10.1111/cdev.70012
 - **Paper:** https://doi.org/10.1111/cdev.70012
-- **Tags:** #development #perception #learning
+- **Tags:** #development #perception #learning #cognition
 - **Open science:** None reported
 
 ## Quick

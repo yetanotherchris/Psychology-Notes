@@ -1,6 +1,7 @@
 import { bucketOf } from './order.js';
 import { SITE_NAME, siteUrl } from './site.js';
 import { studyChipParts } from './study.js';
+import { tagLabel } from './tags.js';
 import {
   escapeHtml,
   formatAuthors,
@@ -130,7 +131,7 @@ export function renderCard(paper, journal = {}) {
   const citations = formatCitations(paper.citedByCount);
   const authors = formatAuthors(paper.authors);
   const tags = (paper.tags || []).map((tag) => (
-    `<button type="button" data-tag="${escapeHtml(tag)}" class="${CHIP} cursor-pointer !px-2 !py-0.5 text-xs transition-colors hover:border-zinc-500 hover:bg-zinc-100 dark:hover:border-zinc-400 dark:hover:bg-zinc-800">#${escapeHtml(tag)}</button>`
+    `<button type="button" data-tag="${escapeHtml(tag)}" class="${CHIP} cursor-pointer !px-2 !py-0.5 text-xs transition-colors hover:border-zinc-500 hover:bg-zinc-100 dark:hover:border-zinc-400 dark:hover:bg-zinc-800">#${escapeHtml(tagLabel(tag))}</button>`
   )).join('');
   const points = (paper.quickPoints || []).map((item) => `<li>${escapeHtml(item)}</li>`).join('');
   const bullets = (paper.bullets || []).map((item) => `<li>${escapeHtml(item)}</li>`).join('');
@@ -198,7 +199,7 @@ export function renderItems(all, start, slice, journalsById, asOf, { sections = 
   return html;
 }
 
-const ABOUT_COPY = 'InstaPsych provides summaries of new papers from twenty-six leading psychology journals. Updated every Monday.';
+const ABOUT_COPY = 'InstaPsych provides summaries of new papers from twenty-eight leading psychology journals. Updated every Monday.';
 const ABOUT_HREF = 'https://github.com/yetanotherchris/Psychology-Notes/blob/main/instapsych/README.md';
 
 function aboutSection() {
@@ -235,7 +236,7 @@ export function renderShell({ journals, tags }) {
   const tagChips = [
     `<button type="button" data-tag="" class="${CHIP}" aria-pressed="true">All topics</button>`,
     ...tags.map((tag) => (
-      `<button type="button" data-tag="${escapeHtml(tag)}" class="${CHIP}" aria-pressed="false">#${escapeHtml(tag)}</button>`
+      `<button type="button" data-tag="${escapeHtml(tag)}" class="${CHIP}" aria-pressed="false">#${escapeHtml(tagLabel(tag))}</button>`
     )),
   ].join('');
 

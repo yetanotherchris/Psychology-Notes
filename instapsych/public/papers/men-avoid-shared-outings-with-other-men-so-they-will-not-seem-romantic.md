@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976251396084
 - **Paper:** https://doi.org/10.1177/09567976251396084
 - **Free copy:** https://ink.library.smu.edu.sg/context/lkcsb_research/article/8808/viewcontent/Persistence_of_Homophobia_in_Mens_Friendship_Norms_av.pdf
-- **Tags:** #relationships #social #identity #bias
+- **Tags:** #relationships #social #identity #bias #anxiety #attachment
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000430
 - **Paper:** https://doi.org/10.1037/bul0000430
 - **Free copy:** https://doi.org/10.1037/bul0000430
-- **Tags:** #personality #perception #methods
+- **Tags:** #personality #perception #methods #learning #relationships #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

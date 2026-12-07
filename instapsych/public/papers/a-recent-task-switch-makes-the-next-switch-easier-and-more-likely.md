@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2026.106458
 - **Paper:** https://doi.org/10.1016/j.cognition.2026.106458
 - **Free copy:** https://www.sciencedirect.com/science/article/pii/S0010027726000247/pdf
-- **Tags:** #cognition #learning
+- **Tags:** #cognition #learning #decision
 - **Open science:** Open access (hybrid)
 
 ## Quick

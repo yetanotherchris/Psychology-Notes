@@ -4,7 +4,7 @@
 - **Journal:** American Psychologist
 - **DOI:** https://doi.org/10.1037/amp0001537
 - **Paper:** https://doi.org/10.1037/amp0001537
-- **Tags:** #learning #cognition #methods
+- **Tags:** #learning #cognition #methods #attachment
 - **Open science:** None reported
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/emo0001530
 - **Paper:** https://doi.org/10.1037/emo0001530
 - **Free copy:** https://doi.org/10.1037/emo0001530
-- **Tags:** #stress #health #emotion
+- **Tags:** #stress #health #emotion #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000533
 - **Paper:** https://doi.org/10.1037/bul0000533
 - **Free copy:** https://doi.org/10.1037/bul0000533
-- **Tags:** #mental-health #social #relationships #clinical
+- **Tags:** #mental health #social #relationships #clinical #therapy #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

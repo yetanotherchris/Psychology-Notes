@@ -4,7 +4,7 @@
 - **Journal:** Journal of Personality and Social Psychology
 - **DOI:** https://doi.org/10.1037/pspi0000469
 - **Paper:** https://doi.org/10.1037/pspi0000469
-- **Tags:** #emotion #social #relationships #culture
+- **Tags:** #emotion #social #relationships #culture #learning #perception
 - **Open science:** None reported
 
 ## Quick

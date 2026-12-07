@@ -1,5 +1,6 @@
 import { extractiveSummary, splitSentences } from './summary.js';
 import { fallbackCard, parseCardRewrite, sharesLongPhrase } from './rewrite.js';
+import { MAX_TAGS, MIN_TAGS, TAGS } from './tags.js';
 
 const SYSTEM = 'You explain psychology research in plain English. You never invent results.';
 
@@ -30,7 +31,7 @@ plainSummary: 1 or 2 sentences in everyday words. Do not copy 8 or more words in
 bullets: 3 to 5 short key facts covering the sample, the method, the main result, and why it matters.
 quickSummary: 1 or 2 sentences, shorter than plainSummary, and not a copy of it. Do not reuse 8 or more words in a row from plainSummary.
 quickPoints: exactly 3 points, each 2 to 12 words and one line. Do not copy a bullet or paste a sentence from plainSummary.
-tags: 2 to 4 ids from this list only: attachment, loneliness, development, clinical, cognition, social, wellbeing, emotion, memory, personality, relationships, neuroscience, methods, culture, decision, learning, mental-health, perception, language, motivation, health, stress, bias, identity
+tags: ${MIN_TAGS} to ${MAX_TAGS} ids from this list only: ${TAGS.join(', ')}
 
 Do not invent findings. Do not open with "This paper", "The authors", or "Researchers".
 

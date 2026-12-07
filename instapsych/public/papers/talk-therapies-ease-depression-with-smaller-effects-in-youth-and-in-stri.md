@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/amp0001250
 - **Paper:** https://doi.org/10.1037/amp0001250
 - **Free copy:** https://research.vu.nl/en/publications/0d38ad29-603a-43e2-a195-8a236a843d31
-- **Tags:** #mental-health #clinical #development
+- **Tags:** #mental health #clinical #development #therapy #depression #bias
 - **Open science:** Open access (green)
 
 ## Quick

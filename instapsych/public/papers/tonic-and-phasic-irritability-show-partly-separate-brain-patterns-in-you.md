@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/jcpp.70227
 - **Paper:** https://doi.org/10.1111/jcpp.70227
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13787041/
-- **Tags:** #development #emotion #neuroscience #mental-health
+- **Tags:** #development #emotion #neuroscience #mental health #methods
 - **Open science:** Open access (green)
 
 ## Quick

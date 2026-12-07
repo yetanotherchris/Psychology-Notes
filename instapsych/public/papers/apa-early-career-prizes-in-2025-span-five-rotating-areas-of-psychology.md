@@ -4,7 +4,7 @@
 - **Journal:** American Psychologist
 - **DOI:** https://doi.org/10.1037/h0101962
 - **Paper:** https://doi.org/10.1037/h0101962
-- **Tags:** #neuroscience #cognition #social #personality
+- **Tags:** #neuroscience #cognition #social #personality #mental health #learning
 - **Open science:** None reported
 
 ## Quick

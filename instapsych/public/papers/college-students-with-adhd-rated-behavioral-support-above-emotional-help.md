@@ -4,7 +4,7 @@
 - **Journal:** Journal of Attention Disorders
 - **DOI:** https://doi.org/10.1177/10870547261468105
 - **Paper:** https://doi.org/10.1177/10870547261468105
-- **Tags:** #mental-health #cognition #clinical
+- **Tags:** #mental health #cognition #clinical #adhd #learning #emotion
 - **Open science:** None reported
 
 ## Quick

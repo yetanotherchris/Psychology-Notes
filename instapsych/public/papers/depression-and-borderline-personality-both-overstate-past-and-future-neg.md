@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261426975
 - **Paper:** https://doi.org/10.1177/21677026261426975
 - **Free copy:** https://doi.org/10.1177/21677026261426975
-- **Tags:** #mental-health #emotion #clinical #memory
+- **Tags:** #mental health #emotion #clinical #memory #personality disorders #depression
 - **Open science:** Open access (hybrid)
 
 ## Quick

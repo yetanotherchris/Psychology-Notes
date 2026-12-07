@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000467
 - **Paper:** https://doi.org/10.1037/rev0000467
 - **Free copy:** https://psyarxiv.com/2qmhg/download
-- **Tags:** #neuroscience #cognition #motivation
+- **Tags:** #neuroscience #cognition #motivation #methods
 - **Open science:** Open access (green)
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Journal of Psychopathology and Clinical Science
 - **DOI:** https://doi.org/10.1037/abn0001032
 - **Paper:** https://doi.org/10.1037/abn0001032
-- **Tags:** #mental-health #clinical #personality #relationships
+- **Tags:** #mental health #clinical #personality #relationships #therapy #personality disorders
 - **Open science:** None reported
 
 ## Quick

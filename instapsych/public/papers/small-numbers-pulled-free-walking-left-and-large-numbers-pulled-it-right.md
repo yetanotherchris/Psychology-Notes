@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2026.106473
 - **Paper:** https://doi.org/10.1016/j.cognition.2026.106473
 - **Free copy:** https://doi.org/10.1016/j.cognition.2026.106473
-- **Tags:** #cognition #perception #decision
+- **Tags:** #cognition #perception #decision #memory #emotion #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

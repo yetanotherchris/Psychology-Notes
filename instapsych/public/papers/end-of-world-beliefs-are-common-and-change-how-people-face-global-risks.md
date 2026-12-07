@@ -4,7 +4,7 @@
 - **Journal:** Journal of Personality and Social Psychology
 - **DOI:** https://doi.org/10.1037/pspi0000519
 - **Paper:** https://doi.org/10.1037/pspi0000519
-- **Tags:** #culture #perception #social #decision
+- **Tags:** #culture #perception #social #decision #methods
 - **Open science:** Preregistered
 
 ## Quick

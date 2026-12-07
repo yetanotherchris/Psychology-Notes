@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0002013
 - **Paper:** https://doi.org/10.1037/xge0002013
 - **Free copy:** https://doi.org/10.1037/xge0002013
-- **Tags:** #language #perception #cognition
+- **Tags:** #language #perception #cognition #clinical #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

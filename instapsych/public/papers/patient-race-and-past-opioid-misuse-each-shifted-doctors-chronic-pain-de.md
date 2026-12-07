@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/hea0001477
 - **Paper:** https://doi.org/10.1037/hea0001477
 - **Free copy:** https://doi.org/10.1037/hea0001477
-- **Tags:** #bias #health #decision #clinical
+- **Tags:** #bias #health #decision #clinical #therapy #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

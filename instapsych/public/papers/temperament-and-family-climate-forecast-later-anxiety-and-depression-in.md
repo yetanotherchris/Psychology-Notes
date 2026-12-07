@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/jcpp.13731
 - **Paper:** https://doi.org/10.1111/jcpp.13731
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcpp.13731
-- **Tags:** #mental-health #cognition #clinical #development
+- **Tags:** #mental health #cognition #clinical #development #adhd #depression
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/amp0001237
 - **Paper:** https://doi.org/10.1037/amp0001237
 - **Free copy:** https://www.zora.uzh.ch/handle/20.500.14742/214978
-- **Tags:** #emotion #culture #mental-health #wellbeing
+- **Tags:** #emotion #culture #mental health #wellbeing #depression #loneliness
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

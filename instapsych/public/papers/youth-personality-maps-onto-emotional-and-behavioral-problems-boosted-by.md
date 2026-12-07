@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000515
 - **Paper:** https://doi.org/10.1037/bul0000515
 - **Free copy:** https://doi.org/10.1037/bul0000515
-- **Tags:** #personality #development #mental-health #clinical
+- **Tags:** #personality #development #mental health #clinical #autism #psychosis
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

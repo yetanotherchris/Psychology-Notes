@@ -4,7 +4,7 @@
 - **Journal:** Psychological Bulletin
 - **DOI:** https://doi.org/10.1037/bul0000537
 - **Paper:** https://doi.org/10.1037/bul0000537
-- **Tags:** #memory #emotion #learning #clinical
+- **Tags:** #memory #emotion #learning #clinical #methods
 - **Open science:** None reported
 
 ## Quick

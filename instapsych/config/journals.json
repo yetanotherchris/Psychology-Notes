@@ -191,6 +191,22 @@
       "issn": ["1050-3307", "1468-4381"],
       "openAlexId": "S204777700",
       "color": "#3d6b4f"
+    },
+    {
+      "id": "jccp",
+      "name": "Journal of Consulting and Clinical Psychology",
+      "shortName": "JCCP",
+      "issn": ["0022-006X", "1939-2117"],
+      "openAlexId": "S118719888",
+      "color": "#c45c4a"
+    },
+    {
+      "id": "jpd",
+      "name": "Journal of Personality Disorders",
+      "shortName": "J. Pers. Disord.",
+      "issn": ["0885-579X", "1943-2763"],
+      "openAlexId": "S157766733",
+      "color": "#5c4a8a"
     }
   ]
 }

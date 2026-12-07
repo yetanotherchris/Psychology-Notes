@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-025-02157-x
 - **Paper:** https://doi.org/10.1038/s41562-025-02157-x
 - **Free copy:** https://www.nature.com/articles/s41562-025-02157-x.pdf
-- **Tags:** #neuroscience #cognition
+- **Tags:** #neuroscience #cognition #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Journal of Applied Psychology
 - **DOI:** https://doi.org/10.1037/apl0001401
 - **Paper:** https://doi.org/10.1037/apl0001401
-- **Tags:** #social #decision #relationships
+- **Tags:** #social #decision #relationships #bias #emotion
 - **Open science:** None reported
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspp0000420
 - **Paper:** https://doi.org/10.1037/pspp0000420
 - **Free copy:** https://doi.org/10.1037/pspp0000420
-- **Tags:** #personality #social #cognition
+- **Tags:** #personality #social #cognition #perception #emotion
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

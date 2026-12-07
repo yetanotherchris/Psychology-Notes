@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/amp0001661
 - **Paper:** https://doi.org/10.1037/amp0001661
 - **Free copy:** https://doi.org/10.31219/osf.io/eyfsc
-- **Tags:** #mental-health #identity #social
+- **Tags:** #mental health #identity #social #relationships #health
 - **Open science:** Open access (green)
 
 ## Quick

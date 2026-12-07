@@ -4,7 +4,7 @@
 - **Journal:** Developmental Science
 - **DOI:** https://doi.org/10.1111/desc.70145
 - **Paper:** https://doi.org/10.1111/desc.70145
-- **Tags:** #development #cognition
+- **Tags:** #development #cognition #learning #social
 - **Open science:** None reported
 
 ## Quick

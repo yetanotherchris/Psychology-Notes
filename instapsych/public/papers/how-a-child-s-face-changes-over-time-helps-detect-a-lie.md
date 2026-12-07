@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70263
 - **Paper:** https://doi.org/10.1111/desc.70263
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.70263
-- **Tags:** #development #emotion #social #cognition
+- **Tags:** #development #emotion #social #cognition #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

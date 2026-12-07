@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/emo0000946
 - **Paper:** https://doi.org/10.1037/emo0000946
 - **Free copy:** https://lirias.kuleuven.be/retrieve/487ce7f0-bbd7-4251-9dd0-8b512c70d732
-- **Tags:** #emotion #mental-health #cognition
+- **Tags:** #emotion #mental health #cognition #relationships #methods
 - **Open science:** Open access (green)
 
 ## Quick

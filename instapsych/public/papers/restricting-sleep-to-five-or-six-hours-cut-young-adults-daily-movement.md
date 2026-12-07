@@ -4,7 +4,7 @@
 - **Journal:** Health Psychology
 - **DOI:** https://doi.org/10.1037/hea0001360
 - **Paper:** https://doi.org/10.1037/hea0001360
-- **Tags:** #health #wellbeing
+- **Tags:** #health #wellbeing #clinical #methods
 - **Open science:** Preregistered
 
 ## Quick

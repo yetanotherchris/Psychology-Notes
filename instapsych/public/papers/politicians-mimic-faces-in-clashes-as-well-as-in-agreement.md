@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/emo0001445
 - **Paper:** https://doi.org/10.1037/emo0001445
 - **Free copy:** https://osf.io/y2b9k
-- **Tags:** #emotion #social #perception
+- **Tags:** #emotion #social #perception #motivation
 - **Open science:** Open access (green)
 
 ## Quick

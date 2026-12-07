@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261424222
 - **Paper:** https://doi.org/10.1177/21677026261424222
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13233014/
-- **Tags:** #clinical #mental-health #methods
+- **Tags:** #clinical #mental health #methods #therapy
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2026.10.003
 - **Paper:** https://doi.org/10.1016/j.tics.2026.10.003
 - **Free copy:** https://doi.org/10.1016/j.tics.2026.10.003
-- **Tags:** #neuroscience #cognition #methods
+- **Tags:** #neuroscience #cognition #methods #emotion #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

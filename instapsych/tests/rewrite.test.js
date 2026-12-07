@@ -14,14 +14,40 @@ const card = {
 
 test('ADHD, autism, and psychiatry wording get clinical topic tags', () => {
   const adhd = guessTags('ADHD symptoms and hyperactivity in adults');
+  assert.ok(adhd.includes('adhd'));
   assert.ok(adhd.includes('mental-health'));
   assert.ok(adhd.includes('cognition'));
   const autism = guessTags('Autistic children and autism spectrum traits');
+  assert.ok(autism.includes('autism'));
   assert.ok(autism.includes('mental-health'));
   assert.ok(autism.includes('development'));
   const psychiatry = guessTags('A psychiatry trial of psychiatric treatment');
+  assert.ok(psychiatry.includes('psychiatry'));
   assert.ok(psychiatry.includes('mental-health'));
   assert.ok(psychiatry.includes('clinical'));
+});
+
+test('new topic rules tag therapy, personality disorders, psychosis, depression, and anxiety', () => {
+  const therapy = guessTags('A randomized trial of CBT and psychodynamic psychotherapy versus counselling');
+  assert.ok(therapy.includes('therapy'));
+  const personality = guessTags('Borderline personality disorder and narcissistic traits in cluster B samples');
+  assert.ok(personality.includes('personality-disorders'));
+  const psychosis = guessTags('First-episode psychosis and schizophrenia symptoms');
+  assert.ok(psychosis.includes('psychosis'));
+  assert.equal(psychosis.includes('personality-disorders'), false);
+  const depression = guessTags('Major depression and depressive symptoms after treatment');
+  assert.ok(depression.includes('depression'));
+  const anxiety = guessTags('Social anxiety, panic attacks, and phobia scores');
+  assert.ok(anxiety.includes('anxiety'));
+});
+
+test('psychosocial wording does not get a psychosis tag, and generic depressed scores do not get depression', () => {
+  const social = guessTags('Psychosocial support and psychosomatic symptoms in students');
+  assert.equal(social.includes('psychosis'), false);
+  const stats = guessTags('Mean scores were depressed relative to the control group after the task');
+  assert.equal(stats.includes('depression'), false);
+  const pathology = guessTags('General psychopathology scores rose in the clinical sample');
+  assert.equal(pathology.includes('personality-disorders'), false);
 });
 
 test('a fenced JSON card is accepted', () => {
@@ -49,6 +75,6 @@ test('no key produces an extractive card that is not the paper title', async () 
     'sleep and the learning of names',
   );
   assert.ok(result.bullets.length >= 3 && result.bullets.length <= 5);
-  assert.ok(result.tags.length >= 2 && result.tags.length <= 4);
+  assert.ok(result.tags.length >= 2 && result.tags.length <= 6);
   assert.equal(fallbackCard('Sleep and the learning of names', abstract).summaryMode, 'extractive');
 });

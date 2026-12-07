@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/jcpp.70085
 - **Paper:** https://doi.org/10.1111/jcpp.70085
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcpp.70085
-- **Tags:** #mental-health #development #clinical
+- **Tags:** #mental health #development #clinical #psychiatry #depression #anxiety
 - **Open science:** Open access (hybrid)
 
 ## Quick

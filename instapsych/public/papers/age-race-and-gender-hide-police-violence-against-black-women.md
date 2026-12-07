@@ -4,7 +4,7 @@
 - **Journal:** Perspectives on Psychological Science
 - **DOI:** https://doi.org/10.1177/17456916241277554
 - **Paper:** https://doi.org/10.1177/17456916241277554
-- **Tags:** #bias #identity #social #development
+- **Tags:** #bias #identity #social #development #emotion #cognition
 - **Open science:** None reported
 
 ## Quick

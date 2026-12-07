@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-025-02350-y
 - **Paper:** https://doi.org/10.1038/s41562-025-02350-y
 - **Free copy:** https://www.nature.com/articles/s41562-025-02350-y.pdf
-- **Tags:** #learning #culture #development #cognition
+- **Tags:** #learning #culture #development #cognition #social #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

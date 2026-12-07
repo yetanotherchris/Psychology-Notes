@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001946
 - **Paper:** https://doi.org/10.1037/xge0001946
 - **Free copy:** https://doi.org/10.1037/xge0001946
-- **Tags:** #perception #language #cognition
+- **Tags:** #perception #language #cognition #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

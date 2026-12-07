@@ -4,7 +4,7 @@
 - **Journal:** Annual Review of Psychology
 - **DOI:** https://doi.org/10.1146/annurev-psych-061726-090414
 - **Paper:** https://doi.org/10.1146/annurev-psych-061726-090414
-- **Tags:** #social #motivation #cognition
+- **Tags:** #social #motivation #cognition #development #methods
 - **Open science:** None reported
 
 ## Quick

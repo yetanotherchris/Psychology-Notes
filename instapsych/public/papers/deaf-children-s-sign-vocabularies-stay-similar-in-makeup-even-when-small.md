@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70169
 - **Paper:** https://doi.org/10.1111/desc.70169
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13339823/
-- **Tags:** #language #development #learning
+- **Tags:** #language #development #learning #social #cognition
 - **Open science:** Open access (green)
 
 ## Quick

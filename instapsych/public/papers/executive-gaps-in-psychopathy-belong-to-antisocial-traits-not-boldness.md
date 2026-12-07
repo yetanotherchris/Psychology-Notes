@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291724001259
 - **Paper:** https://doi.org/10.1017/s0033291724001259
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3A7351EAF4656C120C26F4137D8D3EAE/S0033291724001259a.pdf/div-class-title-executive-functions-in-psychopathy-a-meta-analysis-of-inhibition-planning-shifting-and-working-memory-performance-div.pdf
-- **Tags:** #personality #cognition #clinical
+- **Tags:** #personality #cognition #clinical #personality disorders #mental health #memory
 - **Open science:** Open access (hybrid)
 
 ## Quick

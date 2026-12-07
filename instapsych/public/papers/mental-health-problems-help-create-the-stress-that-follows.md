@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000390
 - **Paper:** https://doi.org/10.1037/bul0000390
 - **Free copy:** https://doi.org/10.1037/bul0000390
-- **Tags:** #mental-health #clinical #stress #social
+- **Tags:** #mental health #clinical #stress #social #depression #anxiety
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

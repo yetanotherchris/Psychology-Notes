@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2026.106675
 - **Paper:** https://doi.org/10.1016/j.cognition.2026.106675
 - **Free copy:** https://doi.org/10.1016/j.cognition.2026.106675
-- **Tags:** #language #cognition
+- **Tags:** #language #cognition #decision #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

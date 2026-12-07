@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1080/10503307.2022.2152397
 - **Paper:** https://doi.org/10.1080/10503307.2022.2152397
 - **Free copy:** https://doi.org/10.1080/10503307.2022.2152397
-- **Tags:** #mental-health #clinical #emotion #cognition
+- **Tags:** #mental health #clinical #emotion #cognition #therapy #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

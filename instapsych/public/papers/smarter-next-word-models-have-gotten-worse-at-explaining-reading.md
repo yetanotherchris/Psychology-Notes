@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2026.05.008
 - **Paper:** https://doi.org/10.1016/j.tics.2026.05.008
 - **Free copy:** https://doi.org/10.1016/j.tics.2026.05.008
-- **Tags:** #language #cognition #learning
+- **Tags:** #language #cognition #learning #memory #motivation #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

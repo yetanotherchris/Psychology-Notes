@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000428
 - **Paper:** https://doi.org/10.1037/met0000428
 - **Free copy:** https://pure.uva.nl/ws/files/225455641/p.pdf
-- **Tags:** #methods #cognition
+- **Tags:** #methods #cognition #language #motivation
 - **Open science:** Open access (green)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspp0000600
 - **Paper:** https://doi.org/10.1037/pspp0000600
 - **Free copy:** https://files.osf.io/v1/resources/r8tx6_v3/providers/osfstorage/687b99c8a9e11d7b878e88a9?action=download&direct&version=2
-- **Tags:** #personality #language #identity #culture
+- **Tags:** #personality #language #identity #culture #cognition #methods
 - **Open science:** Open access (green)
 
 ## Quick

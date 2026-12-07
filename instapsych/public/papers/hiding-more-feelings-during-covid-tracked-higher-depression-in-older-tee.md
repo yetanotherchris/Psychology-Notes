@@ -4,7 +4,7 @@
 - **Journal:** Journal of Child Psychology and Psychiatry
 - **DOI:** https://doi.org/10.1111/jcpp.14027
 - **Paper:** https://doi.org/10.1111/jcpp.14027
-- **Tags:** #emotion #mental-health #development
+- **Tags:** #emotion #mental health #development #depression #cognition #methods
 - **Open science:** None reported
 
 ## Quick

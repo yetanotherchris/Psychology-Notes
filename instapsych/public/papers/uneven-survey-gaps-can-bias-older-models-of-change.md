@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000766
 - **Paper:** https://doi.org/10.1037/met0000766
 - **Free copy:** https://osf.io/4enj3_v1/download
-- **Tags:** #methods #development #health
+- **Tags:** #methods #development #health #social
 - **Open science:** Open access (green)
 
 ## Quick

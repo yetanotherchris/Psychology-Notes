@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-040325-025951
 - **Paper:** https://doi.org/10.1146/annurev-psych-040325-025951
 - **Free copy:** https://doi.org/10.1146/annurev-psych-040325-025951
-- **Tags:** #social #cognition #emotion
+- **Tags:** #social #cognition #emotion #motivation #development #culture
 - **Open science:** Open access (hybrid)
 
 ## Quick

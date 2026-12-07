@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2025.11.002
 - **Paper:** https://doi.org/10.1016/j.tics.2025.11.002
 - **Free copy:** https://doi.org/10.1016/j.tics.2025.11.002
-- **Tags:** #cognition #bias #culture #social
+- **Tags:** #cognition #bias #culture #social #perception #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

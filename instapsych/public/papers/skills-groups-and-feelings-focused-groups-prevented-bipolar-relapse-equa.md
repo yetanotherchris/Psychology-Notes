@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2024.1310
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2024.1310
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/instance/11154370/bin/jamapsychiatry-e241310-s001.pdf
-- **Tags:** #mental-health #clinical #emotion #social
+- **Tags:** #mental health #clinical #emotion #social #psychiatry #therapy
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

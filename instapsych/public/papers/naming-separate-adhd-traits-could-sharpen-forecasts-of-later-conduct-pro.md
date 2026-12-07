@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1176/appi.ajp.20251165
 - **Paper:** https://doi.org/10.1176/appi.ajp.20251165
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13004639/pdf/nihms-2125526.pdf
-- **Tags:** #mental-health #clinical #development #cognition
+- **Tags:** #mental health #clinical #development #cognition #adhd #decision
 - **Open science:** Open access (green)
 
 ## Quick

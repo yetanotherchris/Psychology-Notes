@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspa0000443
 - **Paper:** https://doi.org/10.1037/pspa0000443
 - **Free copy:** https://osf.io/h2xts/download
-- **Tags:** #motivation #learning #personality #cognition
+- **Tags:** #motivation #learning #personality #cognition #emotion #social
 - **Open science:** Open access (green)
 
 ## Quick

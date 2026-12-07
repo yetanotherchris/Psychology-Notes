@@ -4,7 +4,7 @@
 - **Journal:** Journal of Applied Psychology
 - **DOI:** https://doi.org/10.1037/apl0001309
 - **Paper:** https://doi.org/10.1037/apl0001309
-- **Tags:** #health #learning #methods #stress
+- **Tags:** #health #learning #methods #stress #motivation #wellbeing
 - **Open science:** None reported
 
 ## Quick

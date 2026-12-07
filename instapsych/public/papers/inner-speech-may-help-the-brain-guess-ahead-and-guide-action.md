@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000607
 - **Paper:** https://doi.org/10.1037/rev0000607
 - **Free copy:** https://doi.org/10.1037/rev0000607
-- **Tags:** #language #cognition #neuroscience
+- **Tags:** #language #cognition #neuroscience #perception #motivation #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

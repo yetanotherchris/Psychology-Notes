@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000591
 - **Paper:** https://doi.org/10.1037/rev0000591
 - **Free copy:** https://doi.org/10.1037/rev0000591
-- **Tags:** #cognition #methods #neuroscience
+- **Tags:** #cognition #methods #neuroscience #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001708
 - **Paper:** https://doi.org/10.1037/xge0001708
 - **Free copy:** https://hal.science/hal-04753515/document
-- **Tags:** #cognition #perception #neuroscience
+- **Tags:** #cognition #perception #neuroscience #decision
 - **Open science:** Open access (green)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/hea0001543
 - **Paper:** https://doi.org/10.1037/hea0001543
 - **Free copy:** https://doi.org/10.1037/hea0001543
-- **Tags:** #health #mental-health #social #clinical
+- **Tags:** #health #mental health #social #clinical #depression #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

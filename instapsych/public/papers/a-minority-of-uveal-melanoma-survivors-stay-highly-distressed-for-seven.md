@@ -4,7 +4,7 @@
 - **Journal:** Health Psychology
 - **DOI:** https://doi.org/10.1037/hea0001270
 - **Paper:** https://doi.org/10.1037/hea0001270
-- **Tags:** #clinical #emotion #health #mental-health
+- **Tags:** #clinical #emotion #health #mental health #depression #anxiety
 - **Open science:** None reported
 
 ## Quick

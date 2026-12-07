@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026241289927
 - **Paper:** https://doi.org/10.1177/21677026241289927
 - **Free copy:** https://pure.amsterdamumc.nl/files/136905002/Delay-discounting-and-risk-tolerance-in-obsessive-compulsive-disorder.pdf
-- **Tags:** #mental-health #clinical #decision #emotion
+- **Tags:** #mental health #clinical #decision #emotion #depression #anxiety
 - **Open science:** Open access (green)
 
 ## Quick

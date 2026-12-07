@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/amp0000879
 - **Paper:** https://doi.org/10.1037/amp0000879
 - **Free copy:** https://doi.org/10.1037/amp0000879
-- **Tags:** #methods #cognition
+- **Tags:** #methods #cognition #motivation
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

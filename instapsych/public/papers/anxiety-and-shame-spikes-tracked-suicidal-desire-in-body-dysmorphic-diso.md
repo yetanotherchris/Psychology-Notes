@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0001054
 - **Paper:** https://doi.org/10.1037/abn0001054
 - **Free copy:** https://doi.org/10.1037/abn0001054
-- **Tags:** #clinical #emotion #mental-health
+- **Tags:** #clinical #emotion #mental health #anxiety #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

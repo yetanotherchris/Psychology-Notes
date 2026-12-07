@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-025-02336-w
 - **Paper:** https://doi.org/10.1038/s41562-025-02336-w
 - **Free copy:** https://www.nature.com/articles/s41562-025-02336-w.pdf
-- **Tags:** #language #cognition #methods
+- **Tags:** #language #cognition #methods #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Journal of Personality and Social Psychology
 - **DOI:** https://doi.org/10.1037/pspa0000428
 - **Paper:** https://doi.org/10.1037/pspa0000428
-- **Tags:** #social #culture #relationships #identity
+- **Tags:** #social #culture #relationships #identity #personality disorders #methods
 - **Open science:** None reported
 
 ## Quick

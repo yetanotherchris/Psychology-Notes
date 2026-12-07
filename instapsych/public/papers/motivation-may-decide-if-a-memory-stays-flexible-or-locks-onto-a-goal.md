@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-032525-031744
 - **Paper:** https://doi.org/10.1146/annurev-psych-032525-031744
 - **Free copy:** https://doi.org/10.1146/annurev-psych-032525-031744
-- **Tags:** #motivation #memory #neuroscience #learning
+- **Tags:** #motivation #memory #neuroscience #learning #clinical #perception
 - **Open science:** Open access (hybrid)
 
 ## Quick

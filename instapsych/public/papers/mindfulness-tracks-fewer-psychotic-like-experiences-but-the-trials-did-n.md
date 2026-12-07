@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291725103061
 - **Paper:** https://doi.org/10.1017/s0033291725103061
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E39DE35C9161AA3CAEF57F270BC05E47/S0033291725103061a.pdf/div-class-title-mindfulness-and-psychotic-like-experiences-in-nonclinical-populations-a-systematic-review-and-two-meta-analyses-div.pdf
-- **Tags:** #mental-health #clinical #wellbeing
+- **Tags:** #mental health #clinical #wellbeing #psychosis #personality #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

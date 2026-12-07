@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1176/appi.ajp.20260007
 - **Paper:** https://doi.org/10.1176/appi.ajp.20260007
 - **Free copy:** https://www.research.ed.ac.uk/files/704192999/Murphy_et_al._2026.pdf
-- **Tags:** #mental-health #clinical #development #emotion
+- **Tags:** #mental health #clinical #development #emotion #psychiatry #psychosis
 - **Open science:** Open access (green)
 
 ## Quick

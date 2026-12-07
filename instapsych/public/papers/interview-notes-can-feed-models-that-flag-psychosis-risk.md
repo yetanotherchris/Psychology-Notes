@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0001160
 - **Paper:** https://doi.org/10.1037/abn0001160
 - **Free copy:** https://doi.org/10.1037/abn0001160
-- **Tags:** #clinical #mental-health #methods
+- **Tags:** #clinical #mental health #methods #psychosis #language #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

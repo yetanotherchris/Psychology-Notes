@@ -4,7 +4,7 @@
 - **Journal:** Emotion
 - **DOI:** https://doi.org/10.1037/emo0001600
 - **Paper:** https://doi.org/10.1037/emo0001600
-- **Tags:** #memory #emotion
+- **Tags:** #memory #emotion #language
 - **Open science:** None reported
 
 ## Quick

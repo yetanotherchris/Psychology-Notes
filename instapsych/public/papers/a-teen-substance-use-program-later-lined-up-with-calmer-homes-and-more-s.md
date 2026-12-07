@@ -4,7 +4,7 @@
 - **Journal:** Child Development
 - **DOI:** https://doi.org/10.1093/chidev/aacag130
 - **Paper:** https://doi.org/10.1093/chidev/aacag130
-- **Tags:** #development #social #health
+- **Tags:** #development #social #health #emotion #methods
 - **Open science:** None reported
 
 ## Quick

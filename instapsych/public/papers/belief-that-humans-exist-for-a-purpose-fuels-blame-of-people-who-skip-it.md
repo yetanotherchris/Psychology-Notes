@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001446
 - **Paper:** https://doi.org/10.1037/xge0001446
 - **Free copy:** https://doi.org/10.1037/xge0001446
-- **Tags:** #social #cognition #decision
+- **Tags:** #social #cognition #decision #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

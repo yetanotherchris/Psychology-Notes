@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000525
 - **Paper:** https://doi.org/10.1037/bul0000525
 - **Free copy:** https://doi.org/10.31234/osf.io/uk5wp_v2
-- **Tags:** #personality #development
+- **Tags:** #personality #development #methods
 - **Open science:** Open access (green)
 
 ## Quick

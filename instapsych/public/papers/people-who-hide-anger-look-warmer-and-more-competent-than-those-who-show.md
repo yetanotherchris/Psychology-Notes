@@ -4,7 +4,7 @@
 - **Journal:** Emotion
 - **DOI:** https://doi.org/10.1037/emo0001605
 - **Paper:** https://doi.org/10.1037/emo0001605
-- **Tags:** #emotion #social
+- **Tags:** #emotion #social #perception #motivation
 - **Open science:** None reported
 
 ## Quick

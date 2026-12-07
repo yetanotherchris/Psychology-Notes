@@ -4,7 +4,7 @@
 - **Journal:** Journal of Applied Psychology
 - **DOI:** https://doi.org/10.1037/apl0001416
 - **Paper:** https://doi.org/10.1037/apl0001416
-- **Tags:** #social #emotion
+- **Tags:** #social #emotion #cognition
 - **Open science:** None reported
 
 ## Quick

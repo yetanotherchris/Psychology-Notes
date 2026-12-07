@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.13592
 - **Paper:** https://doi.org/10.1111/desc.13592
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.13592
-- **Tags:** #development #neuroscience #perception #social
+- **Tags:** #development #neuroscience #perception #social #learning #cognition
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

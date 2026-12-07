@@ -4,7 +4,7 @@
 - **Journal:** Psychological Methods
 - **DOI:** https://doi.org/10.1037/met0000363
 - **Paper:** https://doi.org/10.1037/met0000363
-- **Tags:** #methods #social #bias
+- **Tags:** #methods #social #bias #learning
 - **Open science:** None reported
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Perspectives on Psychological Science
 - **DOI:** https://doi.org/10.1177/17456916261496285
 - **Paper:** https://doi.org/10.1177/17456916261496285
-- **Tags:** #cognition #methods #learning #language
+- **Tags:** #cognition #methods #learning #language #memory #development
 - **Open science:** None reported
 
 ## Quick

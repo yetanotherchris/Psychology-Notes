@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-024-02059-4
 - **Paper:** https://doi.org/10.1038/s41562-024-02059-4
 - **Free copy:** https://osf.io/cdw2p
-- **Tags:** #personality #social #perception #emotion
+- **Tags:** #personality #social #perception #emotion #methods
 - **Open science:** Open access (green)
 
 ## Quick

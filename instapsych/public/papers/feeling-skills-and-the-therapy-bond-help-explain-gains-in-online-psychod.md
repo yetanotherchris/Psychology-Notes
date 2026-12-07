@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1080/10503307.2026.2692602
 - **Paper:** https://doi.org/10.1080/10503307.2026.2692602
 - **Free copy:** https://www.tandfonline.com/doi/pdf/10.1080/10503307.2026.2692602?needAccess=true
-- **Tags:** #mental-health #clinical #emotion #relationships
+- **Tags:** #mental health #clinical #emotion #relationships #therapy #health
 - **Open science:** Open access (hybrid)
 
 ## Quick

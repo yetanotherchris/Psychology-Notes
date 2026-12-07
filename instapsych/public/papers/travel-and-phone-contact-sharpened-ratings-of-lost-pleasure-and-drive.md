@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0001000
 - **Paper:** https://doi.org/10.1037/abn0001000
 - **Free copy:** https://doi.org/10.1037/abn0001000
-- **Tags:** #clinical #mental-health #motivation #methods
+- **Tags:** #clinical #mental health #motivation #methods #psychosis #depression
 - **Open science:** Open access (hybrid)
 
 ## Quick

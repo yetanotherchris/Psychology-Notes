@@ -4,7 +4,7 @@
 - **Journal:** Psychological Bulletin
 - **DOI:** https://doi.org/10.1037/bul0000368
 - **Paper:** https://doi.org/10.1037/bul0000368
-- **Tags:** #learning #mental-health #motivation #cognition
+- **Tags:** #learning #mental health #motivation #cognition #health #social
 - **Open science:** None reported
 
 ## Quick

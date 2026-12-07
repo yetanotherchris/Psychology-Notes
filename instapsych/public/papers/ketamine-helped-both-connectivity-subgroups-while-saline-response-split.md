@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0000951
 - **Paper:** https://doi.org/10.1037/abn0000951
 - **Free copy:** https://doi.org/10.1037/abn0000951
-- **Tags:** #clinical #neuroscience #mental-health
+- **Tags:** #clinical #neuroscience #mental health #psychiatry #depression #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

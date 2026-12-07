@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02415-6
 - **Paper:** https://doi.org/10.1038/s41562-026-02415-6
 - **Free copy:** https://www.researchsquare.com/article/rs-7236847/latest.pdf
-- **Tags:** #mental-health #clinical #emotion
+- **Tags:** #mental health #clinical #emotion #depression
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

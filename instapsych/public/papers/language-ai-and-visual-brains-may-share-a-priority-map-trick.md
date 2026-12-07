@@ -4,7 +4,7 @@
 - **Journal:** Psychological Review
 - **DOI:** https://doi.org/10.1037/rev0000616
 - **Paper:** https://doi.org/10.1037/rev0000616
-- **Tags:** #neuroscience #cognition #language #perception
+- **Tags:** #neuroscience #cognition #language #perception #motivation #development
 - **Open science:** None reported
 
 ## Quick

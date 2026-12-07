@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000654
 - **Paper:** https://doi.org/10.1037/rev0000654
 - **Free copy:** https://psycnet.apa.org/fulltext/2028-60411-001.pdf
-- **Tags:** #language #neuroscience #cognition #clinical
+- **Tags:** #language #neuroscience #cognition #clinical #perception #decision
 - **Open science:** Open access (hybrid)
 
 ## Quick

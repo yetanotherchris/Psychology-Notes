@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/amp0001658
 - **Paper:** https://doi.org/10.1037/amp0001658
 - **Free copy:** https://psycnet.apa.org/fulltext/2027-36658-001.pdf
-- **Tags:** #wellbeing #development #mental-health #health
+- **Tags:** #wellbeing #development #mental health #health #psychiatry #clinical
 - **Open science:** Open access (hybrid)
 
 ## Quick

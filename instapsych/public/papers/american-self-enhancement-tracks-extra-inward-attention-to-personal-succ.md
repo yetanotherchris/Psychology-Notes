@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001154
 - **Paper:** https://doi.org/10.1037/xge0001154
 - **Free copy:** https://doi.org/10.1037/xge0001154
-- **Tags:** #culture #neuroscience #identity #cognition
+- **Tags:** #culture #neuroscience #identity #cognition #bias
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1002/aur.2962
 - **Paper:** https://doi.org/10.1002/aur.2962
 - **Free copy:** https://hal.science/hal-04434654/document
-- **Tags:** #mental-health #development #perception #neuroscience
+- **Tags:** #mental health #development #perception #neuroscience #autism #anxiety
 - **Open science:** Open access (green)
 
 ## Quick

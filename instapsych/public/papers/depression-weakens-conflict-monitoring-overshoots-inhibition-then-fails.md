@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291726103171
 - **Paper:** https://doi.org/10.1017/s0033291726103171
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/657948DB43672FA6F80F645376C6183A/S0033291726103171a.pdf/div-class-title-a-stage-specific-cascade-of-neural-dysfunction-emotional-conflict-processing-in-major-depressive-disorder-div.pdf
-- **Tags:** #clinical #emotion #cognition #neuroscience
+- **Tags:** #clinical #emotion #cognition #neuroscience #adhd #depression
 - **Open science:** Open access (hybrid)
 
 ## Quick

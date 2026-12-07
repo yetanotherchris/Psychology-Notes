@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2026.106560
 - **Paper:** https://doi.org/10.1016/j.cognition.2026.106560
 - **Free copy:** https://doi.org/10.1016/j.cognition.2026.106560
-- **Tags:** #memory #perception #neuroscience #culture
+- **Tags:** #memory #perception #neuroscience #culture #decision
 - **Open science:** Open access (hybrid)
 
 ## Quick

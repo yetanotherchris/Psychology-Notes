@@ -4,7 +4,7 @@
 - **Journal:** Journal of Experimental Psychology: General
 - **DOI:** https://doi.org/10.1037/xge0001856
 - **Paper:** https://doi.org/10.1037/xge0001856
-- **Tags:** #social #decision #bias
+- **Tags:** #social #decision #bias #cognition
 - **Open science:** Preregistered
 
 ## Quick

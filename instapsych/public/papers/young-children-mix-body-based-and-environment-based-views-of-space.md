@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70323
 - **Paper:** https://doi.org/10.1111/desc.70323
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.70323
-- **Tags:** #development #cognition #perception #culture
+- **Tags:** #development #cognition #perception #culture #learning #language
 - **Open science:** Open access (hybrid)
 
 ## Quick

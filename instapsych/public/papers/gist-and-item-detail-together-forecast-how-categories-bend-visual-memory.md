@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001945
 - **Paper:** https://doi.org/10.1037/xge0001945
 - **Free copy:** https://doi.org/10.31234/osf.io/t9ev7_v2
-- **Tags:** #memory #cognition #methods
+- **Tags:** #memory #cognition #methods #perception #bias
 - **Open science:** Open access (green)
 
 ## Quick

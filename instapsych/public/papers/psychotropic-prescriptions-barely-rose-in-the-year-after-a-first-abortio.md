@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2025.3698
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2025.3698
 - **Free copy:** https://findresearcher.sdu.dk/ws/files/319905925/jamapsychiatry_steinberg_2026_oi_250063_1790709521.6406.pdf
-- **Tags:** #mental-health #clinical #health
+- **Tags:** #mental health #clinical #health #psychiatry #methods
 - **Open science:** Open access (green)
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Journal of Experimental Psychology: General
 - **DOI:** https://doi.org/10.1037/xge0001577
 - **Paper:** https://doi.org/10.1037/xge0001577
-- **Tags:** #cognition #learning #perception #language
+- **Tags:** #cognition #learning #perception #language #relationships
 - **Open science:** None reported
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Emotion
 - **DOI:** https://doi.org/10.1037/emo0001389
 - **Paper:** https://doi.org/10.1037/emo0001389
-- **Tags:** #emotion #personality
+- **Tags:** #emotion #personality #neuroscience
 - **Open science:** None reported
 
 ## Quick

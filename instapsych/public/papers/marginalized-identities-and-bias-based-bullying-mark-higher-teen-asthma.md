@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/hea0001430
 - **Paper:** https://doi.org/10.1037/hea0001430
 - **Free copy:** https://doi.org/10.1037/hea0001430
-- **Tags:** #health #identity #bias #social
+- **Tags:** #health #identity #bias #social #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** American Psychologist
 - **DOI:** https://doi.org/10.1037/h0101967
 - **Paper:** https://doi.org/10.1037/h0101967
-- **Tags:** #clinical #health #mental-health
+- **Tags:** #clinical #health #mental health #development #social
 - **Open science:** None reported
 
 ## Quick

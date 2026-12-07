@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-013024-031524
 - **Paper:** https://doi.org/10.1146/annurev-psych-013024-031524
 - **Free copy:** https://www.annualreviews.org/content/journals/10.1146/annurev-psych-013024-031524?crawler=true&mimetype=application/pdf
-- **Tags:** #social #decision #language
+- **Tags:** #social #decision #language #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

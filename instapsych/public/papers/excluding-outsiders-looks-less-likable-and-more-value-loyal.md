@@ -4,7 +4,7 @@
 - **Journal:** Journal of Personality and Social Psychology
 - **DOI:** https://doi.org/10.1037/pspi0000494
 - **Paper:** https://doi.org/10.1037/pspi0000494
-- **Tags:** #social #identity #decision
+- **Tags:** #social #identity #decision #perception
 - **Open science:** Preregistered
 
 ## Quick

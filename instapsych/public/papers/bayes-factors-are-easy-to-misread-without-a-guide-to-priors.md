@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000421
 - **Paper:** https://doi.org/10.1037/met0000421
 - **Free copy:** https://doi.org/10.31219/osf.io/vgqbt
-- **Tags:** #methods #cognition
+- **Tags:** #methods #cognition #learning
 - **Open science:** Open access (green)
 
 ## Quick

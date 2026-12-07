@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000877
 - **Paper:** https://doi.org/10.1037/met0000877
 - **Free copy:** https://psycnet.apa.org/fulltext/2028-50771-001.pdf
-- **Tags:** #methods #language #culture
+- **Tags:** #methods #language #culture #decision #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026221120426
 - **Paper:** https://doi.org/10.1177/21677026221120426
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC10720695/pdf/nihms-1827821.pdf
-- **Tags:** #mental-health #clinical #neuroscience #development
+- **Tags:** #mental health #clinical #neuroscience #development #methods
 - **Open science:** Open access (green)
 
 ## Quick

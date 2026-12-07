@@ -150,7 +150,7 @@ test('journal and topic filters live in a drawer beside a wide feed', () => {
   assert.match(drawer, /data-sort="latest"[^>]*aria-pressed:bg-zinc-900[^"]*dark:aria-pressed:bg-zinc-100/);
   assert.match(drawer, /id="about-title"[^>]*data-section-toggle="about"[^>]*aria-expanded="false"[^>]*aria-controls="section-about"/);
   assert.match(drawer, /id="section-about"[^>]*hidden/);
-  assert.match(drawer, /InstaPsych provides summaries of new papers from twenty-six leading psychology journals\. Updated every Monday\./);
+  assert.match(drawer, /InstaPsych provides summaries of new papers from twenty-eight leading psychology journals\. Updated every Monday\./);
   assert.doesNotMatch(drawer, /Older, widely cited/);
   assert.doesNotMatch(drawer, /classic/i);
   assert.match(drawer, /class="about-link[^"]*"[^>]*href="https:\/\/github\.com\/yetanotherchris\/Psychology-Notes\/blob\/main\/instapsych\/README\.md"[^>]*target="_blank"[^>]*rel="noopener"[^>]*>Github</);
@@ -182,4 +182,18 @@ test('a random feed draws no date-window headings', () => {
   const fiveYear = renderItems(papers, 0, papers, journals, '2026-12-05', { windowYears: 5 });
   assert.match(fiveYear, /One to five years ago/);
   assert.doesNotMatch(fiveYear, /Older, widely cited/);
+});
+
+test('hyphenated topic ids display with spaces', () => {
+  const html = renderCard({
+    ...paper,
+    tags: ['personality-disorders', 'mental-health'],
+  }, { shortName: 'JPSP', color: '#6f86c4' });
+  assert.match(html, /data-tag="personality-disorders"[^>]*>#personality disorders</);
+  assert.match(html, /data-tag="mental-health"[^>]*>#mental health</);
+  const drawer = renderShell({
+    journals: [{ id: 'jpsp', shortName: 'JPSP', color: '#6f86c4' }],
+    tags: ['personality-disorders', 'mental-health'],
+  });
+  assert.match(drawer, /data-tag="personality-disorders"[^>]*>#personality disorders</);
 });

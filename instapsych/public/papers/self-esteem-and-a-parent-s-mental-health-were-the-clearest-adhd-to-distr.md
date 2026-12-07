@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/10870547261419589
 - **Paper:** https://doi.org/10.1177/10870547261419589
 - **Free copy:** https://doi.org/10.1177/10870547261419589
-- **Tags:** #mental-health #cognition #development #emotion
+- **Tags:** #mental health #cognition #development #emotion #adhd #depression
 - **Open science:** Open access (hybrid)
 
 ## Quick

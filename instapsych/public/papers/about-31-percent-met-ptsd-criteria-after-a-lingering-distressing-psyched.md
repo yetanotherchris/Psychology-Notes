@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291726103754
 - **Paper:** https://doi.org/10.1017/s0033291726103754
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/06C8542F2AD3B1FE07714AED587DE372/S0033291726103754a.pdf/div-class-title-post-traumatic-stress-disorder-symptoms-following-psychedelic-use-a-naturalistic-survey-study-div.pdf
-- **Tags:** #clinical #mental-health #stress #health
+- **Tags:** #clinical #mental health #stress #health #therapy #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

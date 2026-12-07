@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/hea0001185
 - **Paper:** https://doi.org/10.1037/hea0001185
 - **Free copy:** https://doi.org/10.1037/hea0001185
-- **Tags:** #decision #health #motivation
+- **Tags:** #decision #health #motivation #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

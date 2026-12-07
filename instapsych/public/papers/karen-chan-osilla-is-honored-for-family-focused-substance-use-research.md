@@ -4,7 +4,7 @@
 - **Journal:** American Psychologist
 - **DOI:** https://doi.org/10.1037/amp0001623
 - **Paper:** https://doi.org/10.1037/amp0001623
-- **Tags:** #clinical #mental-health #health #relationships
+- **Tags:** #clinical #mental health #health #relationships #attachment #development
 - **Open science:** None reported
 
 ## Quick

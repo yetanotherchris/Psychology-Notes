@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/jcpp.70121
 - **Paper:** https://doi.org/10.1111/jcpp.70121
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcpp.70121
-- **Tags:** #development #mental-health #clinical #emotion
+- **Tags:** #development #mental health #clinical #emotion #therapy #neuroscience
 - **Open science:** Open access (hybrid)
 
 ## Quick

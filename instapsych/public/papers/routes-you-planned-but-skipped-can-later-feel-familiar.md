@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2026.106701
 - **Paper:** https://doi.org/10.1016/j.cognition.2026.106701
 - **Free copy:** https://www.sciencedirect.com/science/article/pii/S0010027726002702/pdf
-- **Tags:** #memory #decision #cognition #perception
+- **Tags:** #memory #decision #cognition #perception #bias #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

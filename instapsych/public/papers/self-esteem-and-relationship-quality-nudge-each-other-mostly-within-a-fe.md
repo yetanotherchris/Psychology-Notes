@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000540
 - **Paper:** https://doi.org/10.1037/bul0000540
 - **Free copy:** https://doi.org/10.1037/bul0000540
-- **Tags:** #relationships #wellbeing #social #personality
+- **Tags:** #relationships #wellbeing #social #personality #attachment #identity
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-011624-024416
 - **Paper:** https://doi.org/10.1146/annurev-psych-011624-024416
 - **Free copy:** https://doi.org/10.1146/annurev-psych-011624-024416
-- **Tags:** #social #cognition #perception #relationships
+- **Tags:** #social #cognition #perception #relationships #attachment
 - **Open science:** Open access (hybrid)
 
 ## Quick

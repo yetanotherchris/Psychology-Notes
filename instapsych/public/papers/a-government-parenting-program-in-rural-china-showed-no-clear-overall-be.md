@@ -4,7 +4,7 @@
 - **Journal:** Child Development
 - **DOI:** https://doi.org/10.1093/chidev/aacag225
 - **Paper:** https://doi.org/10.1093/chidev/aacag225
-- **Tags:** #development #learning
+- **Tags:** #development #learning #clinical #social #cognition
 - **Open science:** None reported
 
 ## Quick

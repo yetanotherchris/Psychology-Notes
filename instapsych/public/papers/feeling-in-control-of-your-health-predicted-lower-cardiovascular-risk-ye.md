@@ -4,7 +4,7 @@
 - **Journal:** Health Psychology
 - **DOI:** https://doi.org/10.1037/hea0001629
 - **Paper:** https://doi.org/10.1037/hea0001629
-- **Tags:** #health #identity
+- **Tags:** #health #identity #clinical #relationships #methods
 - **Open science:** None reported
 
 ## Quick

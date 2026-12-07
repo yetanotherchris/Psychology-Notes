@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0001048
 - **Paper:** https://doi.org/10.1037/abn0001048
 - **Free copy:** https://doi.org/10.1037/abn0001048
-- **Tags:** #clinical #mental-health #social
+- **Tags:** #clinical #mental health #social #relationships #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

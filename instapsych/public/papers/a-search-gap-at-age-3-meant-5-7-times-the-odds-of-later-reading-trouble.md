@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70258
 - **Paper:** https://doi.org/10.1111/desc.70258
 - **Free copy:** https://doi.org/10.1111/desc.70258
-- **Tags:** #development #cognition #learning #perception
+- **Tags:** #development #cognition #learning #perception #clinical #language
 - **Open science:** Open access (hybrid)
 
 ## Quick

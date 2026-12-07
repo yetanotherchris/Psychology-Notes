@@ -4,7 +4,7 @@
 - **Journal:** Psychotherapy Research
 - **DOI:** https://doi.org/10.1080/10503307.2026.2658745
 - **Paper:** https://doi.org/10.1080/10503307.2026.2658745
-- **Tags:** #mental-health #clinical #cognition #emotion
+- **Tags:** #mental health #clinical #cognition #emotion #adhd #therapy
 - **Open science:** None reported
 
 ## Quick

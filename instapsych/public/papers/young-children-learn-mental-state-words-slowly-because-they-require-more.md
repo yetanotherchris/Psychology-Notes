@@ -4,7 +4,7 @@
 - **Journal:** Child Development
 - **DOI:** https://doi.org/10.1093/chidev/aacag187
 - **Paper:** https://doi.org/10.1093/chidev/aacag187
-- **Tags:** #language #development #cognition #decision
+- **Tags:** #language #development #cognition #decision #learning #perception
 - **Open science:** None reported
 
 ## Quick

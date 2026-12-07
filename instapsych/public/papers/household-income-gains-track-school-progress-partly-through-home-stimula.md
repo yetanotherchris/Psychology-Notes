@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70320
 - **Paper:** https://doi.org/10.1111/desc.70320
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.70320
-- **Tags:** #development #learning #cognition
+- **Tags:** #development #learning #cognition #social #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

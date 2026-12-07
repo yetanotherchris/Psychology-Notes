@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000646
 - **Paper:** https://doi.org/10.1037/rev0000646
 - **Free copy:** https://doi.org/10.1037/rev0000646
-- **Tags:** #perception #cognition #memory #decision
+- **Tags:** #perception #cognition #memory #decision #neuroscience
 - **Open science:** Open access (hybrid)
 
 ## Quick

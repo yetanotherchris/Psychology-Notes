@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976261461126
 - **Paper:** https://doi.org/10.1177/09567976261461126
 - **Free copy:** https://doi.org/10.31234/osf.io/w4dcx_v1
-- **Tags:** #mental-health #wellbeing #identity #stress
+- **Tags:** #mental health #wellbeing #identity #stress #health
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

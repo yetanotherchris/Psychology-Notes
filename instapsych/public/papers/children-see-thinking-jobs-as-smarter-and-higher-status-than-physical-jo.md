@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1093/chidev/aacaf032
 - **Paper:** https://doi.org/10.1093/chidev/aacaf032
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13046075/
-- **Tags:** #development #social #bias
+- **Tags:** #development #social #bias #personality #methods
 - **Open science:** Open access (green)
 
 ## Quick

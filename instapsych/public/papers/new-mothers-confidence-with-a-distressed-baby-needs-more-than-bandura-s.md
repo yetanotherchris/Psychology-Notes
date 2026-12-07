@@ -4,7 +4,7 @@
 - **Journal:** Psychological Review
 - **DOI:** https://doi.org/10.1037/rev0000382
 - **Paper:** https://doi.org/10.1037/rev0000382
-- **Tags:** #development #emotion #cognition
+- **Tags:** #development #emotion #cognition #methods
 - **Open science:** None reported
 
 ## Quick

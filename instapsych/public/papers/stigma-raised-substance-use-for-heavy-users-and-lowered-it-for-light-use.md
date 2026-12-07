@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0000819
 - **Paper:** https://doi.org/10.1037/abn0000819
 - **Free copy:** https://doi.org/10.1037/abn0000819
-- **Tags:** #mental-health #clinical #stress #bias
+- **Tags:** #mental health #clinical #stress #bias #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

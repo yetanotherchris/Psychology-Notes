@@ -4,7 +4,7 @@
 - **Journal:** Child Development
 - **DOI:** https://doi.org/10.1093/chidev/aacag020
 - **Paper:** https://doi.org/10.1093/chidev/aacag020
-- **Tags:** #learning #development #methods
+- **Tags:** #learning #development #methods #language #emotion #social
 - **Open science:** None reported
 
 ## Quick

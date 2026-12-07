@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261466634
 - **Paper:** https://doi.org/10.1177/21677026261466634
 - **Free copy:** https://doi.org/10.1177/21677026261466634
-- **Tags:** #wellbeing #mental-health #social #methods
+- **Tags:** #wellbeing #mental health #social #methods #health
 - **Open science:** Open access (hybrid)
 
 ## Quick

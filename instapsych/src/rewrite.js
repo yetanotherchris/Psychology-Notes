@@ -1,7 +1,15 @@
 import { cleanAbstract, extractiveSummary, splitSentences } from './summary.js';
-import { TAG_IDS } from './tags.js';
+import { MAX_TAGS, MIN_TAGS, TAG_IDS } from './tags.js';
 
 const TAG_RULES = [
+  ['autism', /autis|\bASD\b|asperger/i],
+  ['adhd', /\bADHD\b|attention[- ]deficit|hyperactiv/i],
+  ['psychiatry', /psychiatr|antipsychotic|antidepressant/i],
+  ['therapy', /psychotherap|therap(y|ies|ist)|counsel(?:l?ing|l?or)?s?|\bCBT\b|\bDBT\b|cognitive[- ]behavio|psychodynam|person[- ]cent|acceptance and commitment/i],
+  ['personality-disorders', /personality disorder|borderline|narcissis|antisocial|\bpsychopath(?:y|ic|s)?\b|histrionic|cluster[- ]b/i],
+  ['psychosis', /schizo|\bpsychos(?:is|es)\b|psychotic/i],
+  ['depression', /\b(?:depression|depressive|major depress)\b/i],
+  ['anxiety', /\banxi|\bpanic\b|phobi/i],
   ['attachment', /\battachment\b|\bromantic\b|\bpartner(?:s|ed)?\b|\bbreak-?ups?\b/i],
   ['loneliness', /\blonel/i],
   ['mental-health', /\bdepress|\banxiety|\bmental health|\bpsychopath|\bdisorder\b|\badhd\b|\bautis|\bpsychiatr/i],
@@ -32,13 +40,13 @@ export function guessTags(text) {
   const hits = [];
   for (const [tag, pattern] of TAG_RULES) {
     if (pattern.test(text) && !hits.includes(tag)) hits.push(tag);
-    if (hits.length === 4) break;
+    if (hits.length === MAX_TAGS) break;
   }
   for (const tag of ['cognition', 'social']) {
-    if (hits.length >= 2) break;
+    if (hits.length >= MIN_TAGS) break;
     if (!hits.includes(tag)) hits.push(tag);
   }
-  return hits.slice(0, 4);
+  return hits.slice(0, MAX_TAGS);
 }
 
 function clip(text, max) {
@@ -78,10 +86,10 @@ function normalizeTags(tags, backupText) {
   if (clean.length < 2) {
     for (const tag of guessTags(backupText)) {
       if (!clean.includes(tag)) clean.push(tag);
-      if (clean.length >= 2) break;
+      if (clean.length >= MIN_TAGS) break;
     }
   }
-  return clean.slice(0, 4);
+  return clean.slice(0, MAX_TAGS);
 }
 
 function normText(value) {
@@ -123,7 +131,7 @@ export function cardErrors(card, paper, { phrase = false } = {}) {
     if (bullet.length < 8) errors.push('bullet too short');
   }
   if (new Set(tags).size !== tags.length) errors.push('duplicate tags');
-  if (tags.length < 2 || tags.length > 4) errors.push(`tags ${tags.length}`);
+  if (tags.length < MIN_TAGS || tags.length > MAX_TAGS) errors.push(`tags ${tags.length}`);
   for (const tag of tags) {
     if (!TAG_IDS.has(tag)) errors.push(`bad tag ${tag}`);
   }
@@ -193,7 +201,7 @@ export function parseCardRewrite(text) {
   if (plainSummary.length < 40) return null;
   if (bullets.length < 3) return null;
   const tags = normalizeTags(data.tags, `${headline} ${plainSummary} ${bullets.join(' ')}`);
-  if (tags.length < 2) return null;
+  if (tags.length < MIN_TAGS) return null;
   const quickSummary = clip(data.quickSummary, 280);
   const quickPoints = (Array.isArray(data.quickPoints) ? data.quickPoints : [])
     .map((item) => clip(String(item).replace(/[.!?]+$/, ''), 80))

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2026.106719
 - **Paper:** https://doi.org/10.1016/j.cognition.2026.106719
 - **Free copy:** https://www.sciencedirect.com/science/article/pii/S001002772600288X/pdf
-- **Tags:** #cognition #perception
+- **Tags:** #cognition #perception #social #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

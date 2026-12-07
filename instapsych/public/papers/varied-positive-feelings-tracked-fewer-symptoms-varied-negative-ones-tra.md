@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/emo0000753
 - **Paper:** https://doi.org/10.1037/emo0000753
 - **Free copy:** https://doi.org/10.1037/emo0000753
-- **Tags:** #emotion #mental-health #health #wellbeing
+- **Tags:** #emotion #mental health #health #wellbeing #depression #anxiety
 - **Open science:** Open access (hybrid)
 
 ## Quick

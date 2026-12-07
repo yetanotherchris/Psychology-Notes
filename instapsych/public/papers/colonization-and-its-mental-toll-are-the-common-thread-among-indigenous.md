@@ -4,7 +4,7 @@
 - **Journal:** Annual Review of Psychology
 - **DOI:** https://doi.org/10.1146/annurev-psych-092421-034141
 - **Paper:** https://doi.org/10.1146/annurev-psych-092421-034141
-- **Tags:** #culture #identity #mental-health #social
+- **Tags:** #culture #identity #mental health #social
 - **Open science:** None reported
 
 ## Quick

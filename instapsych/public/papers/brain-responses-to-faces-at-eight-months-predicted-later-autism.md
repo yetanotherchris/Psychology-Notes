@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0000648
 - **Paper:** https://doi.org/10.1037/abn0000648
 - **Free copy:** https://doi.org/10.1037/abn0000648
-- **Tags:** #development #neuroscience #perception #clinical
+- **Tags:** #development #neuroscience #perception #clinical #autism #mental health
 - **Open science:** Open access (hybrid)
 
 ## Quick

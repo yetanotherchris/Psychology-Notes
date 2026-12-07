@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026251392855
 - **Paper:** https://doi.org/10.1177/21677026251392855
 - **Free copy:** https://doi.org/10.1177/21677026251392855
-- **Tags:** #mental-health #clinical #cognition #bias
+- **Tags:** #mental health #clinical #cognition #bias #anxiety #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

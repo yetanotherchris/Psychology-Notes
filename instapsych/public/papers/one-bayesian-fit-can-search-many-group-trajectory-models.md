@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000359
 - **Paper:** https://doi.org/10.1037/met0000359
 - **Free copy:** https://doi.org/10.1037/met0000359
-- **Tags:** #methods #cognition
+- **Tags:** #methods #cognition #relationships #development #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

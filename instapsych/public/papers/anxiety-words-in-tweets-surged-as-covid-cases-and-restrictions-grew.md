@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/emo0001111
 - **Paper:** https://doi.org/10.1037/emo0001111
 - **Free copy:** https://osf.io/qejxv/download
-- **Tags:** #emotion #social #health
+- **Tags:** #emotion #social #health #anxiety #mental health #language
 - **Open science:** Open access (green)
 
 ## Quick

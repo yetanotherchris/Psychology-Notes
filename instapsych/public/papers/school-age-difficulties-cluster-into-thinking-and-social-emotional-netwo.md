@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70174
 - **Paper:** https://doi.org/10.1111/desc.70174
 - **Free copy:** https://doi.org/10.31234/osf.io/w4aec_v3
-- **Tags:** #development #clinical #cognition #mental-health
+- **Tags:** #development #clinical #cognition #mental health #psychiatry #memory
 - **Open science:** Open access (green)
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Perspectives on Psychological Science
 - **DOI:** https://doi.org/10.1177/17456916261482033
 - **Paper:** https://doi.org/10.1177/17456916261482033
-- **Tags:** #mental-health #clinical #development #social
+- **Tags:** #mental health #clinical #development #social #depression #health
 - **Open science:** None reported
 
 ## Quick

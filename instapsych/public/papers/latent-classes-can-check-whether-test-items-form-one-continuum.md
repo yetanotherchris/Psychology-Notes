@@ -4,7 +4,7 @@
 - **Journal:** Psychological Methods
 - **DOI:** https://doi.org/10.1037/met0000757
 - **Paper:** https://doi.org/10.1037/met0000757
-- **Tags:** #methods #cognition
+- **Tags:** #methods #cognition #development
 - **Open science:** Open materials
 
 ## Quick

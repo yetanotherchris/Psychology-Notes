@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/apl0001149
 - **Paper:** https://doi.org/10.1037/apl0001149
 - **Free copy:** https://research.vu.nl/en/publications/ad8881fc-9375-4a54-b799-0f3877d1c14c
-- **Tags:** #decision #cognition #methods
+- **Tags:** #decision #cognition #methods #emotion
 - **Open science:** Open access (green)
 
 ## Quick

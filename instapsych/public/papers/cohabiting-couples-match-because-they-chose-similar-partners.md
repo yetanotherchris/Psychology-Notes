@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspp0000527
 - **Paper:** https://doi.org/10.1037/pspp0000527
 - **Free copy:** https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wosstart_imp_pure20230417&SrcAuth=WosAPI&KeyUT=WOS:001369803700001&DestLinkType=FullRecord&DestApp=WOS_CPL
-- **Tags:** #personality #relationships #social
+- **Tags:** #personality #relationships #social #attachment #decision #methods
 - **Open science:** Open access (green)
 
 ## Quick

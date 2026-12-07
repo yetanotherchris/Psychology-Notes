@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000443
 - **Paper:** https://doi.org/10.1037/bul0000443
 - **Free copy:** https://doi.org/10.31234/osf.io/m8zf6
-- **Tags:** #cognition #emotion #motivation
+- **Tags:** #cognition #emotion #motivation #neuroscience #health
 - **Open science:** Open access (green)
 
 ## Quick

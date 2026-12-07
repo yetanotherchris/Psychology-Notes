@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026241258380
 - **Paper:** https://doi.org/10.1177/21677026241258380
 - **Free copy:** https://doi.org/10.1177/21677026241258380
-- **Tags:** #clinical #cognition #perception #mental-health
+- **Tags:** #clinical #cognition #perception #mental health
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

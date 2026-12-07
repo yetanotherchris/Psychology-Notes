@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1080/10503307.2026.2724935
 - **Paper:** https://doi.org/10.1080/10503307.2026.2724935
 - **Free copy:** https://www.tandfonline.com/doi/pdf/10.1080/10503307.2026.2724935?needAccess=true
-- **Tags:** #mental-health #clinical #emotion #methods
+- **Tags:** #mental health #clinical #emotion #methods #therapy
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1080/10503307.2026.2638268
 - **Paper:** https://doi.org/10.1080/10503307.2026.2638268
 - **Free copy:** https://www.tandfonline.com/doi/pdf/10.1080/10503307.2026.2638268?needAccess=true
-- **Tags:** #mental-health #clinical #relationships #wellbeing
+- **Tags:** #mental health #clinical #relationships #wellbeing #therapy #health
 - **Open science:** Open access (hybrid)
 
 ## Quick

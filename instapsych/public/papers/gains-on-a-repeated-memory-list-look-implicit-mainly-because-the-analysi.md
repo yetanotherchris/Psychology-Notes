@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/17456916251408052
 - **Paper:** https://doi.org/10.1177/17456916251408052
 - **Free copy:** https://doi.org/10.1177/17456916251408052
-- **Tags:** #memory #learning #cognition
+- **Tags:** #memory #learning #cognition #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

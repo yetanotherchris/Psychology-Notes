@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000634
 - **Paper:** https://doi.org/10.1037/met0000634
 - **Free copy:** https://psyarxiv.com/kdz34/download
-- **Tags:** #cognition #decision #methods
+- **Tags:** #cognition #decision #methods #emotion #development
 - **Open science:** Open access (green)
 
 ## Quick

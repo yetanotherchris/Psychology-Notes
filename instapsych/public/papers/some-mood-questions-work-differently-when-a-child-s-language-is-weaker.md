@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1093/chidev/aacag172
 - **Paper:** https://doi.org/10.1093/chidev/aacag172
 - **Free copy:** https://doi.org/10.1093/chidev/aacag172
-- **Tags:** #language #mental-health #development #methods
+- **Tags:** #language #mental health #development #methods #adhd #depression
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02605-2
 - **Paper:** https://doi.org/10.1038/s41562-026-02605-2
 - **Free copy:** https://www.nature.com/articles/s41562-026-02605-2.pdf
-- **Tags:** #personality #bias #perception #social
+- **Tags:** #personality #bias #perception #social #language
 - **Open science:** Open access (hybrid)
 
 ## Quick

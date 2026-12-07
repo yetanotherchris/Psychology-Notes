@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02447-y
 - **Paper:** https://doi.org/10.1038/s41562-026-02447-y
 - **Free copy:** https://doi.org/10.1038/s41562-026-02447-y
-- **Tags:** #neuroscience #methods #cognition #mental-health
+- **Tags:** #neuroscience #methods #cognition #mental health #psychiatry #clinical
 - **Open science:** Open access (hybrid)
 
 ## Quick

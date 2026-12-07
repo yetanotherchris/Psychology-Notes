@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026251377090
 - **Paper:** https://doi.org/10.1177/21677026251377090
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC12530420/pdf/nihms-2107071.pdf
-- **Tags:** #mental-health #social #identity #health
+- **Tags:** #mental health #social #identity #health #relationships
 - **Open science:** Open access (green)
 
 ## Quick

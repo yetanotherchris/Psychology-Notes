@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspi0000312
 - **Paper:** https://doi.org/10.1037/pspi0000312
 - **Free copy:** https://doi.org/10.1037/pspi0000312
-- **Tags:** #motivation #relationships #emotion #social
+- **Tags:** #motivation #relationships #emotion #social #attachment
 - **Open science:** Open access (hybrid)
 
 ## Quick

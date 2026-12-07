@@ -4,7 +4,7 @@
 - **Journal:** Psychological Bulletin
 - **DOI:** https://doi.org/10.1037/bul0000412
 - **Paper:** https://doi.org/10.1037/bul0000412
-- **Tags:** #social #relationships #culture
+- **Tags:** #social #relationships #culture #attachment #methods
 - **Open science:** None reported
 
 ## Quick

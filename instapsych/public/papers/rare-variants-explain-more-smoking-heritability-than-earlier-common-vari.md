@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-022-01408-5
 - **Paper:** https://doi.org/10.1038/s41562-022-01408-5
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC9985486/
-- **Tags:** #health #methods
+- **Tags:** #health #methods #personality
 - **Open science:** Open access (green)
 
 ## Quick

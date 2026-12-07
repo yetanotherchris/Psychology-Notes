@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2022.1627
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2022.1627
 - **Free copy:** https://jamanetwork.com/journals/jamapsychiatry/articlepdf/2793222/jamapsychiatry_tinland_2022_oi_220035_1659381718.15084.pdf
-- **Tags:** #mental-health #clinical #health
+- **Tags:** #mental health #clinical #health #psychiatry #psychosis #decision
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

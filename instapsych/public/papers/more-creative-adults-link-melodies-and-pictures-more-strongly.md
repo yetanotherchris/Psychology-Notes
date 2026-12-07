@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2026.106664
 - **Paper:** https://doi.org/10.1016/j.cognition.2026.106664
 - **Free copy:** https://www.sciencedirect.com/science/article/pii/S0010027726002337/pdf
-- **Tags:** #personality #perception #cognition #identity
+- **Tags:** #personality #perception #cognition #identity #development #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/17456916261422585
 - **Paper:** https://doi.org/10.1177/17456916261422585
 - **Free copy:** https://doi.org/10.1177/17456916261422585
-- **Tags:** #perception #neuroscience #mental-health #clinical
+- **Tags:** #perception #neuroscience #mental health #clinical #autism #personality disorders
 - **Open science:** Open access (hybrid)
 
 ## Quick

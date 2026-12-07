@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02627-w
 - **Paper:** https://doi.org/10.1038/s41562-026-02627-w
 - **Free copy:** https://www.nature.com/articles/s41562-026-02627-w.pdf
-- **Tags:** #neuroscience #learning #memory #cognition
+- **Tags:** #neuroscience #learning #memory #cognition #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

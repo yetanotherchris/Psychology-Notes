@@ -4,7 +4,7 @@
 - **Journal:** Health Psychology
 - **DOI:** https://doi.org/10.1037/hea0001521
 - **Paper:** https://doi.org/10.1037/hea0001521
-- **Tags:** #health #decision #motivation
+- **Tags:** #health #decision #motivation #methods
 - **Open science:** Preregistered
 
 ## Quick

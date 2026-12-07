@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02533-1
 - **Paper:** https://doi.org/10.1038/s41562-026-02533-1
 - **Free copy:** https://www.nature.com/articles/s41562-026-02533-1.pdf
-- **Tags:** #neuroscience #learning #cognition #perception
+- **Tags:** #neuroscience #learning #cognition #perception #bias
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

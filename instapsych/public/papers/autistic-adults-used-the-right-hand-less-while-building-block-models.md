@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1002/aur.70180
 - **Paper:** https://doi.org/10.1002/aur.70180
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aur.70180
-- **Tags:** #mental-health #development #perception #neuroscience
+- **Tags:** #mental health #development #perception #neuroscience #autism #clinical
 - **Open science:** Open access (hybrid)
 
 ## Quick

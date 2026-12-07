@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspa0000377
 - **Paper:** https://doi.org/10.1037/pspa0000377
 - **Free copy:** https://osf.io/gjky9/download
-- **Tags:** #emotion #social #cognition
+- **Tags:** #emotion #social #cognition #motivation
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

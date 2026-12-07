@@ -4,7 +4,7 @@
 - **Journal:** Psychotherapy Research
 - **DOI:** https://doi.org/10.1080/10503307.2025.2506653
 - **Paper:** https://doi.org/10.1080/10503307.2025.2506653
-- **Tags:** #mental-health #clinical #language #social
+- **Tags:** #mental health #clinical #language #social #therapy #learning
 - **Open science:** None reported
 
 ## Quick

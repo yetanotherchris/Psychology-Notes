@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/emo0001721
 - **Paper:** https://doi.org/10.1037/emo0001721
 - **Free copy:** https://doi.org/10.1037/emo0001721
-- **Tags:** #emotion #wellbeing #learning
+- **Tags:** #emotion #wellbeing #learning #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

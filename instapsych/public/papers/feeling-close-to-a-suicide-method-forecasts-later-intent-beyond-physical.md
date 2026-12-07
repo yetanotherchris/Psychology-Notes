@@ -4,7 +4,7 @@
 - **Journal:** Journal of Psychopathology and Clinical Science
 - **DOI:** https://doi.org/10.1037/abn0000783
 - **Paper:** https://doi.org/10.1037/abn0000783
-- **Tags:** #mental-health #clinical #cognition #emotion
+- **Tags:** #mental health #clinical #cognition #emotion #therapy #personality
 - **Open science:** None reported
 
 ## Quick

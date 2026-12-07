@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-020124-023532
 - **Paper:** https://doi.org/10.1146/annurev-psych-020124-023532
 - **Free copy:** https://doi.org/10.1146/annurev-psych-020124-023532
-- **Tags:** #mental-health #clinical #health #neuroscience
+- **Tags:** #mental health #clinical #health #neuroscience #depression #stress
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000602
 - **Paper:** https://doi.org/10.1037/rev0000602
 - **Free copy:** https://doi.org/10.2139/ssrn.6048034
-- **Tags:** #decision #cognition #social
+- **Tags:** #decision #cognition #social #perception #motivation
 - **Open science:** Open access (green)
 
 ## Quick

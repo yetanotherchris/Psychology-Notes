@@ -4,7 +4,7 @@
 - **Journal:** Psychological Methods
 - **DOI:** https://doi.org/10.1037/met0000780
 - **Paper:** https://doi.org/10.1037/met0000780
-- **Tags:** #methods #cognition
+- **Tags:** #methods #cognition #decision #bias #social
 - **Open science:** None reported
 
 ## Quick

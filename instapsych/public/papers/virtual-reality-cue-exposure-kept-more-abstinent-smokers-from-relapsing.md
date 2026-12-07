@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291722002070
 - **Paper:** https://doi.org/10.1017/s0033291722002070
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/8D6F0D0685ADA82C183898E1C0A1E2C1/S0033291722002070a.pdf/div-class-title-virtual-reality-cue-exposure-therapy-for-tobacco-relapse-prevention-a-comparative-study-with-standard-intervention-div.pdf
-- **Tags:** #health #clinical #learning
+- **Tags:** #health #clinical #learning #therapy #emotion #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

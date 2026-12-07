@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2025.0801
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2025.0801
 - **Free copy:** https://jamanetwork.com/journals/jamapsychiatry/articlepdf/2834608/jamapsychiatry_otte_2025_oi_250023_1747773595.24027.pdf
-- **Tags:** #mental-health #clinical #health #emotion
+- **Tags:** #mental health #clinical #health #emotion #depression #social
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

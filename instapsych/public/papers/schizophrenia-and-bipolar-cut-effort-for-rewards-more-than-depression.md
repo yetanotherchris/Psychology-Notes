@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000510
 - **Paper:** https://doi.org/10.1037/bul0000510
 - **Free copy:** https://doi.org/10.1037/bul0000510
-- **Tags:** #mental-health #clinical #motivation #decision
+- **Tags:** #mental health #clinical #motivation #decision #psychosis #depression
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

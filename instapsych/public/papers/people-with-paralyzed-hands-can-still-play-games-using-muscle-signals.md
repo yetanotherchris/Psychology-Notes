@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02626-x
 - **Paper:** https://doi.org/10.1038/s41562-026-02626-x
 - **Free copy:** https://www.nature.com/articles/s41562-026-02626-x.pdf
-- **Tags:** #neuroscience #health #clinical #learning
+- **Tags:** #neuroscience #health #clinical #learning #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

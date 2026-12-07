@@ -4,7 +4,7 @@
 - **Journal:** Journal of Applied Psychology
 - **DOI:** https://doi.org/10.1037/apl0001202
 - **Paper:** https://doi.org/10.1037/apl0001202
-- **Tags:** #wellbeing #social #methods
+- **Tags:** #wellbeing #social #methods #decision #emotion #relationships
 - **Open science:** None reported
 
 ## Quick

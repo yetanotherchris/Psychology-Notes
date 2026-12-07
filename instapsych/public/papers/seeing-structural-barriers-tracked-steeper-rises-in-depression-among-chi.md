@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976261479675
 - **Paper:** https://doi.org/10.1177/09567976261479675
 - **Free copy:** https://doi.org/10.31234/osf.io/v93gd_v2
-- **Tags:** #culture #mental-health #development #social
+- **Tags:** #culture #mental health #development #social #depression
 - **Open science:** Open access (green)
 
 ## Quick

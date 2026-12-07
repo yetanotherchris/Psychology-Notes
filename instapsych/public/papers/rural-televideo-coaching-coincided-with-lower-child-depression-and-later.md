@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/hea0001518
 - **Paper:** https://doi.org/10.1037/hea0001518
 - **Free copy:** https://doi.org/10.1037/hea0001518
-- **Tags:** #health #mental-health #development
+- **Tags:** #health #mental health #development #depression #clinical #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

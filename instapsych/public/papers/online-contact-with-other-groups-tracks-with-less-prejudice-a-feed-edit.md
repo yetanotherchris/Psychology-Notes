@@ -4,7 +4,7 @@
 - **Journal:** Journal of Experimental Psychology: General
 - **DOI:** https://doi.org/10.1037/xge0001840
 - **Paper:** https://doi.org/10.1037/xge0001840
-- **Tags:** #social #bias #identity
+- **Tags:** #social #bias #identity #development
 - **Open science:** None reported
 
 ## Quick

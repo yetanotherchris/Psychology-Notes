@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976231156413
 - **Paper:** https://doi.org/10.1177/09567976231156413
 - **Free copy:** https://journals.sagepub.com/doi/pdf/10.1177/09567976231156413
-- **Tags:** #social #loneliness #health
+- **Tags:** #social #loneliness #health #emotion
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

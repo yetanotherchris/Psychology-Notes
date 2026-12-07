@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1002/aur.70150
 - **Paper:** https://doi.org/10.1002/aur.70150
 - **Free copy:** https://doi.org/10.17605/osf.io/ahc3k
-- **Tags:** #mental-health #development #loneliness #emotion
+- **Tags:** #mental health #development #loneliness #emotion #autism #depression
 - **Open science:** Open access (green)
 
 ## Quick

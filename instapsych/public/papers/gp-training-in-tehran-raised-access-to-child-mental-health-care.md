@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2022.3989
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2022.3989
 - **Free copy:** https://jamanetwork.com/journals/jamapsychiatry/articlepdf/2799202/jamapsychiatry_sharifi_2022_oi_220081_1671567507.30776.pdf
-- **Tags:** #mental-health #clinical #development
+- **Tags:** #mental health #clinical #development #therapy #health #social
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

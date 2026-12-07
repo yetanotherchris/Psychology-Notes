@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000662
 - **Paper:** https://doi.org/10.1037/met0000662
 - **Free copy:** https://doi.org/10.1037/met0000662
-- **Tags:** #methods #cognition
+- **Tags:** #methods #cognition #bias
 - **Open science:** Open access (hybrid)
 
 ## Quick

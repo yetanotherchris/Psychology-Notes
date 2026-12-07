@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1080/10503307.2026.2683003
 - **Paper:** https://doi.org/10.1080/10503307.2026.2683003
 - **Free copy:** https://www.tandfonline.com/doi/pdf/10.1080/10503307.2026.2683003
-- **Tags:** #mental-health #clinical #methods #relationships
+- **Tags:** #mental health #clinical #methods #relationships #therapy #bias
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

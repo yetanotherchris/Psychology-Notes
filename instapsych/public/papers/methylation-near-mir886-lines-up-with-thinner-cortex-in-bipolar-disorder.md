@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s003329172610347x
 - **Paper:** https://doi.org/10.1017/s003329172610347x
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/187BF2C8A997D1701DF5FAAB9C06D3E0/S003329172610347Xa.pdf/div-class-title-novel-epigenetic-loci-identified-from-an-epigenome-wide-association-study-underlying-brain-structural-changes-in-bipolar-disorder-div.pdf
-- **Tags:** #mental-health #clinical #neuroscience
+- **Tags:** #mental health #clinical #neuroscience #development #social #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

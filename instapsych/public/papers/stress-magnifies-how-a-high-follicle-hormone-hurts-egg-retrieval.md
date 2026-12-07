@@ -4,7 +4,7 @@
 - **Journal:** Health Psychology
 - **DOI:** https://doi.org/10.1037/hea0001619
 - **Paper:** https://doi.org/10.1037/hea0001619
-- **Tags:** #health #stress #clinical
+- **Tags:** #health #stress #clinical #relationships #methods
 - **Open science:** None reported
 
 ## Quick

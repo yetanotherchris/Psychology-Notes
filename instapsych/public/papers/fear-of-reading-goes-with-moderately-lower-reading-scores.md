@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000517
 - **Paper:** https://doi.org/10.1037/bul0000517
 - **Free copy:** https://doi.org/10.1037/bul0000517
-- **Tags:** #emotion #learning #cognition #mental-health
+- **Tags:** #emotion #learning #cognition #mental health #anxiety #motivation
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

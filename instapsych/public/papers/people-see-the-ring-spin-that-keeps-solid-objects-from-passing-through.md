@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001839
 - **Paper:** https://doi.org/10.1037/xge0001839
 - **Free copy:** https://psyarxiv.com/2pzmh/download
-- **Tags:** #perception #cognition
+- **Tags:** #perception #cognition #decision
 - **Open science:** Open access (green)
 
 ## Quick

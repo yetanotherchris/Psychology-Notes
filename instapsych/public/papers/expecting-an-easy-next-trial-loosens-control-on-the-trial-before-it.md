@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2026.106606
 - **Paper:** https://doi.org/10.1016/j.cognition.2026.106606
 - **Free copy:** https://doi.org/10.1016/j.cognition.2026.106606
-- **Tags:** #cognition #perception
+- **Tags:** #cognition #perception #memory #language #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

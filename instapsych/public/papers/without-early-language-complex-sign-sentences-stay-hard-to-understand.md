@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.13416
 - **Paper:** https://doi.org/10.1111/desc.13416
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.13416
-- **Tags:** #development #language #learning #cognition
+- **Tags:** #development #language #learning #cognition #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

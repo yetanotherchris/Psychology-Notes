@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspp0000487
 - **Paper:** https://doi.org/10.1037/pspp0000487
 - **Free copy:** https://doi.org/10.1037/pspp0000487
-- **Tags:** #personality #development #culture
+- **Tags:** #personality #development #culture #relationships #social #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

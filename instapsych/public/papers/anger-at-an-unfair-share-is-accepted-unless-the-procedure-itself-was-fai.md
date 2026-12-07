@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1093/chidev/aacag072
 - **Paper:** https://doi.org/10.1093/chidev/aacag072
 - **Free copy:** https://doi.org/10.1093/chidev/aacag072
-- **Tags:** #emotion #culture #development #social
+- **Tags:** #emotion #culture #development #social #clinical #cognition
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

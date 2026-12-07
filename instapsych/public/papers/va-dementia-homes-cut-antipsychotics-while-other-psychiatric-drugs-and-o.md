@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1176/appi.ajp.21060591
 - **Paper:** https://doi.org/10.1176/appi.ajp.21060591
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC9349465/
-- **Tags:** #mental-health #clinical #health #methods
+- **Tags:** #mental health #clinical #health #methods #psychiatry #psychosis
 - **Open science:** Open access (green)
 
 ## Quick

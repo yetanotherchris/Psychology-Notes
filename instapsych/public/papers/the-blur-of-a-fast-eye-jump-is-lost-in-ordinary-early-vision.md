@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000574
 - **Paper:** https://doi.org/10.1037/rev0000574
 - **Free copy:** https://www.biorxiv.org/content/biorxiv/early/2023/03/16/2023.03.15.532538.full.pdf
-- **Tags:** #perception #neuroscience #cognition
+- **Tags:** #perception #neuroscience #cognition #methods
 - **Open science:** Open access (green)
 
 ## Quick

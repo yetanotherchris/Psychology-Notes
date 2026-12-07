@@ -4,7 +4,7 @@
 - **Journal:** Psychotherapy Research
 - **DOI:** https://doi.org/10.1080/10503307.2025.2593479
 - **Paper:** https://doi.org/10.1080/10503307.2025.2593479
-- **Tags:** #mental-health #clinical #relationships #culture
+- **Tags:** #mental health #clinical #relationships #culture #therapy #methods
 - **Open science:** None reported
 
 ## Quick

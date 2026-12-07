@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2022.105160
 - **Paper:** https://doi.org/10.1016/j.cognition.2022.105160
 - **Free copy:** https://www.sciencedirect.com/science/article/pii/S0010027722001482/pdf
-- **Tags:** #decision #cognition #methods
+- **Tags:** #decision #cognition #methods #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

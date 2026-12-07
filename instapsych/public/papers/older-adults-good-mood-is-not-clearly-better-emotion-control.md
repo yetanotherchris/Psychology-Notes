@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/17456916211059819
 - **Paper:** https://doi.org/10.1177/17456916211059819
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC9633333/
-- **Tags:** #emotion #wellbeing #development #personality
+- **Tags:** #emotion #wellbeing #development #personality #neuroscience
 - **Open science:** Open access (green)
 
 ## Quick

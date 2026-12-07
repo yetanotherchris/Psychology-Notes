@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.13459
 - **Paper:** https://doi.org/10.1111/desc.13459
 - **Free copy:** https://hal.science/hal-04322749/document
-- **Tags:** #language #development #perception
+- **Tags:** #language #development #perception #learning #methods
 - **Open science:** Open access (green)
 
 ## Quick

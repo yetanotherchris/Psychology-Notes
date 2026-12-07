@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026221146178
 - **Paper:** https://doi.org/10.1177/21677026221146178
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC10989734/pdf/nihms-1854993.pdf
-- **Tags:** #clinical #mental-health #cognition
+- **Tags:** #clinical #mental health #cognition #psychosis #relationships #methods
 - **Open science:** Open access (green)
 
 ## Quick

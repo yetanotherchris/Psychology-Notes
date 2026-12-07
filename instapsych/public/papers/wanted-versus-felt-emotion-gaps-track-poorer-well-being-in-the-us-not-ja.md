@@ -4,7 +4,7 @@
 - **Journal:** Emotion
 - **DOI:** https://doi.org/10.1037/emo0001752
 - **Paper:** https://doi.org/10.1037/emo0001752
-- **Tags:** #emotion #culture #wellbeing #motivation
+- **Tags:** #emotion #culture #wellbeing #motivation #health #methods
 - **Open science:** Preregistered
 
 ## Quick

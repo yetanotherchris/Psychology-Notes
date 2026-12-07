@@ -4,7 +4,7 @@
 - **Journal:** Child Development
 - **DOI:** https://doi.org/10.1093/chidev/aacag139
 - **Paper:** https://doi.org/10.1093/chidev/aacag139
-- **Tags:** #development #learning #cognition
+- **Tags:** #development #learning #cognition #social #methods
 - **Open science:** None reported
 
 ## Quick

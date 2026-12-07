@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026251414032
 - **Paper:** https://doi.org/10.1177/21677026251414032
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13035350/pdf/nihms-2132418.pdf
-- **Tags:** #clinical #neuroscience #mental-health #cognition
+- **Tags:** #clinical #neuroscience #mental health #cognition #perception #emotion
 - **Open science:** Open access (green)
 
 ## Quick

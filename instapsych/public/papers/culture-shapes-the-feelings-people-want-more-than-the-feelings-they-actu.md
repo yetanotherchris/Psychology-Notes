@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000499
 - **Paper:** https://doi.org/10.1037/bul0000499
 - **Free copy:** https://doi.org/10.1037/bul0000499
-- **Tags:** #culture #emotion #wellbeing #identity
+- **Tags:** #culture #emotion #wellbeing #identity #social #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

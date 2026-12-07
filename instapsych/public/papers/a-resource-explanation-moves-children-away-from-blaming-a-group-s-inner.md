@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70100
 - **Paper:** https://doi.org/10.1111/desc.70100
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.70100
-- **Tags:** #development #social #bias #cognition
+- **Tags:** #development #social #bias #cognition #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

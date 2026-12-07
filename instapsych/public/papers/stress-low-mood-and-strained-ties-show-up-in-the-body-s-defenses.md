@@ -4,7 +4,7 @@
 - **Journal:** Annual Review of Psychology
 - **DOI:** https://doi.org/10.1146/annurev-psych-020226-033326
 - **Paper:** https://doi.org/10.1146/annurev-psych-020226-033326
-- **Tags:** #stress #health #mental-health #relationships
+- **Tags:** #stress #health #mental health #relationships #depression #loneliness
 - **Open science:** None reported
 
 ## Quick

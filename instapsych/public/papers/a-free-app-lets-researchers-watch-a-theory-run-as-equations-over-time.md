@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000807
 - **Paper:** https://doi.org/10.1037/met0000807
 - **Free copy:** https://doi.org/10.31234/osf.io/sh4e7_v3
-- **Tags:** #methods #cognition
+- **Tags:** #methods #cognition #language #motivation
 - **Open science:** Open access (green)
 
 ## Quick

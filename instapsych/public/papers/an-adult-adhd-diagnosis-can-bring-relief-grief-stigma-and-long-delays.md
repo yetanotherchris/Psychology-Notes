@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/10870547261455946
 - **Paper:** https://doi.org/10.1177/10870547261455946
 - **Free copy:** https://doi.org/10.1177/10870547261455946
-- **Tags:** #mental-health #cognition #clinical #identity
+- **Tags:** #mental health #cognition #clinical #identity #adhd #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

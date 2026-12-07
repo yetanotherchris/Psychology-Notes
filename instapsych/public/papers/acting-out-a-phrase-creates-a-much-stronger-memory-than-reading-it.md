@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000360
 - **Paper:** https://doi.org/10.1037/bul0000360
 - **Free copy:** https://psyarxiv.com/b8qps/download
-- **Tags:** #memory #neuroscience #cognition #clinical
+- **Tags:** #memory #neuroscience #cognition #clinical #learning #language
 - **Open science:** Open access (green)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspi0000534
 - **Paper:** https://doi.org/10.1037/pspi0000534
 - **Free copy:** https://doi.org/10.1037/pspi0000534
-- **Tags:** #relationships #social #identity
+- **Tags:** #relationships #social #identity #attachment #cognition #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

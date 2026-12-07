@@ -4,7 +4,7 @@
 - **Journal:** Journal of Personality and Social Psychology
 - **DOI:** https://doi.org/10.1037/pspa0000453
 - **Paper:** https://doi.org/10.1037/pspa0000453
-- **Tags:** #bias #social #cognition #language
+- **Tags:** #bias #social #cognition #language #emotion #methods
 - **Open science:** Preregistered
 
 ## Quick

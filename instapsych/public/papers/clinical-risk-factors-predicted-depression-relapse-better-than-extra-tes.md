@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2026.3232
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2026.3232
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13688201/
-- **Tags:** #mental-health #clinical #methods #neuroscience
+- **Tags:** #mental health #clinical #methods #neuroscience #psychiatry #depression
 - **Open science:** Open access (green)
 
 ## Quick

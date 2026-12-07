@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0001148
 - **Paper:** https://doi.org/10.1037/abn0001148
 - **Free copy:** https://psycnet.apa.org/fulltext/2028-12600-001.pdf
-- **Tags:** #mental-health #clinical #language
+- **Tags:** #mental health #clinical #language #therapy #memory #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

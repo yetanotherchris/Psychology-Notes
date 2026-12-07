@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001828
 - **Paper:** https://doi.org/10.1037/xge0001828
 - **Free copy:** https://doi.org/10.1037/xge0001828
-- **Tags:** #language #social #cognition
+- **Tags:** #language #social #cognition #attachment
 - **Open science:** Open access (hybrid)
 
 ## Quick

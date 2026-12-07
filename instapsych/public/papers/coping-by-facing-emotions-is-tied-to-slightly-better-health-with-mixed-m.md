@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/hea0001364
 - **Paper:** https://doi.org/10.1037/hea0001364
 - **Free copy:** https://doi.org/10.1037/hea0001364
-- **Tags:** #emotion #health #mental-health #stress
+- **Tags:** #emotion #health #mental health #stress #relationships #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

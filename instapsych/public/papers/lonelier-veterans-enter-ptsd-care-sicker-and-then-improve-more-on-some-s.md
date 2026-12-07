@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291726105157
 - **Paper:** https://doi.org/10.1017/s0033291726105157
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/9E0A44915322C8B96F99CBAC7C16397F/S0033291726105157a.pdf/div-class-title-loneliness-as-a-predictor-of-posttraumatic-stress-disorder-symptom-change-among-treatment-seeking-us-military-veterans-div.pdf
-- **Tags:** #loneliness #mental-health #clinical #stress
+- **Tags:** #loneliness #mental health #clinical #stress #emotion #health
 - **Open science:** Open access (hybrid)
 
 ## Quick

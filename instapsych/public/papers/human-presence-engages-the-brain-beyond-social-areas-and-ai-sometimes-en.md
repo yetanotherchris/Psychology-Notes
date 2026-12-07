@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-013123-123421
 - **Paper:** https://doi.org/10.1146/annurev-psych-013123-123421
 - **Free copy:** https://www.annualreviews.org/doi/pdf/10.1146/annurev-psych-013123-123421
-- **Tags:** #neuroscience #social #cognition #decision
+- **Tags:** #neuroscience #social #cognition #decision #perception
 - **Open science:** Open access (hybrid)
 
 ## Quick

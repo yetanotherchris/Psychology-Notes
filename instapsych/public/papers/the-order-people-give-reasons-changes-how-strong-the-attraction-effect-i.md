@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2023.105495
 - **Paper:** https://doi.org/10.1016/j.cognition.2023.105495
 - **Free copy:** https://doi.org/10.1016/j.cognition.2023.105495
-- **Tags:** #decision #cognition
+- **Tags:** #decision #cognition #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

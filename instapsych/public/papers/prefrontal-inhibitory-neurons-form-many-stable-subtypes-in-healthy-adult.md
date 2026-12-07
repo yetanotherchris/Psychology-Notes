@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1176/appi.ajp.20250355
 - **Paper:** https://doi.org/10.1176/appi.ajp.20250355
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13397501/pdf/nihms-2174789.pdf
-- **Tags:** #mental-health #clinical #neuroscience #cognition
+- **Tags:** #mental health #clinical #neuroscience #cognition #psychiatry #psychosis
 - **Open science:** Open access (green)
 
 ## Quick

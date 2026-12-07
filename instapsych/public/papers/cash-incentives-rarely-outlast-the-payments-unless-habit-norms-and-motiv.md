@@ -4,7 +4,7 @@
 - **Journal:** Perspectives on Psychological Science
 - **DOI:** https://doi.org/10.1177/17456916241247152
 - **Paper:** https://doi.org/10.1177/17456916241247152
-- **Tags:** #motivation #decision #social #health
+- **Tags:** #motivation #decision #social #health #development
 - **Open science:** None reported
 
 ## Quick

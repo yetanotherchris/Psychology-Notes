@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/hea0001146
 - **Paper:** https://doi.org/10.1037/hea0001146
 - **Free copy:** https://doi.org/10.1037/hea0001146
-- **Tags:** #health #development #perception
+- **Tags:** #health #development #perception #emotion #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

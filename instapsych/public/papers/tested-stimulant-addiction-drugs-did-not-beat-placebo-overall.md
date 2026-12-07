@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2026.1092
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2026.1092
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13234748/
-- **Tags:** #mental-health #clinical #methods #health
+- **Tags:** #mental health #clinical #methods #health #therapy #social
 - **Open science:** Open access (green)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291726106072
 - **Paper:** https://doi.org/10.1017/s0033291726106072
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/B615ECCD77A5E8FF0E6295A1FFA39D4D/S0033291726106072a.pdf/div-class-title-estimating-trends-in-serious-psychological-distress-and-depression-among-18-to-64-year-olds-in-the-united-states-from-2004-to-2019-using-k6-and-phq-scales-div.pdf
-- **Tags:** #mental-health #health #methods
+- **Tags:** #mental health #health #methods #depression #clinical
 - **Open science:** Open access (hybrid)
 
 ## Quick

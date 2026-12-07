@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2026.09.004
 - **Paper:** https://doi.org/10.1016/j.tics.2026.09.004
 - **Free copy:** https://doi.org/10.1016/j.tics.2026.09.004
-- **Tags:** #development #neuroscience #mental-health #clinical
+- **Tags:** #development #neuroscience #mental health #clinical #psychiatry #health
 - **Open science:** Open access (hybrid)
 
 ## Quick

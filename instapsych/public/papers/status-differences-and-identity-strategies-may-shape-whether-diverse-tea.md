@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/apl0001403
 - **Paper:** https://doi.org/10.1037/apl0001403
 - **Free copy:** https://psycnet.apa.org/fulltext/2028-01078-001.pdf
-- **Tags:** #social #identity #cognition
+- **Tags:** #social #identity #cognition #emotion #relationships #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

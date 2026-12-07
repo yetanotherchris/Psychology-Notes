@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/jcpp.14072
 - **Paper:** https://doi.org/10.1111/jcpp.14072
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jcpp.14072
-- **Tags:** #mental-health #development #personality #health
+- **Tags:** #mental health #development #personality #health #adhd #psychiatry
 - **Open science:** Open access (bronze)
 
 ## Quick

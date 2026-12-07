@@ -4,7 +4,7 @@
 - **Journal:** Health Psychology
 - **DOI:** https://doi.org/10.1037/hea0001404
 - **Paper:** https://doi.org/10.1037/hea0001404
-- **Tags:** #health #emotion #cognition
+- **Tags:** #health #emotion #cognition #language #relationships #methods
 - **Open science:** None reported
 
 ## Quick

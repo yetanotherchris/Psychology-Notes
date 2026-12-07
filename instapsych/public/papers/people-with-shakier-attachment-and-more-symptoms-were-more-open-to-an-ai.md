@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1080/10503307.2026.2615388
 - **Paper:** https://doi.org/10.1080/10503307.2026.2615388
 - **Free copy:** https://doi.org/10.31234/osf.io/3u6sd_v1
-- **Tags:** #mental-health #clinical #attachment #relationships
+- **Tags:** #mental health #clinical #attachment #relationships #therapy #anxiety
 - **Open science:** Open access (green)
 
 ## Quick

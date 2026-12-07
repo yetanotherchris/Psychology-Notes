@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02590-6
 - **Paper:** https://doi.org/10.1038/s41562-026-02590-6
 - **Free copy:** https://www.nature.com/articles/s41562-026-02590-6.pdf
-- **Tags:** #cognition #language #perception #methods
+- **Tags:** #cognition #language #perception #methods #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

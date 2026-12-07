@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0001186
 - **Paper:** https://doi.org/10.1037/abn0001186
 - **Free copy:** https://doi.org/10.1037/abn0001186
-- **Tags:** #clinical #decision #mental-health #cognition
+- **Tags:** #clinical #decision #mental health #cognition #learning #health
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspi0000390
 - **Paper:** https://doi.org/10.1037/pspi0000390
 - **Free copy:** https://doi.org/10.1037/pspi0000390
-- **Tags:** #bias #development #social #emotion
+- **Tags:** #bias #development #social #emotion #learning #perception
 - **Open science:** Open access (hybrid)
 
 ## Quick

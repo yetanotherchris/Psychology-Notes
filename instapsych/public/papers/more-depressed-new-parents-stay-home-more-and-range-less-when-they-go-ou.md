@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261459934
 - **Paper:** https://doi.org/10.1177/21677026261459934
 - **Free copy:** https://doi.org/10.31234/osf.io/ms78k_v2
-- **Tags:** #mental-health #development #health
+- **Tags:** #mental health #development #health #depression #methods
 - **Open science:** Open access (green)
 
 ## Quick

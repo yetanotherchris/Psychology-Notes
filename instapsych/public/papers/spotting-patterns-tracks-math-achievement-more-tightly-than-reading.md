@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000534
 - **Paper:** https://doi.org/10.1037/bul0000534
 - **Free copy:** https://doi.org/10.1037/bul0000534
-- **Tags:** #learning #cognition #development
+- **Tags:** #learning #cognition #development #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

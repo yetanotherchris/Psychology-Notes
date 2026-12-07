@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/amp0001741
 - **Paper:** https://doi.org/10.1037/amp0001741
 - **Free copy:** https://psycnet.apa.org/fulltext/2027-94892-001.pdf
-- **Tags:** #development #bias #culture #social
+- **Tags:** #development #bias #culture #social #wellbeing
 - **Open science:** Open access (hybrid)
 
 ## Quick

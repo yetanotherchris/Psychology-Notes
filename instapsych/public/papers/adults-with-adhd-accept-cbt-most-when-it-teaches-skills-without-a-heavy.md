@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/10870547261494991
 - **Paper:** https://doi.org/10.1177/10870547261494991
 - **Free copy:** https://doi.org/10.1177/10870547261494991
-- **Tags:** #mental-health #cognition #clinical #methods
+- **Tags:** #mental health #cognition #clinical #methods #adhd #therapy
 - **Open science:** Open access (hybrid)
 
 ## Quick

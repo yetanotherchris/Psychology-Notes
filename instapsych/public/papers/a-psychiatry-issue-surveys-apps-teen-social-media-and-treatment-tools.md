@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1176/appi.ajp.20261022
 - **Paper:** https://doi.org/10.1176/appi.ajp.20261022
 - **Free copy:** https://psychiatryonline.org/doi/pdf/10.1176/appi.ajp.20261022?download=true
-- **Tags:** #mental-health #clinical #development #neuroscience
+- **Tags:** #mental health #clinical #development #neuroscience #psychiatry #psychosis
 - **Open science:** Open access (bronze)
 
 ## Quick

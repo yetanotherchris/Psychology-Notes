@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2026.106671
 - **Paper:** https://doi.org/10.1016/j.cognition.2026.106671
 - **Free copy:** https://www.sciencedirect.com/science/article/pii/S0010027726002404/pdf
-- **Tags:** #language #perception #learning #cognition
+- **Tags:** #language #perception #learning #cognition #stress #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

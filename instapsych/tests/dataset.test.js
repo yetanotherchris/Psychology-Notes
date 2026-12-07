@@ -45,7 +45,7 @@ test('seed dataset covers the journals with plain-English cards', () => {
     assert.deepEqual(studyErrors(paper.studyDetails, paper.abstract), [], paper.id);
     assert.deepEqual(openAccessErrors(paper.openAccess), [], paper.id);
     assert.deepEqual(practiceErrors(paper.openPractices, paper.abstract), [], paper.id);
-    assert.ok(paper.tags.length >= 2 && paper.tags.length <= 4, paper.id);
+    assert.ok(paper.tags.length >= 2 && paper.tags.length <= 6, paper.id);
     for (const tag of paper.tags) assert.ok(TAG_IDS.has(tag), tag);
     assert.match(paper.url, /^https:\/\//);
     assert.ok(journalIds.has(paper.journalId), paper.journalId);

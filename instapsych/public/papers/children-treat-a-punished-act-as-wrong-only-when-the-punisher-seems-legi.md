@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001927
 - **Paper:** https://doi.org/10.1037/xge0001927
 - **Free copy:** https://doi.org/10.31219/osf.io/56nqb
-- **Tags:** #development #social #learning
+- **Tags:** #development #social #learning #clinical
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

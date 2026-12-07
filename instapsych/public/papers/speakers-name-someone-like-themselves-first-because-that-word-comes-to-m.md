@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-024-01943-3
 - **Paper:** https://doi.org/10.1038/s41562-024-01943-3
 - **Free copy:** https://doi.org/10.1038/s41562-024-01943-3
-- **Tags:** #language #bias #social #memory
+- **Tags:** #language #bias #social #memory #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

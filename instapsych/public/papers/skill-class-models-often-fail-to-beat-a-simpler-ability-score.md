@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000860
 - **Paper:** https://doi.org/10.1037/met0000860
 - **Free copy:** https://doi.org/10.1037/met0000860
-- **Tags:** #methods #cognition #learning
+- **Tags:** #methods #cognition #learning #personality
 - **Open science:** Open access (hybrid)
 
 ## Quick

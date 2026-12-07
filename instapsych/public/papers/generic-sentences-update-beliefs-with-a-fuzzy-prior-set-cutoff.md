@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000632
 - **Paper:** https://doi.org/10.1037/rev0000632
 - **Free copy:** https://doi.org/10.31234/osf.io/hnm8p
-- **Tags:** #language #learning #cognition
+- **Tags:** #language #learning #cognition #decision #development #methods
 - **Open science:** Open access (green)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70265
 - **Paper:** https://doi.org/10.1111/desc.70265
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13435240/
-- **Tags:** #neuroscience #language #development #culture
+- **Tags:** #neuroscience #language #development #culture #methods
 - **Open science:** Open access (green)
 
 ## Quick

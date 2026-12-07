@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976261434113
 - **Paper:** https://doi.org/10.1177/09567976261434113
 - **Free copy:** https://doi.org/10.1177/09567976261434113
-- **Tags:** #perception #language #cognition #emotion
+- **Tags:** #perception #language #cognition #emotion #neuroscience
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

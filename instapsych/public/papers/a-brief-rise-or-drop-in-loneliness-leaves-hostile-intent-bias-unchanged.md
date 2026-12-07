@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/emo0001746
 - **Paper:** https://doi.org/10.1037/emo0001746
 - **Free copy:** https://doi.org/10.31234/osf.io/vryx4_v1
-- **Tags:** #loneliness #bias #social #emotion
+- **Tags:** #loneliness #bias #social #emotion #memory #relationships
 - **Open science:** Open access (green)
 
 ## Quick

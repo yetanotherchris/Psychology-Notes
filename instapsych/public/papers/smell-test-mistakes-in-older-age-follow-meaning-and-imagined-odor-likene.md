@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2023.105445
 - **Paper:** https://doi.org/10.1016/j.cognition.2023.105445
 - **Free copy:** https://doi.org/10.1016/j.cognition.2023.105445
-- **Tags:** #perception #cognition #health #language
+- **Tags:** #perception #cognition #health #language #clinical #decision
 - **Open science:** Open access (hybrid)
 
 ## Quick

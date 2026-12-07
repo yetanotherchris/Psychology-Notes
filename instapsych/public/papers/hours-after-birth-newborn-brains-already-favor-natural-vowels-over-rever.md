@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-022-01355-1
 - **Paper:** https://doi.org/10.1038/s41562-022-01355-1
 - **Free copy:** https://www.nature.com/articles/s41562-022-01355-1.pdf
-- **Tags:** #development #neuroscience #language #learning
+- **Tags:** #development #neuroscience #language #learning #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

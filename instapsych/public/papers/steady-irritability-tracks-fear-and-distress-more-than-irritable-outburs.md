@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261432883
 - **Paper:** https://doi.org/10.1177/21677026261432883
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13160376/
-- **Tags:** #mental-health #clinical #emotion
+- **Tags:** #mental health #clinical #emotion #personality disorders #methods
 - **Open science:** Open access (green)
 
 ## Quick

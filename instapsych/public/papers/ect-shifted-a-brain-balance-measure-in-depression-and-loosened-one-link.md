@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291726105959
 - **Paper:** https://doi.org/10.1017/s0033291726105959
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F108399FC490374BD1FAC37745194EC0/S0033291726105959a.pdf/div-class-title-molecular-mechanisms-of-electroconvulsive-therapy-modulates-excitation-inhibition-balance-in-major-depression-disorder-div.pdf
-- **Tags:** #mental-health #neuroscience #clinical
+- **Tags:** #mental health #neuroscience #clinical #therapy #depression #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

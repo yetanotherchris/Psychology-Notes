@@ -4,7 +4,7 @@
 - **Journal:** JAMA Psychiatry
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2023.4313
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2023.4313
-- **Tags:** #mental-health #clinical #development #health
+- **Tags:** #mental health #clinical #development #health
 - **Open science:** None reported
 
 ## Quick

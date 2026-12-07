@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261484881
 - **Paper:** https://doi.org/10.1177/21677026261484881
 - **Free copy:** https://doi.org/10.1177/21677026261484881
-- **Tags:** #methods #clinical #mental-health #bias
+- **Tags:** #methods #clinical #mental health #bias #psychiatry #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

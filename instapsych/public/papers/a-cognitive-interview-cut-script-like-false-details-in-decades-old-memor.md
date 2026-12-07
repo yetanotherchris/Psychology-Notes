@@ -4,7 +4,7 @@
 - **Journal:** Clinical Psychological Science
 - **DOI:** https://doi.org/10.1177/21677026221081877
 - **Paper:** https://doi.org/10.1177/21677026221081877
-- **Tags:** #memory #mental-health #clinical #development
+- **Tags:** #memory #mental health #clinical #development #stress #cognition
 - **Open science:** None reported
 
 ## Quick

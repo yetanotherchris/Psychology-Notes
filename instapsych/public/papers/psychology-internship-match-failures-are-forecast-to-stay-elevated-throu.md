@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261490559
 - **Paper:** https://doi.org/10.1177/21677026261490559
 - **Free copy:** https://doi.org/10.1177/21677026261490559
-- **Tags:** #clinical #mental-health #methods
+- **Tags:** #clinical #mental health #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

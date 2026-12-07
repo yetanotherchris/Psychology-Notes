@@ -4,7 +4,7 @@
 - **Journal:** Psychological Science
 - **DOI:** https://doi.org/10.1177/09567976241251741
 - **Paper:** https://doi.org/10.1177/09567976241251741
-- **Tags:** #decision #cognition #social #learning
+- **Tags:** #decision #cognition #social #learning #methods
 - **Open science:** None reported
 
 ## Quick

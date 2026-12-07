@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026251338829
 - **Paper:** https://doi.org/10.1177/21677026251338829
 - **Free copy:** https://osf.io/nye7s/download
-- **Tags:** #mental-health #clinical #identity #cognition
+- **Tags:** #mental health #clinical #identity #cognition #depression #emotion
 - **Open science:** Open access (green)
 
 ## Quick

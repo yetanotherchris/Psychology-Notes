@@ -4,7 +4,7 @@
 - **Journal:** Journal of Applied Psychology
 - **DOI:** https://doi.org/10.1037/apl0001331
 - **Paper:** https://doi.org/10.1037/apl0001331
-- **Tags:** #motivation #identity #health #stress
+- **Tags:** #motivation #identity #health #stress #perception #relationships
 - **Open science:** None reported
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1002/aur.70066
 - **Paper:** https://doi.org/10.1002/aur.70066
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aur.70066
-- **Tags:** #mental-health #development #social #language
+- **Tags:** #mental health #development #social #language #autism #perception
 - **Open science:** Open access (hybrid)
 
 ## Quick

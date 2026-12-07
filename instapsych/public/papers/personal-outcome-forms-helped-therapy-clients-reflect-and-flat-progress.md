@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1080/10503307.2023.2283528
 - **Paper:** https://doi.org/10.1080/10503307.2023.2283528
 - **Free copy:** https://doi.org/10.1080/10503307.2023.2283528
-- **Tags:** #mental-health #clinical #methods #motivation
+- **Tags:** #mental health #clinical #methods #motivation #therapy
 - **Open science:** Open access (hybrid)
 
 ## Quick

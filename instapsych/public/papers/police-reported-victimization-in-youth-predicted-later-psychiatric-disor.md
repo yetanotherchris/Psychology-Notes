@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/jcpp.70144
 - **Paper:** https://doi.org/10.1111/jcpp.70144
 - **Free copy:** https://doi.org/10.1111/jcpp.70144
-- **Tags:** #development #mental-health #clinical #emotion
+- **Tags:** #development #mental health #clinical #emotion #psychiatry #anxiety
 - **Open science:** Open access (hybrid)
 
 ## Quick

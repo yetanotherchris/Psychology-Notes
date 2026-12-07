@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000615
 - **Paper:** https://doi.org/10.1037/rev0000615
 - **Free copy:** https://doi.org/10.1037/rev0000615
-- **Tags:** #memory #cognition #methods
+- **Tags:** #memory #cognition #methods #decision
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/amp0001705
 - **Paper:** https://doi.org/10.1037/amp0001705
 - **Free copy:** https://psycnet.apa.org/fulltext/2027-52307-001.pdf
-- **Tags:** #mental-health #health #social #emotion
+- **Tags:** #mental health #health #social #emotion #perception #cognition
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

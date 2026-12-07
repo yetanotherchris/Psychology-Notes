@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261484900
 - **Paper:** https://doi.org/10.1177/21677026261484900
 - **Free copy:** https://doi.org/10.1177/21677026261484900
-- **Tags:** #identity #stress #mental-health #emotion
+- **Tags:** #identity #stress #mental health #emotion #social #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

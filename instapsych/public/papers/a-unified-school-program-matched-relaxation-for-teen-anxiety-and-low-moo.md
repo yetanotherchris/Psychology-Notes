@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291726105443
 - **Paper:** https://doi.org/10.1017/s0033291726105443
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1A2F9972EB5A353AF6E08CE08953283E/S0033291726105443a.pdf/div-class-title-a-multicenter-randomized-controlled-effectiveness-trial-of-transdiagnostic-treatment-for-adolescents-with-subthreshold-anxiety-and-depressive-symptoms-div.pdf
-- **Tags:** #mental-health #clinical #development #emotion
+- **Tags:** #mental health #clinical #development #emotion #adhd #depression
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

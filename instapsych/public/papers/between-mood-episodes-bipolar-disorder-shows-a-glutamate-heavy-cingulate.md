@@ -4,7 +4,7 @@
 - **Journal:** Psychological Medicine
 - **DOI:** https://doi.org/10.1017/s0033291724001326
 - **Paper:** https://doi.org/10.1017/s0033291724001326
-- **Tags:** #mental-health #clinical #neuroscience #cognition
+- **Tags:** #mental health #clinical #neuroscience #cognition #emotion #social
 - **Open science:** None reported
 
 ## Quick

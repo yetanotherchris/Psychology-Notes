@@ -4,7 +4,7 @@
 - **Journal:** American Psychologist
 - **DOI:** https://doi.org/10.1037/amp0001774
 - **Paper:** https://doi.org/10.1037/amp0001774
-- **Tags:** #mental-health #clinical #language #methods
+- **Tags:** #mental health #clinical #language #methods #personality #health
 - **Open science:** None reported
 
 ## Quick

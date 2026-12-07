@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1176/appi.ajp.20220672
 - **Paper:** https://doi.org/10.1176/appi.ajp.20220672
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC10751847/pdf/nihms-1936444.pdf
-- **Tags:** #mental-health #clinical #development #attachment
+- **Tags:** #mental health #clinical #development #attachment #motivation #neuroscience
 - **Open science:** Open access (green)
 
 ## Quick

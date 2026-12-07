@@ -4,7 +4,7 @@
 - **Journal:** Health Psychology
 - **DOI:** https://doi.org/10.1037/hea0001560
 - **Paper:** https://doi.org/10.1037/hea0001560
-- **Tags:** #health #decision #bias
+- **Tags:** #health #decision #bias #relationships #methods
 - **Open science:** None reported
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976251391172
 - **Paper:** https://doi.org/10.1177/09567976251391172
 - **Free copy:** https://doi.org/10.1177/09567976251391172
-- **Tags:** #cognition #perception #culture
+- **Tags:** #cognition #perception #culture #language #neuroscience
 - **Open science:** Open access (hybrid)
 
 ## Quick

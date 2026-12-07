@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261474829
 - **Paper:** https://doi.org/10.1177/21677026261474829
 - **Free copy:** https://doi.org/10.1177/21677026261474829
-- **Tags:** #emotion #relationships #clinical #health
+- **Tags:** #emotion #relationships #clinical #health #attachment
 - **Open science:** Open access (hybrid)
 
 ## Quick

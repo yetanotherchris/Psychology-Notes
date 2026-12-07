@@ -4,7 +4,7 @@
 - **Journal:** Developmental Science
 - **DOI:** https://doi.org/10.1111/desc.13348
 - **Paper:** https://doi.org/10.1111/desc.13348
-- **Tags:** #mental-health #development #language #perception
+- **Tags:** #mental health #development #language #perception #autism #cognition
 - **Open science:** None reported
 
 ## Quick

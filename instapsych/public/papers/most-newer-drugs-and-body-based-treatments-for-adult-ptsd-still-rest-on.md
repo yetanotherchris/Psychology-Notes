@@ -4,7 +4,7 @@
 - **Journal:** American Journal of Psychiatry
 - **DOI:** https://doi.org/10.1176/appi.ajp.20230950
 - **Paper:** https://doi.org/10.1176/appi.ajp.20230950
-- **Tags:** #mental-health #clinical #neuroscience #stress
+- **Tags:** #mental health #clinical #neuroscience #stress #psychiatry #therapy
 - **Open science:** None reported
 
 ## Quick

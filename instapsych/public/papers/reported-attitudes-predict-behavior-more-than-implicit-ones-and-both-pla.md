@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000506
 - **Paper:** https://doi.org/10.1037/bul0000506
 - **Free copy:** https://doi.org/10.1037/bul0000506
-- **Tags:** #social #cognition #decision #methods
+- **Tags:** #social #cognition #decision #methods #bias
 - **Open science:** Open access (hybrid)
 
 ## Quick

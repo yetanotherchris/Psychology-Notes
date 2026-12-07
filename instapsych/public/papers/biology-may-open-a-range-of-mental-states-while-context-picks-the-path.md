@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s003329172610467x
 - **Paper:** https://doi.org/10.1017/s003329172610467x
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/68C26D88334BC06B46004B33DF580999/S003329172610467Xa.pdf/div-class-title-permissive-and-instructive-causality-integrating-biological-and-environmental-factors-in-mental-health-div.pdf
-- **Tags:** #mental-health #clinical #neuroscience
+- **Tags:** #mental health #clinical #neuroscience #psychiatry #emotion #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

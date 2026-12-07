@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1093/chidev/aacaf043
 - **Paper:** https://doi.org/10.1093/chidev/aacaf043
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13267998/
-- **Tags:** #emotion #development #mental-health #cognition
+- **Tags:** #emotion #development #mental health #cognition #adhd #stress
 - **Open science:** Open access (green)
 
 ## Quick

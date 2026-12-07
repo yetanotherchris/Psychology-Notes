@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspp0000625
 - **Paper:** https://doi.org/10.1037/pspp0000625
 - **Free copy:** https://doi.org/10.31234/osf.io/fz2tb_v2
-- **Tags:** #loneliness #development #emotion #personality
+- **Tags:** #loneliness #development #emotion #personality #social #methods
 - **Open science:** Open access (green)
 
 ## Quick

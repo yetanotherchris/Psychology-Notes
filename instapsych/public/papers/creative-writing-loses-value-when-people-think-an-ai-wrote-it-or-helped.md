@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001889
 - **Paper:** https://doi.org/10.1037/xge0001889
 - **Free copy:** https://doi.org/10.1037/xge0001889
-- **Tags:** #cognition #social #bias
+- **Tags:** #cognition #social #bias #emotion #methods
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Child Development
 - **DOI:** https://doi.org/10.1093/chidev/aacag142
 - **Paper:** https://doi.org/10.1093/chidev/aacag142
-- **Tags:** #development #relationships #motivation
+- **Tags:** #development #relationships #motivation #decision
 - **Open science:** None reported
 
 ## Quick

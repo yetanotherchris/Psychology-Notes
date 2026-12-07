@@ -4,7 +4,7 @@
 - **Journal:** American Psychologist
 - **DOI:** https://doi.org/10.1037/amp0001735
 - **Paper:** https://doi.org/10.1037/amp0001735
-- **Tags:** #mental-health #health #social
+- **Tags:** #mental health #health #social #therapy #emotion
 - **Open science:** None reported
 
 ## Quick

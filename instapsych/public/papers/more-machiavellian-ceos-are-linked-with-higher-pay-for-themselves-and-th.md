@@ -4,7 +4,7 @@
 - **Journal:** Journal of Applied Psychology
 - **DOI:** https://doi.org/10.1037/apl0001290
 - **Paper:** https://doi.org/10.1037/apl0001290
-- **Tags:** #personality #decision #social
+- **Tags:** #personality #decision #social #clinical #motivation
 - **Open science:** None reported
 
 ## Quick

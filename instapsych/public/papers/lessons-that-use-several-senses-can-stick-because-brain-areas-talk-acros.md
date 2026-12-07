@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2022.10.007
 - **Paper:** https://doi.org/10.1016/j.tics.2022.10.007
 - **Free copy:** https://www.cell.com/article/S1364661322002686/pdf
-- **Tags:** #learning #neuroscience #memory #cognition
+- **Tags:** #learning #neuroscience #memory #cognition #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

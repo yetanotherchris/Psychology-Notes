@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-025-02220-7
 - **Paper:** https://doi.org/10.1038/s41562-025-02220-7
 - **Free copy:** https://www.nature.com/articles/s41562-025-02220-7.pdf
-- **Tags:** #perception #neuroscience #methods
+- **Tags:** #perception #neuroscience #methods #learning #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

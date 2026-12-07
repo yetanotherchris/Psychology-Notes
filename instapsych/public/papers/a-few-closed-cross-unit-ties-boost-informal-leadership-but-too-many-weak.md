@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/apl0000911
 - **Paper:** https://doi.org/10.1037/apl0000911
 - **Free copy:** https://doi.org/10.1037/apl0000911
-- **Tags:** #social #relationships
+- **Tags:** #social #relationships #perception #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

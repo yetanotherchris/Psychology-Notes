@@ -1,6 +1,6 @@
 # InstaPsych
 
-A small static site of papers from twenty-six leading psychology journals. The tagline is “The latest papers from psychology journals”. The public site is [https://instapsych.yetanotherchris.dev](https://instapsych.yetanotherchris.dev). That base URL lives in `config/site.json`.
+A small static site of papers from twenty-eight leading psychology journals. The tagline is “The latest papers from psychology journals”. The public site is [https://instapsych.yetanotherchris.dev](https://instapsych.yetanotherchris.dev). That base URL lives in `config/site.json`.
 
 Each paper is a card with three faces. Topic tags stay at the top. The journal and date sit in a footer.
 
@@ -153,4 +153,4 @@ The on-page feed has a **Sort by** control in the filter drawer. Both sorts use 
 
 ## Journals in the seed
 
-Psychological Bulletin, Psychological Science, Annual Review of Psychology, Journal of Personality and Social Psychology, Trends in Cognitive Sciences, Psychological Review, Nature Human Behaviour, Clinical Psychological Science, Journal of Experimental Psychology: General, American Psychologist, Perspectives on Psychological Science, Psychological Methods, Cognition, Emotion, Developmental Science, Child Development, Journal of Psychopathology and Clinical Science, Psychological Medicine, Health Psychology, and Journal of Applied Psychology.
+Psychological Bulletin, Psychological Science, Annual Review of Psychology, Journal of Personality and Social Psychology, Trends in Cognitive Sciences, Psychological Review, Nature Human Behaviour, Clinical Psychological Science, Journal of Experimental Psychology: General, American Psychologist, Perspectives on Psychological Science, Psychological Methods, Cognition, Emotion, Developmental Science, Child Development, Journal of Psychopathology and Clinical Science, Psychological Medicine, Health Psychology, Journal of Applied Psychology, Journal of Child Psychology and Psychiatry, Autism Research, Journal of Attention Disorders, JAMA Psychiatry, American Journal of Psychiatry, Psychotherapy Research, Journal of Consulting and Clinical Psychology, and Journal of Personality Disorders.

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/emo0001341
 - **Paper:** https://doi.org/10.1037/emo0001341
 - **Free copy:** https://doi.org/10.1037/emo0001341
-- **Tags:** #wellbeing #emotion #health
+- **Tags:** #wellbeing #emotion #health #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000874
 - **Paper:** https://doi.org/10.1037/met0000874
 - **Free copy:** https://psycnet.apa.org/fulltext/2028-37004-001.pdf
-- **Tags:** #methods #cognition
+- **Tags:** #methods #cognition #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

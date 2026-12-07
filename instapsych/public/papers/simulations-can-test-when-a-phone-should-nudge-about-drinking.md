@@ -4,7 +4,7 @@
 - **Journal:** Psychological Methods
 - **DOI:** https://doi.org/10.1037/met0000810
 - **Paper:** https://doi.org/10.1037/met0000810
-- **Tags:** #mental-health #clinical #decision #methods
+- **Tags:** #mental health #clinical #decision #methods
 - **Open science:** None reported
 
 ## Quick

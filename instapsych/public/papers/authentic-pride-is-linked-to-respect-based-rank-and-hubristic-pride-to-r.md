@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-032720-040321
 - **Paper:** https://doi.org/10.1146/annurev-psych-032720-040321
 - **Free copy:** https://www.annualreviews.org/doi/pdf/10.1146/annurev-psych-032720-040321
-- **Tags:** #emotion #social #personality #culture
+- **Tags:** #emotion #social #personality #culture #personality disorders #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

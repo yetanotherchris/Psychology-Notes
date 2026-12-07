@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000472
 - **Paper:** https://doi.org/10.1037/met0000472
 - **Free copy:** https://arxiv.org/pdf/2103.08744
-- **Tags:** #methods #cognition #decision
+- **Tags:** #methods #cognition #decision #bias
 - **Open science:** Open access (green)
 
 ## Quick

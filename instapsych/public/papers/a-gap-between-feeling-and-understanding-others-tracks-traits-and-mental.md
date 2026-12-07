@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2025.10.015
 - **Paper:** https://doi.org/10.1016/j.tics.2025.10.015
 - **Free copy:** https://doi.org/10.1016/j.tics.2025.10.015
-- **Tags:** #emotion #mental-health #social #clinical
+- **Tags:** #emotion #mental health #social #clinical #autism #personality
 - **Open science:** Open access (hybrid)
 
 ## Quick

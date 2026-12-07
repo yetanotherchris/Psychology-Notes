@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1002/aur.70214
 - **Paper:** https://doi.org/10.1002/aur.70214
 - **Free copy:** https://doi.org/10.1002/aur.70214
-- **Tags:** #mental-health #development #language
+- **Tags:** #mental health #development #language #autism #social #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

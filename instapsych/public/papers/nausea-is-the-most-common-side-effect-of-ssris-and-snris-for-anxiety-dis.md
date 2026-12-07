@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291723001630
 - **Paper:** https://doi.org/10.1017/s0033291723001630
 - **Free copy:** https://hdl.handle.net/1871.1/e41898fd-a5d3-4087-a292-acdc2af60fe3
-- **Tags:** #mental-health #clinical #health #methods
+- **Tags:** #mental health #clinical #health #methods #anxiety #decision
 - **Open science:** Open access (green)
 
 ## Quick

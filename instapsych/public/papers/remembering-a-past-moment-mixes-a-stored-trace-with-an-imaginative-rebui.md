@@ -4,7 +4,7 @@
 - **Journal:** Annual Review of Psychology
 - **DOI:** https://doi.org/10.1146/annurev-psych-042126-090849
 - **Paper:** https://doi.org/10.1146/annurev-psych-042126-090849
-- **Tags:** #memory #neuroscience #cognition
+- **Tags:** #memory #neuroscience #cognition #methods
 - **Open science:** None reported
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976251325789
 - **Paper:** https://doi.org/10.1177/09567976251325789
 - **Free copy:** https://doi.org/10.1177/09567976251325789
-- **Tags:** #learning #language #development #perception
+- **Tags:** #learning #language #development #perception #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2025.12.010
 - **Paper:** https://doi.org/10.1016/j.tics.2025.12.010
 - **Free copy:** https://doi.org/10.1016/j.tics.2025.12.010
-- **Tags:** #decision #cognition
+- **Tags:** #decision #cognition #bias
 - **Open science:** Open access (hybrid)
 
 ## Quick

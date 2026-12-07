@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-020124-115253
 - **Paper:** https://doi.org/10.1146/annurev-psych-020124-115253
 - **Free copy:** https://doi.org/10.1146/annurev-psych-020124-115253
-- **Tags:** #personality #cognition #bias #social
+- **Tags:** #personality #cognition #bias #social #perception #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

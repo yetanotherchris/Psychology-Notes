@@ -4,7 +4,7 @@
 - **Journal:** Emotion
 - **DOI:** https://doi.org/10.1037/emo0001544
 - **Paper:** https://doi.org/10.1037/emo0001544
-- **Tags:** #mental-health #cognition #bias #emotion
+- **Tags:** #mental health #cognition #bias #emotion #anxiety #relationships
 - **Open science:** None reported
 
 ## Quick

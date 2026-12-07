@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261478578
 - **Paper:** https://doi.org/10.1177/21677026261478578
 - **Free copy:** https://doi.org/10.1177/21677026261478578
-- **Tags:** #emotion #neuroscience #mental-health
+- **Tags:** #emotion #neuroscience #mental health #clinical #social #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

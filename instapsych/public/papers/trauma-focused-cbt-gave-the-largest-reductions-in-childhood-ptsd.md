@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2024.3908
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2024.3908
 - **Free copy:** https://www.medrxiv.org/content/medrxiv/early/2024/04/10/2024.04.09.24305537.full.pdf
-- **Tags:** #mental-health #clinical #development #emotion
+- **Tags:** #mental health #clinical #development #emotion #therapy #bias
 - **Open science:** Open access (green)
 
 ## Quick

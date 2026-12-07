@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261476613
 - **Paper:** https://doi.org/10.1177/21677026261476613
 - **Free copy:** https://doi.org/10.31234/osf.io/6vkrc_v1
-- **Tags:** #stress #emotion #mental-health #development
+- **Tags:** #stress #emotion #mental health #development #anxiety #health
 - **Open science:** Open access (green)
 
 ## Quick

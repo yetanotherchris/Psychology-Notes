@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspi0000470
 - **Paper:** https://doi.org/10.1037/pspi0000470
 - **Free copy:** https://psycnet.apa.org/journals/psp/129/6/1151.pdf
-- **Tags:** #social #decision #relationships
+- **Tags:** #social #decision #relationships #attachment #language #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

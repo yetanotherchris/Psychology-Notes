@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/emo0001674
 - **Paper:** https://doi.org/10.1037/emo0001674
 - **Free copy:** https://psycnet.apa.org/fulltext/2027-80404-001.pdf
-- **Tags:** #emotion #mental-health #wellbeing #clinical
+- **Tags:** #emotion #mental health #wellbeing #clinical #decision #relationships
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

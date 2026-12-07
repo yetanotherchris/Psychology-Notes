@@ -4,7 +4,7 @@
 - **Journal:** Journal of Personality and Social Psychology
 - **DOI:** https://doi.org/10.1037/pspa0000429
 - **Paper:** https://doi.org/10.1037/pspa0000429
-- **Tags:** #culture #identity #motivation #social
+- **Tags:** #culture #identity #motivation #social #decision #personality
 - **Open science:** Preregistered
 
 ## Quick

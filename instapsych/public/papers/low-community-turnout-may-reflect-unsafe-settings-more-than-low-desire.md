@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1002/aur.70316
 - **Paper:** https://doi.org/10.1002/aur.70316
 - **Free copy:** https://doi.org/10.1002/aur.70316
-- **Tags:** #mental-health #development #social
+- **Tags:** #mental health #development #social #autism #attachment #decision
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.13466
 - **Paper:** https://doi.org/10.1111/desc.13466
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.13466
-- **Tags:** #development #cognition #social
+- **Tags:** #development #cognition #social #emotion #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

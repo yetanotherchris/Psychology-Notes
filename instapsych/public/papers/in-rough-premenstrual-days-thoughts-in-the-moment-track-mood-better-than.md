@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0000894
 - **Paper:** https://doi.org/10.1037/abn0000894
 - **Free copy:** https://doi.org/10.1037/abn0000894
-- **Tags:** #mental-health #clinical #emotion #cognition
+- **Tags:** #mental health #clinical #emotion #cognition #personality #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000597
 - **Paper:** https://doi.org/10.1037/rev0000597
 - **Free copy:** https://www.biorxiv.org/content/biorxiv/early/2025/03/19/2025.03.19.644110.full.pdf
-- **Tags:** #perception #clinical #health #methods
+- **Tags:** #perception #clinical #health #methods #bias #cognition
 - **Open science:** Open access (green)
 
 ## Quick

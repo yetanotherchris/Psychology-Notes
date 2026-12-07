@@ -4,7 +4,7 @@
 - **Journal:** Journal of Psychopathology and Clinical Science
 - **DOI:** https://doi.org/10.1037/abn0001155
 - **Paper:** https://doi.org/10.1037/abn0001155
-- **Tags:** #clinical #mental-health #methods
+- **Tags:** #clinical #mental health #methods #depression #language #health
 - **Open science:** Preregistered
 
 ## Quick

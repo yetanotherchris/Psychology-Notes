@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/cdev.13730
 - **Paper:** https://doi.org/10.1111/cdev.13730
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cdev.13730
-- **Tags:** #development #learning #cognition
+- **Tags:** #development #learning #cognition #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

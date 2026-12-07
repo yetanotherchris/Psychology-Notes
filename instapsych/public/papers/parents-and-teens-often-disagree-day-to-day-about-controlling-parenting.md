@@ -4,7 +4,7 @@
 - **Journal:** Child Development
 - **DOI:** https://doi.org/10.1111/cdev.13789
 - **Paper:** https://doi.org/10.1111/cdev.13789
-- **Tags:** #development #emotion #relationships #mental-health
+- **Tags:** #development #emotion #relationships #mental health #perception #personality
 - **Open science:** None reported
 
 ## Quick

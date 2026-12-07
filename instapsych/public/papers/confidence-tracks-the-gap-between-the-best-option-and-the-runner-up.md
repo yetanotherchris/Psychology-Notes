@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000659
 - **Paper:** https://doi.org/10.1037/rev0000659
 - **Free copy:** https://doi.org/10.1037/rev0000659
-- **Tags:** #decision #perception #cognition #methods
+- **Tags:** #decision #perception #cognition #methods #motivation #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/apl0001442
 - **Paper:** https://doi.org/10.1037/apl0001442
 - **Free copy:** https://doi.org/10.1037/apl0001442
-- **Tags:** #methods #cognition #decision
+- **Tags:** #methods #cognition #decision #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

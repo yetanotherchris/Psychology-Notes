@@ -4,7 +4,7 @@
 - **Journal:** Psychological Bulletin
 - **DOI:** https://doi.org/10.1037/bul0000507
 - **Paper:** https://doi.org/10.1037/bul0000507
-- **Tags:** #stress #methods #mental-health
+- **Tags:** #stress #methods #mental health #psychiatry #clinical #social
 - **Open science:** None reported
 
 ## Quick

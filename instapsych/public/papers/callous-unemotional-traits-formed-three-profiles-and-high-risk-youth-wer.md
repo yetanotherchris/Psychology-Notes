@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026251339196
 - **Paper:** https://doi.org/10.1177/21677026251339196
 - **Free copy:** https://journals.sagepub.com/doi/pdf/10.1177/21677026251339196?download=true
-- **Tags:** #mental-health #clinical #development #personality
+- **Tags:** #mental health #clinical #development #personality #methods
 - **Open science:** Open access (bronze)
 
 ## Quick

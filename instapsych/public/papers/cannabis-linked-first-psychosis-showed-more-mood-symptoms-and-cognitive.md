@@ -4,7 +4,7 @@
 - **Journal:** American Journal of Psychiatry
 - **DOI:** https://doi.org/10.1176/appi.ajp.20250726
 - **Paper:** https://doi.org/10.1176/appi.ajp.20250726
-- **Tags:** #mental-health #clinical #neuroscience #emotion
+- **Tags:** #mental health #clinical #neuroscience #emotion #psychosis #depression
 - **Open science:** Open data
 
 ## Quick

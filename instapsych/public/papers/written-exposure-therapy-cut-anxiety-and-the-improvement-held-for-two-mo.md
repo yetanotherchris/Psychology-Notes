@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261459024
 - **Paper:** https://doi.org/10.1177/21677026261459024
 - **Free copy:** https://doi.org/10.1177/21677026261459024
-- **Tags:** #mental-health #clinical #emotion
+- **Tags:** #mental health #clinical #emotion #therapy #anxiety #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

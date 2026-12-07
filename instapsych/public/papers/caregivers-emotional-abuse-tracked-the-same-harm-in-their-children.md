@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291726106709
 - **Paper:** https://doi.org/10.1017/s0033291726106709
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C70AA3FF33FFAAC36D98C159F39A9C96/S0033291726106709a.pdf/div-class-title-cross-generational-familial-association-of-adverse-childhood-experiences-in-families-with-parental-schizophrenia-or-bipolar-disorder-and-population-based-controls-the-danish-high-risk-and-resilience-study-via-11-div.pdf
-- **Tags:** #development #clinical #mental-health #relationships
+- **Tags:** #development #clinical #mental health #relationships #psychosis #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/apl0001407
 - **Paper:** https://doi.org/10.1037/apl0001407
 - **Free copy:** https://doi.org/10.1037/apl0001407
-- **Tags:** #social #emotion #motivation #cognition
+- **Tags:** #social #emotion #motivation #cognition #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

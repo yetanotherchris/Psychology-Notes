@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291725103115
 - **Paper:** https://doi.org/10.1017/s0033291725103115
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4ED408D53DBAF61D79B76A0962797F51/S0033291725103115a.pdf/div-class-title-plasma-phosphorylated-tau-217-and-neurofilament-light-chain-on-the-association-between-depressive-symptoms-and-cognitive-decline-the-shanghai-aging-study-div.pdf
-- **Tags:** #mental-health #clinical #cognition #neuroscience
+- **Tags:** #mental health #clinical #cognition #neuroscience #depression #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

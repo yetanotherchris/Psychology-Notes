@@ -4,7 +4,7 @@
 - **Journal:** Journal of Personality and Social Psychology
 - **DOI:** https://doi.org/10.1037/pspa0000502
 - **Paper:** https://doi.org/10.1037/pspa0000502
-- **Tags:** #social #relationships #decision
+- **Tags:** #social #relationships #decision #emotion
 - **Open science:** None reported
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000452
 - **Paper:** https://doi.org/10.1037/bul0000452
 - **Free copy:** https://doi.org/10.1037/bul0000452
-- **Tags:** #emotion #cognition #methods
+- **Tags:** #emotion #cognition #methods #clinical #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

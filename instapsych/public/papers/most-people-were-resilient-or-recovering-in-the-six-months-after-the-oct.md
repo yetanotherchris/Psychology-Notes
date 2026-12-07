@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261479652
 - **Paper:** https://doi.org/10.1177/21677026261479652
 - **Free copy:** https://doi.org/10.1177/21677026261479652
-- **Tags:** #mental-health #clinical #stress #emotion
+- **Tags:** #mental health #clinical #stress #emotion #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

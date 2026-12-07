@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0000546
 - **Paper:** https://doi.org/10.1037/abn0000546
 - **Free copy:** https://doi.org/10.1037/abn0000546
-- **Tags:** #development #social #mental-health
+- **Tags:** #development #social #mental health #emotion #personality #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

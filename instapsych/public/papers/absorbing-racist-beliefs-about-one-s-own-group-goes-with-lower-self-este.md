@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000508
 - **Paper:** https://doi.org/10.1037/bul0000508
 - **Free copy:** https://doi.org/10.1037/bul0000508
-- **Tags:** #identity #bias #wellbeing #culture
+- **Tags:** #identity #bias #wellbeing #culture #relationships #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

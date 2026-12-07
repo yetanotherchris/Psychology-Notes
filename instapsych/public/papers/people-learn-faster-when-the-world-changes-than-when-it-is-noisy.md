@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000638
 - **Paper:** https://doi.org/10.1037/rev0000638
 - **Free copy:** https://doi.org/10.1037/rev0000638
-- **Tags:** #learning #cognition #decision #mental-health
+- **Tags:** #learning #cognition #decision #mental health #psychiatry #clinical
 - **Open science:** Open access (hybrid)
 
 ## Quick

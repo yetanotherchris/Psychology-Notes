@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.13305
 - **Paper:** https://doi.org/10.1111/desc.13305
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.13305
-- **Tags:** #cognition #development #perception
+- **Tags:** #cognition #development #perception #bias
 - **Open science:** Open access (hybrid)
 
 ## Quick

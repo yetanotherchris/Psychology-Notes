@@ -4,7 +4,7 @@
 - **Journal:** Clinical Psychological Science
 - **DOI:** https://doi.org/10.1177/21677026231169659
 - **Paper:** https://doi.org/10.1177/21677026231169659
-- **Tags:** #mental-health #clinical #social #culture
+- **Tags:** #mental health #clinical #social #culture
 - **Open science:** None reported
 
 ## Quick

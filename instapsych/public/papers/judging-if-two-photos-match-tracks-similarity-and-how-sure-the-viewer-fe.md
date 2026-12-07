@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000435
 - **Paper:** https://doi.org/10.1037/rev0000435
 - **Free copy:** https://doi.org/10.17632/pntrh5vs8j
-- **Tags:** #perception #decision #cognition #methods
+- **Tags:** #perception #decision #cognition #methods #memory #development
 - **Open science:** Open access (green)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02437-0
 - **Paper:** https://doi.org/10.1038/s41562-026-02437-0
 - **Free copy:** https://doi.org/10.1038/s41562-026-02437-0
-- **Tags:** #development #neuroscience #clinical #mental-health
+- **Tags:** #development #neuroscience #clinical #mental health #autism #language
 - **Open science:** Open access (hybrid)
 
 ## Quick

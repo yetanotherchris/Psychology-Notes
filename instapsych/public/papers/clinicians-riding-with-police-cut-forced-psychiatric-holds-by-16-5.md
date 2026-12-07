@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-025-02339-7
 - **Paper:** https://doi.org/10.1038/s41562-025-02339-7
 - **Free copy:** https://www.nature.com/articles/s41562-025-02339-7.pdf
-- **Tags:** #mental-health #clinical #health #social
+- **Tags:** #mental health #clinical #health #social #psychiatry
 - **Open science:** Open access (hybrid)
 
 ## Quick

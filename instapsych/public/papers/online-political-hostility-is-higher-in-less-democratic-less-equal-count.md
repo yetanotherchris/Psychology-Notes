@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02432-5
 - **Paper:** https://doi.org/10.1038/s41562-026-02432-5
 - **Free copy:** https://www.nature.com/articles/s41562-026-02432-5.pdf
-- **Tags:** #social #culture #motivation
+- **Tags:** #social #culture #motivation #relationships #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

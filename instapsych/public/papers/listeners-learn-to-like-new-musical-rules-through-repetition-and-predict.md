@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976231214185
 - **Paper:** https://doi.org/10.1177/09567976231214185
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13371869/
-- **Tags:** #learning #perception #neuroscience #emotion
+- **Tags:** #learning #perception #neuroscience #emotion #culture #cognition
 - **Open science:** Open access (green)
 
 ## Quick

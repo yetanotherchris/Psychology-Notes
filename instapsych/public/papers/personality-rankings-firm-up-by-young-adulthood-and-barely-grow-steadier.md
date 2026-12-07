@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000365
 - **Paper:** https://doi.org/10.1037/bul0000365
 - **Free copy:** https://psyarxiv.com/eq5d6/download
-- **Tags:** #personality #development
+- **Tags:** #personality #development #emotion #methods
 - **Open science:** Open access (green)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976251392219
 - **Paper:** https://doi.org/10.1177/09567976251392219
 - **Free copy:** https://doi.org/10.1177/09567976251392219
-- **Tags:** #language #development #learning
+- **Tags:** #language #development #learning #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

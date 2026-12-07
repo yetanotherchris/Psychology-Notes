@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291726104292
 - **Paper:** https://doi.org/10.1017/s0033291726104292
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/58D57BDBE48E2885C03D10659752E9C9/S0033291726104292a.pdf/div-class-title-modulation-of-depression-through-the-neurobiological-underpinnings-of-the-glymphatic-rumination-relationship-div.pdf
-- **Tags:** #neuroscience #mental-health #cognition #emotion
+- **Tags:** #neuroscience #mental health #cognition #emotion #depression #clinical
 - **Open science:** Open access (hybrid)
 
 ## Quick

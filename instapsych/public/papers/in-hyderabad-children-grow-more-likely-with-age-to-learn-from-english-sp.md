@@ -4,7 +4,7 @@
 - **Journal:** Journal of Experimental Psychology: General
 - **DOI:** https://doi.org/10.1037/xge0001497
 - **Paper:** https://doi.org/10.1037/xge0001497
-- **Tags:** #language #development #learning #bias
+- **Tags:** #language #development #learning #bias #decision #motivation
 - **Open science:** None reported
 
 ## Quick

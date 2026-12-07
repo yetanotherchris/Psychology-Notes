@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspp0000567
 - **Paper:** https://doi.org/10.1037/pspp0000567
 - **Free copy:** https://doi.org/10.1037/pspp0000567
-- **Tags:** #cognition #decision #bias #health
+- **Tags:** #cognition #decision #bias #health #personality #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

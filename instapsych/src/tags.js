@@ -17,6 +17,14 @@ export const TAGS = [
   'decision',
   'learning',
   'mental-health',
+  'autism',
+  'adhd',
+  'psychiatry',
+  'therapy',
+  'personality-disorders',
+  'psychosis',
+  'depression',
+  'anxiety',
   'perception',
   'language',
   'motivation',
@@ -27,3 +35,11 @@ export const TAGS = [
 ];
 
 export const TAG_IDS = new Set(TAGS);
+
+export const MIN_TAGS = 2;
+export const MAX_TAGS = 6;
+
+/** Visible chip text, without the leading #. Hyphens become spaces. */
+export function tagLabel(id) {
+  return String(id || '').replace(/-/g, ' ');
+}

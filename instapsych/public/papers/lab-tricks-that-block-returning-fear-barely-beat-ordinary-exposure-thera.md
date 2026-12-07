@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000539
 - **Paper:** https://doi.org/10.1037/bul0000539
 - **Free copy:** https://doi.org/10.1037/bul0000539
-- **Tags:** #mental-health #clinical #learning #emotion
+- **Tags:** #mental health #clinical #learning #emotion #therapy #anxiety
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291723000776
 - **Paper:** https://doi.org/10.1017/s0033291723000776
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/92E09C45AB557F6ECD586C9530B25FB0/S0033291723000776a.pdf/div-class-title-vaccine-preventable-hospitalisations-in-adult-mental-health-service-users-a-population-study-div.pdf
-- **Tags:** #mental-health #health #clinical
+- **Tags:** #mental health #health #clinical #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70127
 - **Paper:** https://doi.org/10.1111/desc.70127
 - **Free copy:** https://researchportal.bath.ac.uk/en/publications/94c793ab-6a88-4265-b291-3601afe1bde5
-- **Tags:** #development #social #motivation #decision
+- **Tags:** #development #social #motivation #decision #language #methods
 - **Open science:** Open access (green)
 
 ## Quick

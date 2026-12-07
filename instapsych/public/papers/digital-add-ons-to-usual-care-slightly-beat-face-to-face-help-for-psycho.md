@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291722003610
 - **Paper:** https://doi.org/10.1017/s0033291722003610
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A3C10A2C6670127E0D3B508C7267B50A/S0033291722003610a.pdf/div-class-title-efficacy-of-technology-based-interventions-in-psychosis-a-systematic-review-and-network-meta-analysis-div.pdf
-- **Tags:** #mental-health #clinical #cognition #methods
+- **Tags:** #mental health #clinical #cognition #methods #therapy #psychosis
 - **Open science:** Open access (hybrid)
 
 ## Quick

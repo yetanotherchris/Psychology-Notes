@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0000847
 - **Paper:** https://doi.org/10.1037/abn0000847
 - **Free copy:** https://doi.org/10.1037/abn0000847
-- **Tags:** #development #mental-health #clinical #emotion
+- **Tags:** #development #mental health #clinical #emotion #depression #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

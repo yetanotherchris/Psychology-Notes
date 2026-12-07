@@ -4,7 +4,7 @@
 - **Journal:** Psychological Medicine
 - **DOI:** https://doi.org/10.1017/s0033291722001428
 - **Paper:** https://doi.org/10.1017/s0033291722001428
-- **Tags:** #mental-health #clinical #methods
+- **Tags:** #mental health #clinical #methods #psychiatry #psychosis #language
 - **Open science:** None reported
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.13556
 - **Paper:** https://doi.org/10.1111/desc.13556
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.13556
-- **Tags:** #development #cognition #neuroscience #learning
+- **Tags:** #development #cognition #neuroscience #learning #language #perception
 - **Open science:** Open access (hybrid)
 
 ## Quick

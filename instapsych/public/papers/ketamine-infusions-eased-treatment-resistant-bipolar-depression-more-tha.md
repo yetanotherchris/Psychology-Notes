@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2026.2658
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2026.2658
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13539437/
-- **Tags:** #mental-health #clinical #emotion
+- **Tags:** #mental health #clinical #emotion #psychiatry #therapy #psychosis
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

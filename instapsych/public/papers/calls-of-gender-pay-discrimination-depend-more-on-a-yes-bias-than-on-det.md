@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001995
 - **Paper:** https://doi.org/10.1037/xge0001995
 - **Free copy:** https://doi.org/10.31234/osf.io/q7exw
-- **Tags:** #bias #social #decision #cognition
+- **Tags:** #bias #social #decision #cognition #clinical
 - **Open science:** Open access (green)
 
 ## Quick

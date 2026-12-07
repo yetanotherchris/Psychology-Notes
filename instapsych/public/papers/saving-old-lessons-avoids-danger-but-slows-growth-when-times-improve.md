@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000599
 - **Paper:** https://doi.org/10.1037/rev0000599
 - **Free copy:** https://doi.org/10.1037/rev0000599
-- **Tags:** #culture #decision #learning #development
+- **Tags:** #culture #decision #learning #development #social #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

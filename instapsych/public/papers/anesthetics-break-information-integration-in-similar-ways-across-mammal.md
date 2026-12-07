@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-025-02381-5
 - **Paper:** https://doi.org/10.1038/s41562-025-02381-5
 - **Free copy:** https://doi.org/10.1038/s41562-025-02381-5
-- **Tags:** #neuroscience #cognition
+- **Tags:** #neuroscience #cognition #development #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976251401538
 - **Paper:** https://doi.org/10.1177/09567976251401538
 - **Free copy:** https://osf.io/awugz/download
-- **Tags:** #personality #bias #decision #cognition
+- **Tags:** #personality #bias #decision #cognition #relationships #development
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

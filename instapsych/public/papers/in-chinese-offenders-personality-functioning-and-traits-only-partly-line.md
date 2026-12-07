@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026261432206
 - **Paper:** https://doi.org/10.1177/21677026261432206
 - **Free copy:** https://doi.org/10.31234/osf.io/8bwxc_v1
-- **Tags:** #personality #clinical #mental-health
+- **Tags:** #personality #clinical #mental health #personality disorders #methods
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

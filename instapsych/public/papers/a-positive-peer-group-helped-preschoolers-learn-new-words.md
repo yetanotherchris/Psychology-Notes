@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70294
 - **Paper:** https://doi.org/10.1111/desc.70294
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.70294
-- **Tags:** #development #language #social
+- **Tags:** #development #language #social #attachment #learning #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

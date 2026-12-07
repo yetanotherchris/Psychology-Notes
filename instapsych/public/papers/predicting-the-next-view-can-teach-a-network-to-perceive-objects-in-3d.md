@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70218
 - **Paper:** https://doi.org/10.1111/desc.70218
 - **Free copy:** https://doi.org/10.1111/desc.70218
-- **Tags:** #development #perception #learning #cognition
+- **Tags:** #development #perception #learning #cognition #neuroscience #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

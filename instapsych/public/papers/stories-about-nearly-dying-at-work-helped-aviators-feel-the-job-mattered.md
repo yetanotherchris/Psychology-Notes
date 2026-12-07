@@ -4,7 +4,7 @@
 - **Journal:** Journal of Applied Psychology
 - **DOI:** https://doi.org/10.1037/apl0001295
 - **Paper:** https://doi.org/10.1037/apl0001295
-- **Tags:** #emotion #identity #social
+- **Tags:** #emotion #identity #social #methods
 - **Open science:** None reported
 
 ## Quick

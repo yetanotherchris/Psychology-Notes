@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001347
 - **Paper:** https://doi.org/10.1037/xge0001347
 - **Free copy:** https://doi.org/10.1037/xge0001347
-- **Tags:** #development #decision #emotion
+- **Tags:** #development #decision #emotion #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

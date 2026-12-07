@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026251386388
 - **Paper:** https://doi.org/10.1177/21677026251386388
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC12687907/
-- **Tags:** #health #stress #mental-health #emotion
+- **Tags:** #health #stress #mental health #emotion #depression #anxiety
 - **Open science:** Open access (green)
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Journal of Attention Disorders
 - **DOI:** https://doi.org/10.1177/10870547221101645
 - **Paper:** https://doi.org/10.1177/10870547221101645
-- **Tags:** #mental-health #cognition #neuroscience #emotion
+- **Tags:** #mental health #cognition #neuroscience #emotion #adhd #depression
 - **Open science:** None reported
 
 ## Quick

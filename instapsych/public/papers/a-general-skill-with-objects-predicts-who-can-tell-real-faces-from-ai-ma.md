@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001881
 - **Paper:** https://doi.org/10.1037/xge0001881
 - **Free copy:** https://doi.org/10.1037/xge0001881
-- **Tags:** #perception #cognition #memory #decision
+- **Tags:** #perception #cognition #memory #decision #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

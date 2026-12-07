@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000438
 - **Paper:** https://doi.org/10.1037/rev0000438
 - **Free copy:** https://osf.io/6ymcn/download
-- **Tags:** #perception #cognition #social
+- **Tags:** #perception #cognition #social #development
 - **Open science:** Open access (green)
 
 ## Quick

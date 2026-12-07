@@ -4,7 +4,7 @@
 - **Journal:** Journal of Attention Disorders
 - **DOI:** https://doi.org/10.1177/10870547241253151
 - **Paper:** https://doi.org/10.1177/10870547241253151
-- **Tags:** #mental-health #cognition #loneliness #wellbeing
+- **Tags:** #mental health #cognition #loneliness #wellbeing #adhd #psychiatry
 - **Open science:** None reported
 
 ## Quick

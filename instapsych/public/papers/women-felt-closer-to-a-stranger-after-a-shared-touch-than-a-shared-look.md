@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspa0000504
 - **Paper:** https://doi.org/10.1037/pspa0000504
 - **Free copy:** https://psycnet.apa.org/fulltext/2028-62138-001.pdf
-- **Tags:** #perception #social #relationships
+- **Tags:** #perception #social #relationships #attachment #emotion #culture
 - **Open science:** Open access (hybrid)
 
 ## Quick

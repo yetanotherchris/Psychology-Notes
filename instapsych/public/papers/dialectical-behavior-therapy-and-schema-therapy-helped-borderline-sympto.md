@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2026.0418
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2026.0418
 - **Free copy:** https://handle.uba.uva.nl/personal/pure/en/publications/dialectical-behavior-therapy-vs-schema-therapy-for-patients-with-borderline-personality-disorder(aa88690a-3b16-4e53-bcbe-126f16ea93e2).html
-- **Tags:** #mental-health #clinical #personality #wellbeing
+- **Tags:** #mental health #clinical #personality #wellbeing #therapy #personality disorders
 - **Open science:** Open access (green)
 
 ## Quick

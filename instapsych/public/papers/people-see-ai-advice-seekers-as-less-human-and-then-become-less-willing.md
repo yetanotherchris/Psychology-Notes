@@ -4,7 +4,7 @@
 - **Journal:** Journal of Personality and Social Psychology
 - **DOI:** https://doi.org/10.1037/pspi0000480
 - **Paper:** https://doi.org/10.1037/pspi0000480
-- **Tags:** #social #bias #cognition #perception
+- **Tags:** #social #bias #cognition #perception #emotion #personality
 - **Open science:** Preregistered
 
 ## Quick

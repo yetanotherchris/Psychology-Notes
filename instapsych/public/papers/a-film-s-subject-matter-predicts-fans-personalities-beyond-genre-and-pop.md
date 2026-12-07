@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976261498023
 - **Paper:** https://doi.org/10.1177/09567976261498023
 - **Free copy:** https://doi.org/10.1177/09567976261498023
-- **Tags:** #personality #culture #emotion #social
+- **Tags:** #personality #culture #emotion #social #decision
 - **Open science:** Open access (hybrid)
 
 ## Quick

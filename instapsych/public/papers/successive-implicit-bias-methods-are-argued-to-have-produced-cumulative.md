@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-030525-043416
 - **Paper:** https://doi.org/10.1146/annurev-psych-030525-043416
 - **Free copy:** https://doi.org/10.1146/annurev-psych-030525-043416
-- **Tags:** #bias #social #cognition
+- **Tags:** #bias #social #cognition #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

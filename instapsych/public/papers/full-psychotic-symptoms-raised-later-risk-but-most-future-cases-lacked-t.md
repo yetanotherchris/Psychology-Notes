@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s003329172500073x
 - **Paper:** https://doi.org/10.1017/s003329172500073x
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/5923C5F05D668B1B31C26351F325C666/S003329172500073Xa.pdf/div-class-title-do-psychotic-symptoms-predict-future-psychotic-disorders-in-adolescent-psychiatry-inpatients-a-17-year-cohort-study-div.pdf
-- **Tags:** #clinical #mental-health #development
+- **Tags:** #clinical #mental health #development #psychiatry #psychosis #emotion
 - **Open science:** Open access (hybrid)
 
 ## Quick

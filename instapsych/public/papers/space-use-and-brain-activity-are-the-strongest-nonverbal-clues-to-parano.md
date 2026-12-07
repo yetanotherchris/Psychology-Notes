@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291725001230
 - **Paper:** https://doi.org/10.1017/s0033291725001230
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E9470E48572874CF690B0F7FA93DF05D/S0033291725001230a.pdf/div-class-title-nonverbal-correlates-of-paranoid-ideation-a-systematic-literature-review-div.pdf
-- **Tags:** #mental-health #clinical #perception #neuroscience
+- **Tags:** #mental health #clinical #perception #neuroscience #psychosis #stress
 - **Open science:** Open access (hybrid)
 
 ## Quick

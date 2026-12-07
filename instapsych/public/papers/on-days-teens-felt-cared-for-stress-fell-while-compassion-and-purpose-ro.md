@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/amp0001820
 - **Paper:** https://doi.org/10.1037/amp0001820
 - **Free copy:** https://psycnet.apa.org/fulltext/2028-50169-001.pdf
-- **Tags:** #development #wellbeing #relationships #social
+- **Tags:** #development #wellbeing #relationships #social #stress
 - **Open science:** Open access (hybrid)
 
 ## Quick

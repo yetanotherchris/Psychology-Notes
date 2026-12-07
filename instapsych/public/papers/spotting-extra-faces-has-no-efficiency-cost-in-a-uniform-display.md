@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2022.105227
 - **Paper:** https://doi.org/10.1016/j.cognition.2022.105227
 - **Free copy:** https://www.sciencedirect.com/science/article/pii/S0010027722002153/pdf
-- **Tags:** #perception #cognition
+- **Tags:** #perception #cognition #identity
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspp0000622
 - **Paper:** https://doi.org/10.1037/pspp0000622
 - **Free copy:** https://doi.org/10.31234/osf.io/zk5xf_v2
-- **Tags:** #attachment #relationships #development #personality
+- **Tags:** #attachment #relationships #development #personality #anxiety #mental health
 - **Open science:** Open access (green)
 
 ## Quick

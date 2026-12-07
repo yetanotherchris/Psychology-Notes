@@ -4,7 +4,7 @@
 - **Journal:** American Psychologist
 - **DOI:** https://doi.org/10.1037/amp0001416
 - **Paper:** https://doi.org/10.1037/amp0001416
-- **Tags:** #methods #cognition
+- **Tags:** #methods #cognition #anxiety #mental health #learning
 - **Open science:** None reported
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-040325-025418
 - **Paper:** https://doi.org/10.1146/annurev-psych-040325-025418
 - **Free copy:** https://doi.org/10.1146/annurev-psych-040325-025418
-- **Tags:** #methods #emotion #cognition
+- **Tags:** #methods #emotion #cognition #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

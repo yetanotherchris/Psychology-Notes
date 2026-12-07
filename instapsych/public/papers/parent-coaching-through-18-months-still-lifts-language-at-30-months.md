@@ -4,7 +4,7 @@
 - **Journal:** Developmental Science
 - **DOI:** https://doi.org/10.1111/desc.13391
 - **Paper:** https://doi.org/10.1111/desc.13391
-- **Tags:** #language #development #learning
+- **Tags:** #language #development #learning #social
 - **Open science:** None reported
 
 ## Quick

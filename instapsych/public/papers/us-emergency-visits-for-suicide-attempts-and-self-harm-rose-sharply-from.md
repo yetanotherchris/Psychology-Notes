@@ -4,7 +4,7 @@
 - **Journal:** American Journal of Psychiatry
 - **DOI:** https://doi.org/10.1176/appi.ajp.20230397
 - **Paper:** https://doi.org/10.1176/appi.ajp.20230397
-- **Tags:** #mental-health #clinical #health #methods
+- **Tags:** #mental health #clinical #health #methods #development #social
 - **Open science:** None reported
 
 ## Quick

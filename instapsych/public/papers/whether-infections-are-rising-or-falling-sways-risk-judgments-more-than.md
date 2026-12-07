@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/hea0001262
 - **Paper:** https://doi.org/10.1037/hea0001262
 - **Free copy:** https://doi.org/10.1037/hea0001262
-- **Tags:** #health #decision #cognition
+- **Tags:** #health #decision #cognition #emotion #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

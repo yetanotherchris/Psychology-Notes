@@ -6,7 +6,7 @@ Do the steps in order. Stop at the first hard failure. Do not invent a workaroun
 
 ## 1. Purpose and journals
 
-The site lists recent papers from twenty-six psychology journals. Each paper is a card: a findings headline, a short plain-English summary, and key facts, plus a second face with the real title and the original abstract.
+The site lists recent papers from twenty-eight psychology journals. Each paper is a card: a findings headline, a short plain-English summary, and key facts, plus a second face with the real title and the original abstract.
 
 `instapsych/config/journals.json` is the source of truth for which journals are included and how many papers each one contributes. Do not hard-code a different list. Today that file names:
 
@@ -38,6 +38,8 @@ The site lists recent papers from twenty-six psychology journals. Each paper is 
 | `jama-psychiatry` | JAMA Psychiatry |
 | `american-journal-of-psychiatry` | American Journal of Psychiatry |
 | `psychotherapy-research` | Psychotherapy Research |
+| `jccp` | Journal of Consulting and Clinical Psychology |
+| `jpd` | Journal of Personality Disorders |
 
 `perJournal` in the same file is how many candidates one refresh fetches from each journal. It is not a cap on the saved feed:
 
@@ -189,15 +191,15 @@ Rules:
 - `bullets` is 3 to 5 factual points drawn from the abstract (sample, method, main result, why it matters). Each bullet is at least 8 characters. Never invent a result, a sample size, or a limitation.
 - `quickSummary` is the Quick tab: 1 or 2 sentences, at least 20 characters, in plainer and shorter words than `plainSummary`. It must not be the same text as `plainSummary`, and it must not reuse 8 or more words in a row from `plainSummary`.
 - `quickPoints` is exactly 3 points. Each point is one line, 2 to 12 words, with no trailing period. A point must not match a bullet once punctuation is ignored, and the point text must not appear inside the findings summary or bullets. Do not copy the Findings sentences. Write a shorter version of the same facts.
-- `tags` is 2 to 4 ids from the controlled list. No duplicates.
+- `tags` is 2 to 6 ids from the controlled list. No duplicates.
 - `studyDetails` is extracted, not written from memory. See section 4a. Do not put guessed numbers in the Quick or Findings text either.
 - `openAccess` and `openPractices` come from OpenAlex and from explicit statements. See section 4a. Do not invent a badge.
 
 The tag list lives in `src/tags.js` (`TAGS`). Use these ids and no others:
 
-`attachment`, `loneliness`, `development`, `clinical`, `cognition`, `social`, `wellbeing`, `emotion`, `memory`, `personality`, `relationships`, `neuroscience`, `methods`, `culture`, `decision`, `learning`, `mental-health`, `perception`, `language`, `motivation`, `health`, `stress`, `bias`, `identity`
+`attachment`, `loneliness`, `development`, `clinical`, `cognition`, `social`, `wellbeing`, `emotion`, `memory`, `personality`, `relationships`, `neuroscience`, `methods`, `culture`, `decision`, `learning`, `mental-health`, `autism`, `adhd`, `psychiatry`, `therapy`, `personality-disorders`, `psychosis`, `depression`, `anxiety`, `perception`, `language`, `motivation`, `health`, `stress`, `bias`, `identity`
 
-Display on the site is `#` plus the id (`#mental-health`, `#social`). Do not invent `#socialpsych` or other labels.
+Display on the site is `#` plus the id, with hyphens shown as spaces (`#mental health`, `#personality disorders`, `#social`). Do not invent `#socialpsych` or other labels.
 
 Do not include `summary`, `summaryMode`, or `summaryProvider` in the batch. Merge sets `summary` to `plainSummary`, `summaryMode` to `llm`, and `summaryProvider` to `agent`. Merge keeps `openAccess`, `openPractices`, and `studyDetails` from the card when the card has them, otherwise from the saved paper.
 

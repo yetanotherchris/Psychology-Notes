@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2025.11.008
 - **Paper:** https://doi.org/10.1016/j.tics.2025.11.008
 - **Free copy:** https://www.cell.com/trends/cognitive-sciences/pdf/S1364-6613(25)00316-X.pdf
-- **Tags:** #perception #identity #neuroscience #clinical
+- **Tags:** #perception #identity #neuroscience #clinical #development #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

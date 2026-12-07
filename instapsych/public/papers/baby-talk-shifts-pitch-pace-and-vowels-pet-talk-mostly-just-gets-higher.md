@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000543
 - **Paper:** https://doi.org/10.1037/bul0000543
 - **Free copy:** https://osf.io/bc3qz
-- **Tags:** #language #social #development #culture
+- **Tags:** #language #social #development #culture #emotion #methods
 - **Open science:** Open access (green)
 
 ## Quick

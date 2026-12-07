@@ -4,7 +4,7 @@
 - **Journal:** American Psychologist
 - **DOI:** https://doi.org/10.1037/amp0001347
 - **Paper:** https://doi.org/10.1037/amp0001347
-- **Tags:** #mental-health #clinical #culture #identity
+- **Tags:** #mental health #clinical #culture #identity #therapy #anxiety
 - **Open science:** None reported
 
 ## Quick

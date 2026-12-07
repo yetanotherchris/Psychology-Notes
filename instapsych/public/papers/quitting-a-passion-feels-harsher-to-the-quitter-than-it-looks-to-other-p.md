@@ -4,7 +4,7 @@
 - **Journal:** Journal of Personality and Social Psychology
 - **DOI:** https://doi.org/10.1037/pspa0000455
 - **Paper:** https://doi.org/10.1037/pspa0000455
-- **Tags:** #motivation #social #bias
+- **Tags:** #motivation #social #bias #decision #cognition
 - **Open science:** None reported
 
 ## Quick

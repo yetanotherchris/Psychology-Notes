@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2026.10.005
 - **Paper:** https://doi.org/10.1016/j.tics.2026.10.005
 - **Free copy:** https://doi.org/10.1016/j.tics.2026.10.005
-- **Tags:** #decision #neuroscience #cognition #methods
+- **Tags:** #decision #neuroscience #cognition #methods #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

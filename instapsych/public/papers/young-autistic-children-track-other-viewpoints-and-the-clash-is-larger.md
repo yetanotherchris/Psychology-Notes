@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1002/aur.70364
 - **Paper:** https://doi.org/10.1002/aur.70364
 - **Free copy:** https://research-information.bris.ac.uk/en/publications/59177107-ec58-4027-b11b-9aaa0e748fa4
-- **Tags:** #mental-health #development #social #perception
+- **Tags:** #mental health #development #social #perception #autism #cognition
 - **Open science:** Open access (green)
 
 ## Quick

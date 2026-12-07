@@ -4,7 +4,7 @@
 - **Journal:** American Journal of Psychiatry
 - **DOI:** https://doi.org/10.1176/appi.ajp.20240709
 - **Paper:** https://doi.org/10.1176/appi.ajp.20240709
-- **Tags:** #mental-health #clinical #cognition #neuroscience
+- **Tags:** #mental health #clinical #cognition #neuroscience #psychiatry #psychosis
 - **Open science:** None reported
 
 ## Quick

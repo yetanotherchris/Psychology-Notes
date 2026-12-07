@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/emo0001428
 - **Paper:** https://doi.org/10.1037/emo0001428
 - **Free copy:** https://doi.org/10.1037/emo0001428
-- **Tags:** #emotion #perception #health
+- **Tags:** #emotion #perception #health #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

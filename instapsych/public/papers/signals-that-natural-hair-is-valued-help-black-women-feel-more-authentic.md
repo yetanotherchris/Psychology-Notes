@@ -4,7 +4,7 @@
 - **Journal:** Journal of Experimental Psychology: General
 - **DOI:** https://doi.org/10.1037/xge0001731
 - **Paper:** https://doi.org/10.1037/xge0001731
-- **Tags:** #identity #social #bias
+- **Tags:** #identity #social #bias #perception #methods
 - **Open science:** None reported
 
 ## Quick

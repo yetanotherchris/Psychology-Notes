@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001308
 - **Paper:** https://doi.org/10.1037/xge0001308
 - **Free copy:** https://hal.science/hal-04415724
-- **Tags:** #cognition #emotion #methods
+- **Tags:** #cognition #emotion #methods #learning
 - **Open science:** Open access (green)
 
 ## Quick

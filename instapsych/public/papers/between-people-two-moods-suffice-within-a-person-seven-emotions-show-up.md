@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/emo0001022
 - **Paper:** https://doi.org/10.1037/emo0001022
 - **Free copy:** https://doi.org/10.1037/emo0001022
-- **Tags:** #emotion #methods
+- **Tags:** #emotion #methods #psychiatry #mental health #clinical #personality
 - **Open science:** Open access (hybrid)
 
 ## Quick

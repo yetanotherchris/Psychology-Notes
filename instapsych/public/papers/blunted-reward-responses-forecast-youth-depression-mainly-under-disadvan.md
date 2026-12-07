@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291725102729
 - **Paper:** https://doi.org/10.1017/s0033291725102729
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/41D84CC5F1615D8553AD5FE9B0836ECD/S0033291725102729a.pdf/div-class-title-the-interplay-of-reward-responsiveness-and-socioeconomic-disadvantage-in-the-prospective-prediction-of-depression-symptoms-in-youth-div.pdf
-- **Tags:** #development #mental-health #neuroscience
+- **Tags:** #development #mental health #neuroscience #depression #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

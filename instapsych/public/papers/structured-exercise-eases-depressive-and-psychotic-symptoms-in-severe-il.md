@@ -4,7 +4,7 @@
 - **Journal:** JAMA Psychiatry
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2026.0026
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2026.0026
-- **Tags:** #mental-health #clinical #health #emotion
+- **Tags:** #mental health #clinical #health #emotion #psychiatry #psychosis
 - **Open science:** None reported
 
 ## Quick

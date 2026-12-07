@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-031626-100451
 - **Paper:** https://doi.org/10.1146/annurev-psych-031626-100451
 - **Free copy:** https://doi.org/10.2139/ssrn.6752858
-- **Tags:** #bias #cognition #social #decision
+- **Tags:** #bias #cognition #social #decision #emotion #identity
 - **Open science:** Open access (green)
 
 ## Quick

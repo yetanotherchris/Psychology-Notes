@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976251398471
 - **Paper:** https://doi.org/10.1177/09567976251398471
 - **Free copy:** https://doi.org/10.17605/OSF.IO/KT85S
-- **Tags:** #language #bias #social #culture
+- **Tags:** #language #bias #social #culture #relationships #cognition
 - **Open science:** Open access (green)
 
 ## Quick

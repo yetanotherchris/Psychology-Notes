@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000578
 - **Paper:** https://doi.org/10.1037/rev0000578
 - **Free copy:** https://doi.org/10.1037/rev0000578
-- **Tags:** #bias #social #neuroscience #identity
+- **Tags:** #bias #social #neuroscience #identity #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

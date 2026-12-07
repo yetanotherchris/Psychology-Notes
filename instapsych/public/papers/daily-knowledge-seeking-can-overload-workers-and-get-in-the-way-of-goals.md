@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/apl0000925
 - **Paper:** https://doi.org/10.1037/apl0000925
 - **Free copy:** https://pure.eur.nl/en/publications/5c75b487-d4a5-464c-b30f-e8342a3cee7a
-- **Tags:** #cognition #stress #social #learning
+- **Tags:** #cognition #stress #social #learning #motivation
 - **Open science:** Open access (green)
 
 ## Quick

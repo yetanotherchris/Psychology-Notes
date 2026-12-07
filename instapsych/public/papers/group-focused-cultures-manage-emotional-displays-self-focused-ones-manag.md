@@ -4,7 +4,7 @@
 - **Journal:** Annual Review of Psychology
 - **DOI:** https://doi.org/10.1146/annurev-psych-110625-121512
 - **Paper:** https://doi.org/10.1146/annurev-psych-110625-121512
-- **Tags:** #emotion #culture #social
+- **Tags:** #emotion #culture #social #motivation
 - **Open science:** None reported
 
 ## Quick

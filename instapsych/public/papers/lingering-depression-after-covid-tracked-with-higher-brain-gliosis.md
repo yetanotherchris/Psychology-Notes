@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2023.1321
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2023.1321
 - **Free copy:** https://jamanetwork.com/journals/jamapsychiatry/articlepdf/2805366/jamapsychiatry_braga_2023_oi_230033_1684420273.06699.pdf
-- **Tags:** #mental-health #clinical #neuroscience #emotion
+- **Tags:** #mental health #clinical #neuroscience #emotion #psychiatry #depression
 - **Open science:** Open access (hybrid)
 
 ## Quick

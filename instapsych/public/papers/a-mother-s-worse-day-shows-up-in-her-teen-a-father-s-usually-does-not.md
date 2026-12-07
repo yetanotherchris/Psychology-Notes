@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026251369840
 - **Paper:** https://doi.org/10.1177/21677026251369840
 - **Free copy:** http://dx.doi.org/10.31234/osf.io/ywzd3
-- **Tags:** #emotion #relationships #mental-health #development
+- **Tags:** #emotion #relationships #mental health #development #anxiety #methods
 - **Open science:** Open access (green)
 
 ## Quick

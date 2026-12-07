@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2026.09.009
 - **Paper:** https://doi.org/10.1016/j.tics.2026.09.009
 - **Free copy:** https://www.cell.com/trends/cognitive-sciences/pdf/S1364-6613(26)00214-7.pdf
-- **Tags:** #perception #health #cognition #memory
+- **Tags:** #perception #health #cognition #memory #clinical
 - **Open science:** Open access (hybrid)
 
 ## Quick

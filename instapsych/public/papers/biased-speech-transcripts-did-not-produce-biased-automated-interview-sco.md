@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/apl0001247
 - **Paper:** https://doi.org/10.1037/apl0001247
 - **Free copy:** https://doi.org/10.1037/apl0001247
-- **Tags:** #bias #language #methods
+- **Tags:** #bias #language #methods #learning
 - **Open science:** Open access (hybrid)
 
 ## Quick

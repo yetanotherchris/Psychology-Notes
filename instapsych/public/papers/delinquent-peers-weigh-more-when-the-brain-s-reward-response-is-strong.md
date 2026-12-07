@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291723003380
 - **Paper:** https://doi.org/10.1017/s0033291723003380
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A93B329C981D549184A9CBA50D8291E0/S0033291723003380a.pdf/div-class-title-the-association-between-delinquent-peer-affiliation-and-disruptive-behavior-interacts-with-functional-brain-correlates-of-reward-sensitivity-a-biosocial-interaction-study-in-adolescent-delinquents-div.pdf
-- **Tags:** #development #social #neuroscience #clinical
+- **Tags:** #development #social #neuroscience #clinical #psychiatry #personality disorders
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/10870547261507785
 - **Paper:** https://doi.org/10.1177/10870547261507785
 - **Free copy:** https://doi.org/10.1177/10870547261507785
-- **Tags:** #mental-health #cognition #clinical #development
+- **Tags:** #mental health #cognition #clinical #development #adhd #perception
 - **Open science:** Open access (hybrid)
 
 ## Quick

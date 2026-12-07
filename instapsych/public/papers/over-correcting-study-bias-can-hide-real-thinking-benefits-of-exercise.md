@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000505
 - **Paper:** https://doi.org/10.1037/bul0000505
 - **Free copy:** https://doi.org/10.48620/93407
-- **Tags:** #cognition #health #methods #bias
+- **Tags:** #cognition #health #methods #bias #decision #development
 - **Open science:** Open access (green)
 
 ## Quick

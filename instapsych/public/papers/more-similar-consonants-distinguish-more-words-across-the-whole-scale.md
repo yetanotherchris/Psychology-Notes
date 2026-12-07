@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2026.106795
 - **Paper:** https://doi.org/10.1016/j.cognition.2026.106795
 - **Free copy:** https://doi.org/10.1016/j.cognition.2026.106795
-- **Tags:** #language #cognition #perception
+- **Tags:** #language #cognition #perception #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

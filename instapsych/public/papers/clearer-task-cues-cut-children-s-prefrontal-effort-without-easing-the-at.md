@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70188
 - **Paper:** https://doi.org/10.1111/desc.70188
 - **Free copy:** https://doi.org/10.1111/desc.70188
-- **Tags:** #development #cognition #neuroscience #perception
+- **Tags:** #development #cognition #neuroscience #perception #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

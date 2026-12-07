@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976231168777
 - **Paper:** https://doi.org/10.1177/09567976231168777
 - **Free copy:** https://research.rug.nl/files/745143892/clark-et-al-2023-harm-hypervigilance-in-public-reactions-to-scientific-evidence.pdf
-- **Tags:** #bias #social #cognition #emotion
+- **Tags:** #bias #social #cognition #emotion #development
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

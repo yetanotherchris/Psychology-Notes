@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-032825-032920
 - **Paper:** https://doi.org/10.1146/annurev-psych-032825-032920
 - **Free copy:** https://doi.org/10.1146/annurev-psych-032825-032920
-- **Tags:** #neuroscience #cognition #methods
+- **Tags:** #neuroscience #cognition #methods #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

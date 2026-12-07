@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2026.11.004
 - **Paper:** https://doi.org/10.1016/j.tics.2026.11.004
 - **Free copy:** https://doi.org/10.1016/j.tics.2026.11.004
-- **Tags:** #learning #development #social #neuroscience
+- **Tags:** #learning #development #social #neuroscience #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

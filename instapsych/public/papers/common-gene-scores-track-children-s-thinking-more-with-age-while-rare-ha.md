@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02491-8
 - **Paper:** https://doi.org/10.1038/s41562-026-02491-8
 - **Free copy:** https://www.nature.com/articles/s41562-026-02491-8.pdf
-- **Tags:** #cognition #development #mental-health
+- **Tags:** #cognition #development #mental health
 - **Open science:** Open access (hybrid)
 
 ## Quick

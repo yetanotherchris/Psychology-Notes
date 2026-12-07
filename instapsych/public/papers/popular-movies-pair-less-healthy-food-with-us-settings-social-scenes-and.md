@@ -4,7 +4,7 @@
 - **Journal:** Health Psychology
 - **DOI:** https://doi.org/10.1037/hea0001215
 - **Paper:** https://doi.org/10.1037/hea0001215
-- **Tags:** #health #social #culture
+- **Tags:** #health #social #culture #methods
 - **Open science:** Preregistered
 
 ## Quick

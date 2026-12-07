@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000382
 - **Paper:** https://doi.org/10.1037/bul0000382
 - **Free copy:** https://doi.org/10.1037/bul0000382
-- **Tags:** #decision #development #social #health
+- **Tags:** #decision #development #social #health #bias #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

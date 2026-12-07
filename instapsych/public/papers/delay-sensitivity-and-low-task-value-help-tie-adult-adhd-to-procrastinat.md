@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/10870547251408120
 - **Paper:** https://doi.org/10.1177/10870547251408120
 - **Free copy:** https://doi.org/10.1177/10870547251408120
-- **Tags:** #mental-health #cognition #motivation #emotion
+- **Tags:** #mental health #cognition #motivation #emotion #adhd #decision
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

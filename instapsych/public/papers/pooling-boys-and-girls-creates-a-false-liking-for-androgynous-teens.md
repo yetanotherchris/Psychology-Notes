@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0002030
 - **Paper:** https://doi.org/10.1037/xge0002030
 - **Free copy:** https://doi.org/10.1037/xge0002030
-- **Tags:** #bias #identity #social #development
+- **Tags:** #bias #identity #social #development #personality #relationships
 - **Open science:** Open access (hybrid), Preregistered
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000530
 - **Paper:** https://doi.org/10.1037/bul0000530
 - **Free copy:** https://doi.org/10.1037/bul0000530
-- **Tags:** #clinical #mental-health #development #stress
+- **Tags:** #clinical #mental health #development #stress #psychiatry #psychosis
 - **Open science:** Open access (hybrid)
 
 ## Quick

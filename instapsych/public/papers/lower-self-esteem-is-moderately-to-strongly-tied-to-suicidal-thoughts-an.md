@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/21677026241308163
 - **Paper:** https://doi.org/10.1177/21677026241308163
 - **Free copy:** https://doi.org/10.1177/21677026241308163
-- **Tags:** #mental-health #clinical #identity #emotion
+- **Tags:** #mental health #clinical #identity #emotion #relationships #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

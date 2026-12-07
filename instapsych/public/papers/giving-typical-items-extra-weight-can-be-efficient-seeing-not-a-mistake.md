@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2022.105334
 - **Paper:** https://doi.org/10.1016/j.cognition.2022.105334
 - **Free copy:** https://doi.org/10.1016/j.cognition.2022.105334
-- **Tags:** #perception #decision #cognition
+- **Tags:** #perception #decision #cognition #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-024-01885-w
 - **Paper:** https://doi.org/10.1038/s41562-024-01885-w
 - **Free copy:** https://www.researchsquare.com/article/rs-3483320/latest.pdf
-- **Tags:** #mental-health #clinical #development #emotion
+- **Tags:** #mental health #clinical #development #emotion #anxiety #social
 - **Open science:** Open access (green)
 
 ## Quick

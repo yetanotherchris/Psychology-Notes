@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/jcpp.70204
 - **Paper:** https://doi.org/10.1111/jcpp.70204
 - **Free copy:** https://doi.org/10.1111/jcpp.70204
-- **Tags:** #mental-health #clinical #neuroscience #learning
+- **Tags:** #mental health #clinical #neuroscience #learning #motivation #personality
 - **Open science:** Open access (hybrid)
 
 ## Quick

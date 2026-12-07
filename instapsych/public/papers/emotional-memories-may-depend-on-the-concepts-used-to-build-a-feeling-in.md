@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/17456916261425152
 - **Paper:** https://doi.org/10.1177/17456916261425152
 - **Free copy:** https://doi.org/10.1177/17456916261425152
-- **Tags:** #emotion #memory #cognition #culture
+- **Tags:** #emotion #memory #cognition #culture #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

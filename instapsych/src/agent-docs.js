@@ -2,6 +2,7 @@ import { MAX_YEARS, orderPapers, papersWithinYears } from './order.js';
 import { formatIssueDate } from './format.js';
 import { participantSummary } from './study.js';
 import { SITE_NAME, SITE_TAGLINE, siteUrl } from './site.js';
+import { tagLabel } from './tags.js';
 
 function linkText(value) {
   return String(value || '').replace(/\[/g, '\\[').replace(/\]/g, '\\]');
@@ -33,7 +34,7 @@ export function paperMarkdown(paper) {
   const paperUrl = paper.url || doiUrl;
   const free = paper.openAccess?.isOa && paper.openAccess.freeUrl ? paper.openAccess.freeUrl : '';
   const date = formatIssueDate(paper.published) || 'Not reported';
-  const tags = (paper.tags || []).map((tag) => `#${tag}`).join(' ');
+  const tags = (paper.tags || []).map((tag) => `#${tagLabel(tag)}`).join(' ');
   const points = (paper.quickPoints || []).map((item) => `- ${item}`).join('\n');
   const bullets = (paper.bullets || []).map((item) => `- ${item}`).join('\n');
   const details = paper.studyDetails || {};
@@ -118,7 +119,7 @@ export function llmsText(data) {
 
 > ${SITE_TAGLINE}
 
-A static feed of papers from the last five years, drawn from twenty-six leading psychology journals. Each paper has a plain-language Quick face, a Findings summary, study details taken from the paper, and the original abstract.
+A static feed of papers from the last five years, drawn from twenty-eight leading psychology journals. Each paper has a plain-language Quick face, a Findings summary, study details taken from the paper, and the original abstract.
 
 ## Docs
 

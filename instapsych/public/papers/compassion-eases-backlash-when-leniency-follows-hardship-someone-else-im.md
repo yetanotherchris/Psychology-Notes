@@ -4,7 +4,7 @@
 - **Journal:** Journal of Applied Psychology
 - **DOI:** https://doi.org/10.1037/apl0001246
 - **Paper:** https://doi.org/10.1037/apl0001246
-- **Tags:** #social #emotion #decision
+- **Tags:** #social #emotion #decision #perception #motivation
 - **Open science:** None reported
 
 ## Quick

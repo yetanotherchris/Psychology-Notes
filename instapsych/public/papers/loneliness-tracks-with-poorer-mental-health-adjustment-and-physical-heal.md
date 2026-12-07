@@ -4,7 +4,7 @@
 - **Journal:** Health Psychology
 - **DOI:** https://doi.org/10.1037/hea0001645
 - **Paper:** https://doi.org/10.1037/hea0001645
-- **Tags:** #loneliness #mental-health #health #wellbeing
+- **Tags:** #loneliness #mental health #health #wellbeing #depression #anxiety
 - **Open science:** Preregistered
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02622-1
 - **Paper:** https://doi.org/10.1038/s41562-026-02622-1
 - **Free copy:** https://www.nature.com/articles/s41562-026-02622-1.pdf
-- **Tags:** #learning #memory #neuroscience
+- **Tags:** #learning #memory #neuroscience #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

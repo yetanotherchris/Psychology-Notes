@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000876
 - **Paper:** https://doi.org/10.1037/met0000876
 - **Free copy:** https://doi.org/10.31234/osf.io/b3qt9
-- **Tags:** #methods #mental-health #identity
+- **Tags:** #methods #mental health #identity #depression #decision
 - **Open science:** Open access (green)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/17456916221148147
 - **Paper:** https://doi.org/10.1177/17456916221148147
 - **Free copy:** https://doi.org/10.1177/17456916221148147
-- **Tags:** #bias #cognition #social
+- **Tags:** #bias #cognition #social #language #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

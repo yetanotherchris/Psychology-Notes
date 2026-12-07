@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.70017
 - **Paper:** https://doi.org/10.1111/desc.70017
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.70017
-- **Tags:** #development #social #motivation
+- **Tags:** #development #social #motivation #decision
 - **Open science:** Open access (hybrid)
 
 ## Quick

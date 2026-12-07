@@ -4,7 +4,7 @@
 - **Journal:** Journal of Child Psychology and Psychiatry
 - **DOI:** https://doi.org/10.1111/jcpp.13646
 - **Paper:** https://doi.org/10.1111/jcpp.13646
-- **Tags:** #development #health #social
+- **Tags:** #development #health #social #anxiety #mental health #perception
 - **Open science:** None reported
 
 ## Quick

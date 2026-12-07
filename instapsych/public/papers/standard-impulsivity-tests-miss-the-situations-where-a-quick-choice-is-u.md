@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000404
 - **Paper:** https://doi.org/10.1037/bul0000404
 - **Free copy:** https://wrap.warwick.ac.uk/179172/1/WRAP-Fenneman-Frankenhuis-Todd%E2%80%99s-%282022%29-review-formal-impulsivity-models-2023.pdf
-- **Tags:** #decision #cognition #methods
+- **Tags:** #decision #cognition #methods #personality #development
 - **Open science:** Open access (green)
 
 ## Quick

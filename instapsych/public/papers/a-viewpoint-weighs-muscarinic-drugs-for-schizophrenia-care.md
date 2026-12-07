@@ -4,7 +4,7 @@
 - **Journal:** JAMA Psychiatry
 - **DOI:** https://doi.org/10.1001/jamapsychiatry.2025.3636
 - **Paper:** https://doi.org/10.1001/jamapsychiatry.2025.3636
-- **Tags:** #mental-health #clinical #neuroscience
+- **Tags:** #mental health #clinical #neuroscience #psychosis
 - **Open science:** None reported
 
 ## Quick

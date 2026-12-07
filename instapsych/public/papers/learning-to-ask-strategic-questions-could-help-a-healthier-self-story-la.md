@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/17456916251383825
 - **Paper:** https://doi.org/10.1177/17456916251383825
 - **Free copy:** https://doi.org/10.1177/17456916251383825
-- **Tags:** #motivation #cognition #learning #wellbeing
+- **Tags:** #motivation #cognition #learning #wellbeing #mental health #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

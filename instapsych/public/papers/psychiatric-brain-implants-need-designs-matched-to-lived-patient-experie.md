@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1176/appi.ajp.20251187
 - **Paper:** https://doi.org/10.1176/appi.ajp.20251187
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13541265/pdf/nihms-2196750.pdf
-- **Tags:** #mental-health #clinical #neuroscience #emotion
+- **Tags:** #mental health #clinical #neuroscience #emotion #psychiatry #therapy
 - **Open science:** Open access (green)
 
 ## Quick

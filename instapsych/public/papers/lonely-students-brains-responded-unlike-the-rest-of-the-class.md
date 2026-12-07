@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976221145316
 - **Paper:** https://doi.org/10.1177/09567976221145316
 - **Free copy:** https://journals.sagepub.com/doi/pdf/10.1177/09567976221145316
-- **Tags:** #loneliness #neuroscience #social
+- **Tags:** #loneliness #neuroscience #social #relationships #wellbeing
 - **Open science:** Open access (hybrid)
 
 ## Quick

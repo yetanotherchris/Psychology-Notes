@@ -4,7 +4,7 @@
 - **Journal:** Clinical Psychological Science
 - **DOI:** https://doi.org/10.1177/21677026251375886
 - **Paper:** https://doi.org/10.1177/21677026251375886
-- **Tags:** #mental-health #learning #cognition #clinical
+- **Tags:** #mental health #learning #cognition #clinical #depression
 - **Open science:** None reported
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291724002794
 - **Paper:** https://doi.org/10.1017/s0033291724002794
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/EB55391E8525BC2769A564FB0E89CC2D/S0033291724002794a.pdf/div-class-title-comorbidity-of-problematic-substance-use-and-other-addictive-behaviors-and-anxiety-depression-and-post-traumatic-stress-disorder-a-network-analysis-div.pdf
-- **Tags:** #mental-health #clinical #stress #social
+- **Tags:** #mental health #clinical #stress #social #depression #anxiety
 - **Open science:** Open access (hybrid)
 
 ## Quick

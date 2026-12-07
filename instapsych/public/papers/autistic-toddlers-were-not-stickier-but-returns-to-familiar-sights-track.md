@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1002/aur.3174
 - **Paper:** https://doi.org/10.1002/aur.3174
 - **Free copy:** https://doi.org/10.1002/aur.3174
-- **Tags:** #mental-health #development #cognition #perception
+- **Tags:** #mental health #development #cognition #perception #autism #learning
 - **Open science:** Open access (hybrid)
 
 ## Quick

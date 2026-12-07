@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-025-02340-0
 - **Paper:** https://doi.org/10.1038/s41562-025-02340-0
 - **Free copy:** https://www.nature.com/articles/s41562-025-02340-0.pdf
-- **Tags:** #learning #memory #cognition #neuroscience
+- **Tags:** #learning #memory #cognition #neuroscience #decision #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

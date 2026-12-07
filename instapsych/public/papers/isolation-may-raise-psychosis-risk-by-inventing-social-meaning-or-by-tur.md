@@ -4,7 +4,7 @@
 - **Journal:** Perspectives on Psychological Science
 - **DOI:** https://doi.org/10.1177/17456916261479653
 - **Paper:** https://doi.org/10.1177/17456916261479653
-- **Tags:** #mental-health #social #clinical #cognition
+- **Tags:** #mental health #social #clinical #cognition #psychosis #perception
 - **Open science:** None reported
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** American Psychologist
 - **DOI:** https://doi.org/10.1037/amp0001824
 - **Paper:** https://doi.org/10.1037/amp0001824
-- **Tags:** #identity #mental-health #bias #social
+- **Tags:** #identity #mental health #bias #social #stress #culture
 - **Open science:** None reported
 
 ## Quick

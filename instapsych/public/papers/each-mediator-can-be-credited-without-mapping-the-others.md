@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000314
 - **Paper:** https://doi.org/10.1037/met0000314
 - **Free copy:** https://psyarxiv.com/3q4hg/download
-- **Tags:** #methods #cognition
+- **Tags:** #methods #cognition #clinical #emotion #development
 - **Open science:** Open access (green)
 
 ## Quick

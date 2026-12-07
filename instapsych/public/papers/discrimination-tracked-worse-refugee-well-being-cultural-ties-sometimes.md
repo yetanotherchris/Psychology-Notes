@@ -4,7 +4,7 @@
 - **Journal:** American Psychologist
 - **DOI:** https://doi.org/10.1037/amp0001791
 - **Paper:** https://doi.org/10.1037/amp0001791
-- **Tags:** #culture #wellbeing #bias #mental-health
+- **Tags:** #culture #wellbeing #bias #mental health #depression #relationships
 - **Open science:** None reported
 
 ## Quick

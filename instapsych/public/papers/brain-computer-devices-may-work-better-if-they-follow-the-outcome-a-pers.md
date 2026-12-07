@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2025.12.003
 - **Paper:** https://doi.org/10.1016/j.tics.2025.12.003
 - **Free copy:** https://doi.org/10.1016/j.tics.2025.12.003
-- **Tags:** #neuroscience #cognition #perception
+- **Tags:** #neuroscience #cognition #perception #clinical #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

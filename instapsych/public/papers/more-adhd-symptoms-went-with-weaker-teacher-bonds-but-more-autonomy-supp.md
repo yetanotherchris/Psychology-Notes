@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/10870547261427102
 - **Paper:** https://doi.org/10.1177/10870547261427102
 - **Free copy:** https://doi.org/10.1177/10870547261427102
-- **Tags:** #mental-health #cognition #development #motivation
+- **Tags:** #mental health #cognition #development #motivation #adhd #perception
 - **Open science:** Open access (hybrid)
 
 ## Quick

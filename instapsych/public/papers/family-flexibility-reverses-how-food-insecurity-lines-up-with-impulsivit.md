@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/desc.13554
 - **Paper:** https://doi.org/10.1111/desc.13554
 - **Free copy:** https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/desc.13554
-- **Tags:** #neuroscience #development #health
+- **Tags:** #neuroscience #development #health #emotion #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

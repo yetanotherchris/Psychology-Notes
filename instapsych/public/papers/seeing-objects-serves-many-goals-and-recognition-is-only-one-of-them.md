@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-032720-041031
 - **Paper:** https://doi.org/10.1146/annurev-psych-032720-041031
 - **Free copy:** https://www.annualreviews.org/doi/pdf/10.1146/annurev-psych-032720-041031
-- **Tags:** #perception #neuroscience #cognition #methods
+- **Tags:** #perception #neuroscience #cognition #methods #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

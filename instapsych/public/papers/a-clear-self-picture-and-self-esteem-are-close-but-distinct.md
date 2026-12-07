@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspp0000460
 - **Paper:** https://doi.org/10.1037/pspp0000460
 - **Free copy:** https://doi.org/10.5167/uzh-252339
-- **Tags:** #identity #personality #development
+- **Tags:** #identity #personality #development #relationships
 - **Open science:** Open access (green)
 
 ## Quick

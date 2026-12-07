@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291726106333
 - **Paper:** https://doi.org/10.1017/s0033291726106333
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DC332CEB36CBA23CD2F69FD03817FCD8/S0033291726106333a.pdf/div-class-title-depression-and-reward-function-in-adolescence-and-the-potential-of-behavioral-activation-as-a-treatment-a-narrative-review-div.pdf
-- **Tags:** #mental-health #clinical #development #motivation
+- **Tags:** #mental health #clinical #development #motivation #therapy #depression
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1176/appi.ajp.20250336
 - **Paper:** https://doi.org/10.1176/appi.ajp.20250336
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC13067382/pdf/nihms-2155230.pdf
-- **Tags:** #mental-health #clinical #development #methods
+- **Tags:** #mental health #clinical #development #methods #psychiatry #psychosis
 - **Open science:** Open access (green)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976221119828
 - **Paper:** https://doi.org/10.1177/09567976221119828
 - **Free copy:** https://pmc.ncbi.nlm.nih.gov/articles/PMC10068507/pdf/10.1177_09567976221119828.pdf
-- **Tags:** #wellbeing #cognition #health #neuroscience
+- **Tags:** #wellbeing #cognition #health #neuroscience #depression #mental health
 - **Open science:** Open access (green), Preregistered
 
 ## Quick

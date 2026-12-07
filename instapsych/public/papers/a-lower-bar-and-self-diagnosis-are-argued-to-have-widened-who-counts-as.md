@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1017/s0033291726105376
 - **Paper:** https://doi.org/10.1017/s0033291726105376
 - **Free copy:** https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AF834026D004D42B1963BEA515495AC6/S0033291726105376a.pdf/div-class-title-autism-spectrum-disorder-has-it-lost-its-meaning-and-is-it-leading-to-misdiagnosis-div.pdf
-- **Tags:** #clinical #identity #culture #mental-health
+- **Tags:** #clinical #identity #culture #mental health #autism #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

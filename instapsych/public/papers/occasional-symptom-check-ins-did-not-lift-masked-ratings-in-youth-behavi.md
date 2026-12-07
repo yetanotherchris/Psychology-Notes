@@ -4,7 +4,7 @@
 - **Journal:** Psychotherapy Research
 - **DOI:** https://doi.org/10.1080/10503307.2026.2721647
 - **Paper:** https://doi.org/10.1080/10503307.2026.2721647
-- **Tags:** #mental-health #clinical #development #methods
+- **Tags:** #mental health #clinical #development #methods #therapy
 - **Open science:** None reported
 
 ## Quick

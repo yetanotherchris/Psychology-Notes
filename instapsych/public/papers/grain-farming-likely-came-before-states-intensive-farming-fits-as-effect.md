@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-025-02365-5
 - **Paper:** https://doi.org/10.1038/s41562-025-02365-5
 - **Free copy:** https://www.nature.com/articles/s41562-025-02365-5.pdf
-- **Tags:** #culture #methods #social
+- **Tags:** #culture #methods #social #language #personality #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

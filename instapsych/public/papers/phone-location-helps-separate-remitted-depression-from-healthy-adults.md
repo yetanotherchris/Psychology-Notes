@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/abn0000742
 - **Paper:** https://doi.org/10.1037/abn0000742
 - **Free copy:** https://doi.org/10.1037/abn0000742
-- **Tags:** #mental-health #clinical #emotion #methods
+- **Tags:** #mental health #clinical #emotion #methods #depression #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

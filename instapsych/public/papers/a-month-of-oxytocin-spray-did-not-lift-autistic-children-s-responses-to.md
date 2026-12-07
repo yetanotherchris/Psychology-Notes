@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1111/jcpp.13850
 - **Paper:** https://doi.org/10.1111/jcpp.13850
 - **Free copy:** https://lirias.kuleuven.be/retrieve/de6c0112-1ce4-43da-94d1-16fb2e100f79
-- **Tags:** #mental-health #development #clinical #neuroscience
+- **Tags:** #mental health #development #clinical #neuroscience #autism #anxiety
 - **Open science:** Open access (green)
 
 ## Quick

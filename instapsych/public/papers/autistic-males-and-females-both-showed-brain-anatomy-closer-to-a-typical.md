@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1176/appi.ajp.20220194
 - **Paper:** https://doi.org/10.1176/appi.ajp.20220194
 - **Free copy:** https://www.medrxiv.org/content/medrxiv/early/2022/03/20/2022.03.18.22272409.full.pdf
-- **Tags:** #mental-health #clinical #neuroscience #development
+- **Tags:** #mental health #clinical #neuroscience #development #autism #adhd
 - **Open science:** Open access (green)
 
 ## Quick

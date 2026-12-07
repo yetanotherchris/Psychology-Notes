@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/bul0000479
 - **Paper:** https://doi.org/10.1037/bul0000479
 - **Free copy:** https://pure.uva.nl/ws/files/243717553/Acoustic_Exaggeration_of_Vowels_in_Infant-Directed_Speech_A_Multimethod_Meta-Analytic_Review.pdf
-- **Tags:** #language #development #learning #methods
+- **Tags:** #language #development #learning #methods #decision
 - **Open science:** Open access (green)
 
 ## Quick

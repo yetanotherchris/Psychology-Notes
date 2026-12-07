@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0001606
 - **Paper:** https://doi.org/10.1037/xge0001606
 - **Free copy:** https://osf.io/cdfse/download
-- **Tags:** #cognition #perception #memory
+- **Tags:** #cognition #perception #memory #language #development
 - **Open science:** Open access (green)
 
 ## Quick

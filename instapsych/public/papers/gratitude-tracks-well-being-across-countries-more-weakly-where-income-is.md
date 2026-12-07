@@ -4,7 +4,7 @@
 - **Journal:** Emotion
 - **DOI:** https://doi.org/10.1037/emo0001699
 - **Paper:** https://doi.org/10.1037/emo0001699
-- **Tags:** #emotion #wellbeing #culture
+- **Tags:** #emotion #wellbeing #culture #relationships
 - **Open science:** None reported
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** American Psychologist
 - **DOI:** https://doi.org/10.1037/amp0001460
 - **Paper:** https://doi.org/10.1037/amp0001460
-- **Tags:** #mental-health #clinical #development #culture
+- **Tags:** #mental health #clinical #development #culture #health
 - **Open science:** None reported
 
 ## Quick

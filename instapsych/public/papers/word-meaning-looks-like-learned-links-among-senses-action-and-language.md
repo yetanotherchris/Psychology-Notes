@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1146/annurev-psych-032526-071359
 - **Paper:** https://doi.org/10.1146/annurev-psych-032526-071359
 - **Free copy:** https://discovery.ucl.ac.uk/id/eprint/10232156/1/Rogers_ARP.pdf
-- **Tags:** #language #cognition #memory #neuroscience
+- **Tags:** #language #cognition #memory #neuroscience #learning #perception
 - **Open science:** Open access (green)
 
 ## Quick

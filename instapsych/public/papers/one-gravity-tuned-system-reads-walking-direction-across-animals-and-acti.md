@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/xge0002027
 - **Paper:** https://doi.org/10.1037/xge0002027
 - **Free copy:** https://www.biorxiv.org/content/biorxiv/early/2026/03/16/2026.03.12.705481.full.pdf
-- **Tags:** #perception #neuroscience #cognition
+- **Tags:** #perception #neuroscience #cognition #decision
 - **Open science:** Open access (green)
 
 ## Quick

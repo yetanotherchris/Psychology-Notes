@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1038/s41562-026-02599-x
 - **Paper:** https://doi.org/10.1038/s41562-026-02599-x
 - **Free copy:** https://www.nature.com/articles/s41562-026-02599-x.pdf
-- **Tags:** #health #personality #methods
+- **Tags:** #health #personality #methods #development #social
 - **Open science:** Open access (hybrid)
 
 ## Quick

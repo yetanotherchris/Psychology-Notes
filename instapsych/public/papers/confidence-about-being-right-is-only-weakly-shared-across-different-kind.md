@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976251415354
 - **Paper:** https://doi.org/10.1177/09567976251415354
 - **Free copy:** https://e-services.cost.eu/files/domain_files/CA/Action_CA18106/mou/CA18106-e.pdf
-- **Tags:** #cognition #decision #perception #methods
+- **Tags:** #cognition #decision #perception #methods #bias
 - **Open science:** Open access (hybrid)
 
 ## Quick

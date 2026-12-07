@@ -4,7 +4,7 @@
 - **Journal:** Psychological Science
 - **DOI:** https://doi.org/10.1177/09567976261479660
 - **Paper:** https://doi.org/10.1177/09567976261479660
-- **Tags:** #cognition #development
+- **Tags:** #cognition #development #methods
 - **Open science:** None reported
 
 ## Quick

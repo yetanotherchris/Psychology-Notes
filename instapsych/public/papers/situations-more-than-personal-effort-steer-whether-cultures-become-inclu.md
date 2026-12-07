@@ -4,7 +4,7 @@
 - **Journal:** Annual Review of Psychology
 - **DOI:** https://doi.org/10.1146/annurev-psych-030226-025335
 - **Paper:** https://doi.org/10.1146/annurev-psych-030226-025335
-- **Tags:** #culture #social #identity #bias
+- **Tags:** #culture #social #identity #bias #motivation #relationships
 - **Open science:** None reported
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/17456916221134529
 - **Paper:** https://doi.org/10.1177/17456916221134529
 - **Free copy:** https://doi.org/10.1177/17456916221134529
-- **Tags:** #motivation #cognition #stress #emotion
+- **Tags:** #motivation #cognition #stress #emotion #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

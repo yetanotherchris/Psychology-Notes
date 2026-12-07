@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000624
 - **Paper:** https://doi.org/10.1037/rev0000624
 - **Free copy:** https://doi.org/10.2139/ssrn.5453114
-- **Tags:** #cognition #motivation #decision
+- **Tags:** #cognition #motivation #decision #therapy #learning #social
 - **Open science:** Open access (green)
 
 ## Quick

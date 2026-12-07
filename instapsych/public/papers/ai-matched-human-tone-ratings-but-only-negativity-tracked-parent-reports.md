@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/amp0001681
 - **Paper:** https://doi.org/10.1037/amp0001681
 - **Free copy:** https://psycnet.apa.org/fulltext/2028-47378-007.pdf
-- **Tags:** #development #relationships #methods #emotion
+- **Tags:** #development #relationships #methods #emotion #culture
 - **Open science:** Open access (hybrid)
 
 ## Quick

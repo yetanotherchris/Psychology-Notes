@@ -4,7 +4,7 @@
 - **Journal:** Journal of Applied Psychology
 - **DOI:** https://doi.org/10.1037/apl0000599
 - **Paper:** https://doi.org/10.1037/apl0000599
-- **Tags:** #cognition #emotion #perception #health
+- **Tags:** #cognition #emotion #perception #health #bias #methods
 - **Open science:** None reported
 
 ## Quick

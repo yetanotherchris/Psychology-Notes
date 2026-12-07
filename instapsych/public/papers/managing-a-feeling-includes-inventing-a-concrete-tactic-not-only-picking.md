@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/rev0000651
 - **Paper:** https://doi.org/10.1037/rev0000651
 - **Free copy:** https://doi.org/10.1037/rev0000651
-- **Tags:** #emotion #cognition #mental-health #decision
+- **Tags:** #emotion #cognition #mental health #decision #language #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

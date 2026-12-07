@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1177/09567976241266481
 - **Paper:** https://doi.org/10.1177/09567976241266481
 - **Free copy:** https://journals.sagepub.com/doi/pdf/10.1177/09567976241266481?download=true
-- **Tags:** #decision #methods #learning #cognition
+- **Tags:** #decision #methods #learning #cognition #personality #relationships
 - **Open science:** Open access (bronze)
 
 ## Quick

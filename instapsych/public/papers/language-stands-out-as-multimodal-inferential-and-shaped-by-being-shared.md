@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2025.10.004
 - **Paper:** https://doi.org/10.1016/j.tics.2025.10.004
 - **Free copy:** https://doi.org/10.1016/j.tics.2025.10.004
-- **Tags:** #language #cognition #social #culture
+- **Tags:** #language #cognition #social #culture #personality
 - **Open science:** Open access (hybrid)
 
 ## Quick

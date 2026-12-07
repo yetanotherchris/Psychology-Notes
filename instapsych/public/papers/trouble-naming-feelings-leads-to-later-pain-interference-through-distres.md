@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/hea0001604
 - **Paper:** https://doi.org/10.1037/hea0001604
 - **Free copy:** https://doi.org/10.1037/hea0001604
-- **Tags:** #emotion #health #mental-health
+- **Tags:** #emotion #health #mental health #depression #anxiety #relationships
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/pspi0000492
 - **Paper:** https://doi.org/10.1037/pspi0000492
 - **Free copy:** https://doi.org/10.1037/pspi0000492
-- **Tags:** #social #bias #cognition
+- **Tags:** #social #bias #cognition #relationships #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

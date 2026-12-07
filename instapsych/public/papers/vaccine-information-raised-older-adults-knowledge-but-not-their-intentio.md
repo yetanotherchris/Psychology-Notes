@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/hea0001634
 - **Paper:** https://doi.org/10.1037/hea0001634
 - **Free copy:** https://psycnet.apa.org/fulltext/2028-39169-001.pdf
-- **Tags:** #health #decision #learning
+- **Tags:** #health #decision #learning #social #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

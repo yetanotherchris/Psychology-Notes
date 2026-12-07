@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.tics.2024.07.001
 - **Paper:** https://doi.org/10.1016/j.tics.2024.07.001
 - **Free copy:** https://doi.org/10.1016/j.tics.2024.07.001
-- **Tags:** #cognition #social #methods
+- **Tags:** #cognition #social #methods #development
 - **Open science:** Open access (hybrid)
 
 ## Quick

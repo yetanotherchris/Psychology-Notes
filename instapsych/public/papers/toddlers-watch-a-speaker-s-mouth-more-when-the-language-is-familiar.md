@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1093/chidev/aacag010
 - **Paper:** https://doi.org/10.1093/chidev/aacag010
 - **Free copy:** https://doi.org/10.1093/chidev/aacag010
-- **Tags:** #language #development #perception #culture
+- **Tags:** #language #development #perception #culture #social #cognition
 - **Open science:** Open access (hybrid)
 
 ## Quick

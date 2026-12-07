@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2024.105879
 - **Paper:** https://doi.org/10.1016/j.cognition.2024.105879
 - **Free copy:** https://doi.org/10.1016/j.cognition.2024.105879
-- **Tags:** #memory #methods #decision
+- **Tags:** #memory #methods #decision #motivation
 - **Open science:** Open access (hybrid)
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Psychological Review
 - **DOI:** https://doi.org/10.1037/rev0000660
 - **Paper:** https://doi.org/10.1037/rev0000660
-- **Tags:** #relationships #methods #social
+- **Tags:** #relationships #methods #social #attachment
 - **Open science:** None reported
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Journal of Personality and Social Psychology
 - **DOI:** https://doi.org/10.1037/pspi0000520
 - **Paper:** https://doi.org/10.1037/pspi0000520
-- **Tags:** #social #bias #decision
+- **Tags:** #social #bias #decision #cognition
 - **Open science:** None reported
 
 ## Quick

@@ -4,7 +4,7 @@
 - **Journal:** Health Psychology
 - **DOI:** https://doi.org/10.1037/hea0001559
 - **Paper:** https://doi.org/10.1037/hea0001559
-- **Tags:** #health #emotion #social #decision
+- **Tags:** #health #emotion #social #decision #bias #cognition
 - **Open science:** None reported
 
 ## Quick

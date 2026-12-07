@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/hea0001446
 - **Paper:** https://doi.org/10.1037/hea0001446
 - **Free copy:** https://doi.org/10.1037/hea0001446
-- **Tags:** #health #motivation #social
+- **Tags:** #health #motivation #social #emotion #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

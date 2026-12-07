@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1016/j.cognition.2023.105670
 - **Paper:** https://doi.org/10.1016/j.cognition.2023.105670
 - **Free copy:** https://doi.org/10.1016/j.cognition.2023.105670
-- **Tags:** #development #perception #neuroscience #learning
+- **Tags:** #development #perception #neuroscience #learning #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick

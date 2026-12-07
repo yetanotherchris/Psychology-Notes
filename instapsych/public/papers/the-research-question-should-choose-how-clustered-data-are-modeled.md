@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/met0000620
 - **Paper:** https://doi.org/10.1037/met0000620
 - **Free copy:** https://osf.io/4nxkd/download
-- **Tags:** #methods #social
+- **Tags:** #methods #social #language #motivation
 - **Open science:** Open access (green)
 
 ## Quick

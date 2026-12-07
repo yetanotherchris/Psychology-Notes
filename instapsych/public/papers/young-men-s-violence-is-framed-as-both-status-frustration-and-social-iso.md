@@ -5,7 +5,7 @@
 - **DOI:** https://doi.org/10.1037/amp0001525
 - **Paper:** https://doi.org/10.1037/amp0001525
 - **Free copy:** https://doi.org/10.1037/amp0001525
-- **Tags:** #social #identity #mental-health
+- **Tags:** #social #identity #mental health #emotion #methods
 - **Open science:** Open access (hybrid)
 
 ## Quick
