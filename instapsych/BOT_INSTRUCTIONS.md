@@ -33,13 +33,13 @@ The site lists recent papers from twenty psychology journals. Each paper is a ca
 | `health-psychology` | Health Psychology |
 | `applied-psychology` | Journal of Applied Psychology |
 
-`perJournal` in the same file is the cap for one refresh:
+`perJournal` in the same file is how many candidates one refresh fetches from each journal. It is not a cap on the saved feed:
 
 - `lastYear`: 6
 - `oneToFiveYears`: 6
 - `older`: 4
 
-That is 16 papers per journal and 320 papers in total while those numbers and the twenty journals stay as they are. Journal of Psychopathology and Clinical Science took its current name in 2022, and OpenAlex files nothing older than five years under the current ISSN, so that journal can come in under 16. The feed still refuses a journal under 8 papers or a total under 100. If someone edits `instapsych/config/journals.json`, follow the file, not this table.
+That is 16 candidates per journal while those numbers stay as they are. The feed is cumulative. Merge keeps every paper that already has a saved card and appends papers that are new this week. A paper that falls out of the window stays. Dedupe is by OpenAlex id, DOI, and normalized title. An existing card and its saved abstract win over freshly fetched text, so the abstract-language check cannot drop or overwrite a paper already in the feed. Citation counts may refresh when that paper is selected again. Journal of Psychopathology and Clinical Science took its current name in 2022, and OpenAlex files nothing older than five years under the current ISSN, so that journal can contribute fewer than 16 candidates. The feed still refuses a journal under 8 papers or a total under 100, and merge refuses a result with fewer papers than the feed already has. If someone edits `instapsych/config/journals.json`, follow the file, not this table.
 
 The feed the site serves is `instapsych/public/data/papers.json`.
 
@@ -106,9 +106,11 @@ What it does:
    - The title starts with editorial, correction, erratum, corrigendum, retraction, expression of concern, in memoriam, acknowledgement, acknowledgment, or letter to the editor.
    - There is no DOI and no landing-page URL.
 6. Dedupes inside a window by DOI, then by normalized title. The same paper is not kept twice.
-7. Compares the selection with `instapsych/public/data/papers.json`. A selected paper is already in the feed when either identity matches:
+7. Compares the selection with `instapsych/public/data/papers.json`. A selected paper is already in the feed when any identity matches:
    - OpenAlex id, the `id` field (`W7212225072`). A Crossref-only record uses `doi:<doi>` until OpenAlex supplies a `W` id.
    - DOI, compared case-insensitively with `https://doi.org/` stripped. `10.1000/ABC` and `https://doi.org/10.1000/abc` are the same paper even if the ids differ.
+   - Normalized title (lowercase, punctuation collapsed to spaces).
+   A paper already in the feed with a saved card stays even when this week's selection does not include it. Absence from the window is not a removal.
 8. Writes three gitignored files:
    - `instapsych/data/pending/selection.json` — the full window (metadata and abstracts, no card copy).
    - `instapsych/data/pending/needs-rewrite.json` — papers that are not already in the feed, or that match a row with no saved card. This is the list you rewrite.
@@ -121,7 +123,7 @@ Status line:
 | --- | --- |
 | `NO_CHANGES` | The set of papers is the same. Stop. Do not merge, commit, or push. |
 | `NEEDS_REWRITE <n>` | `<n>` papers need a card you write. Continue at section 4. |
-| `READY_TO_MERGE` | Papers only fell out of the window. No new cards. Skip section 4 and run section 5. |
+| `READY_TO_MERGE` | Nothing new needs a card, but a paper with no saved card fell out. Skip section 4 and run section 5. A saved paper missing from this week's window is not a change. |
 | `THIN_SELECTION ...` (exit code 1) | A journal has fewer than 8 papers, or the total is under 100. Stop. Do not commit. Do not lower the caps. |
 
 `instapsych/data/raw-works.json` is a gitignored cache of this fetch. Do not commit it. Do not pass `--from-cache` on a scheduled run. That flag skips the network and reuses the last cache.
@@ -136,9 +138,9 @@ The JSON file is not the on-screen order. The browser sorts with `orderPapers` i
 
 The site uses the viewer's local date for those buckets, so a paper can move from "this past year" to "one to five years ago" without a fetch. `asOf` stored in `papers.json` is the UTC date of the selection. Tests use that stored date.
 
-`npm run instapsych:merge` keeps the existing `shuffleSeed`. It does not roll a new one. It also rebuilds the static agent files: `instapsych/public/papers/<slug>.md`, `instapsych/public/index.md`, `instapsych/public/llms.txt`, `instapsych/public/search.json`, and `instapsych/public/sitemap.xml`. Links in those files use the site base URL in `instapsych/config/site.json`. A refresh commits only when the set of papers changes (an id or DOI was added or removed). A change in citation count alone is not a new paper and must not be a commit.
+`npm run instapsych:merge` keeps the existing `shuffleSeed`. It does not roll a new one. It also rebuilds the static agent files: `instapsych/public/papers/<slug>.md`, `instapsych/public/index.md`, `instapsych/public/llms.txt`, `instapsych/public/search.json`, and `instapsych/public/sitemap.xml`. Links in those files use the site base URL in `instapsych/config/site.json`. A refresh commits only when the set of papers changes (an id, DOI, or title was added). A saved paper is not removed. A change in citation count alone is not a new paper and must not be a commit.
 
-Maximums for this run, read from config at runtime: `perJournal` summed is the cap per journal (16 with the current file). Journals times that cap is the max total (160). Merge refuses a journal over the cap.
+`perJournal` summed is how many candidates are fetched per journal (16 with the current file). It is not a maximum on the feed. Merge does not refuse a journal for being over that number. The file stays ordered by journal, then by this past year (newest first), one to five years ago (newest first), and older papers (higher citation count first).
 
 ## 4. Rewrite
 
@@ -306,7 +308,7 @@ That runs `node scripts/merge-rewrites.mjs`.
 - Exit 0 and `WROTE <n> papers`: `instapsych/public/data/papers.json` was replaced. The previous `shuffleSeed` is kept. New cards are `summaryMode` `llm`.
 - Exit 1: a card is missing or invalid, or the dataset is thin. `papers.json` is not modified. Fix `instapsych/data/rewrites/` and run `npm run instapsych:merge` again. Do not re-run `npm run instapsych:queue` unless the selection file is gone.
 
-Papers that already had a card keep that card. You only write rewrites for `needs-rewrite.json`.
+Papers that already had a card keep that card and that abstract. A newly fetched abstract does not replace a saved one, including when the fresh abstract fails the language check. Citation counts on a paper that was selected again may change. You only write rewrites for `needs-rewrite.json`.
 
 ## 5. Validation
 
@@ -318,7 +320,7 @@ npm run test:instapsych
 npm run build:instapsych
 ```
 
-`npm run instapsych:validate` is `node instapsych/scripts/validate-feed.mjs`. It checks every paper: unique OpenAlex id, unique DOI, abstract at least 80 characters, headline 12–140 characters and not the title, summary of 1 or 2 sentences that does not copy its first 80 characters from the abstract, 3–5 bullets, a Quick overview of 1 or 2 sentences that is not a copy of the findings summary, exactly 3 Quick points of 2–12 words that are not copied from the findings text, study details whose numbers appear in the cited evidence, `sampleUnit` only when its evidence is in the abstract, no duplicate chip text and no duplicate tags, an OpenAlex open-access record, open-practice badges only when the evidence is in the abstract, 2–4 tags from `src/tags.js`, a stable slug, a markdown page, an `index.md` link, an `llms.txt` link, a sitemap link, and a `search.json` row, `summaryMode` `llm`, `summary` equal to `plainSummary`, at least 8 papers in every configured journal, at least 100 papers, no journal over the config cap, and the year / recent / classic order. It prints `OK` and a per-journal count, or `INVALID` and one line per problem.
+`npm run instapsych:validate` is `node instapsych/scripts/validate-feed.mjs`. It checks every paper: unique OpenAlex id, unique DOI, abstract at least 80 characters, headline 12–140 characters and not the title, summary of 1 or 2 sentences that does not copy its first 80 characters from the abstract, 3–5 bullets, a Quick overview of 1 or 2 sentences that is not a copy of the findings summary, exactly 3 Quick points of 2–12 words that are not copied from the findings text, study details whose numbers appear in the cited evidence, `sampleUnit` only when its evidence is in the abstract, no duplicate chip text and no duplicate tags, an OpenAlex open-access record, open-practice badges only when the evidence is in the abstract, 2–4 tags from `src/tags.js`, a stable slug, a markdown page, an `index.md` link, an `llms.txt` link, a sitemap link, and a `search.json` row, `summaryMode` `llm`, `summary` equal to `plainSummary`, at least 8 papers in every configured journal, at least 100 papers, and the year / recent / classic order. There is no per-journal maximum. `perJournal` only limits how many candidates the fetch asks for. It prints `OK` and a per-journal count, or `INVALID` and one line per problem.
 
 `npm run test:instapsych` is `node --test instapsych/tests/*.test.js`. The dataset test covers the same feed rules and the shuffle.
 
@@ -362,7 +364,7 @@ EOF
 )"
 ```
 
-Use the real counts from `instapsych/data/pending/report.json`. If papers were only removed, say so and leave out the "Added" line.
+Use the real counts from `instapsych/data/pending/report.json`. Removed is 0 when every existing paper has a saved card. If the only change is a paper with no saved card falling out, say so and leave out the "Added" line.
 
 Push the current branch. Never force-push. Do not add `--force` or `--force-with-lease`.
 
@@ -420,11 +422,11 @@ On `NO_CHANGES`, validate, test, and build are `not run`, and commit and push ar
 
 ## 8. Failures and idempotency
 
-- Re-running when the selected ids and DOIs match the feed prints `NO_CHANGES` and must not commit. Citation counts may move. That is still no commit.
+- Re-running when every selected paper is already in the feed prints `NO_CHANGES` and must not commit, even if some saved papers are absent from this week's window. Citation counts may move. That is still no commit.
 - Re-running merge after a successful merge, with no new selection, prints `NO_CHANGES` and does not rewrite `papers.json`.
 - A crash while you are still writing `instapsych/data/rewrites/` does not change the site. Run `npm run instapsych:merge` only after the batch files are complete. If merge fails, `papers.json` is unchanged; fix the batch and merge again.
 - `THIN_SELECTION`, a failed validate, a failed test, or a failed build means do not commit.
-- Do not delete papers by hand to get under a cap, and do not add papers that lack an abstract.
+- Do not delete papers. The feed only grows. Do not add papers that lack an abstract.
 - Do not commit `instapsych/data/pending/`, `instapsych/data/rewrites/`, or `instapsych/data/raw-works.json`.
 - If `npm run instapsych:queue` throws before it writes `instapsych/data/pending/report.json` (network, HTTP error, OpenAlex budget, two OpenAlex sources for one ISSN), stop and report the error. Leave `papers.json` as it was.
 - If the push fails, the commit may exist locally. Report its SHA. Do not force-push it.

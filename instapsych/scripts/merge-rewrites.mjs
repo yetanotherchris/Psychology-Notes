@@ -1,9 +1,11 @@
 /**
  * Build public/data/papers.json from data/pending/selection.json.
  *
- * Cards already on the site are kept when the OpenAlex id or DOI matches.
+ * Every paper that already has a saved card stays. Newly selected papers are appended.
+ * Cards already on the site are kept when the OpenAlex id, DOI, or title matches,
+ * and their abstracts win over freshly fetched text. Citation counts may refresh.
  * Papers that still need a card are read from data/rewrites/*.json.
- * If the selected set matches the current feed, the file is left untouched.
+ * If nothing new is selected, the file is left untouched.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -11,7 +13,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { generateAgentDocs } from './generate-agent-docs.mjs';
 import { cardErrors } from '../src/rewrite.js';
-import { classifyRefresh, doiKey, hasSavedCard, identityKeys, thinSelection } from '../src/refresh.js';
+import { accumulatePapers, classifyRefresh, doiKey, hasSavedCard, identityKeys, sortFeed, thinSelection } from '../src/refresh.js';
 import { assignSlugs } from '../src/slug.js';
 import { normalizeStudyDetails } from '../src/study.js';
 
@@ -126,38 +128,45 @@ function main() {
     process.exit(1);
   }
 
-  const existingByKey = indexExisting(existing.papers || []);
+  const existingPapers = existing.papers || [];
+  const accumulated = accumulatePapers(existingPapers, selection.papers || []);
+  if (accumulated.papers.length < existingPapers.length) {
+    console.error(`Refusing to shrink the feed from ${existingPapers.length} to ${accumulated.papers.length}`);
+    process.exit(1);
+  }
+
+  const existingByKey = indexExisting(existingPapers);
   const rewrites = indexRewrites(loadRewrites());
-  const cap = (config.perJournal.lastYear || 0) + (config.perJournal.oneToFiveYears || 0) + (config.perJournal.older || 0);
-  const counts = new Map();
   const papers = [];
   const failures = [];
 
-  for (const paper of selection.papers) {
-    counts.set(paper.journalId, (counts.get(paper.journalId) || 0) + 1);
+  for (const paper of accumulated.papers) {
     const prior = findPrior(paper, existingByKey);
     const priorOk = hasSavedCard(prior);
-    const card = priorOk ? prior : findRewrite(paper, rewrites);
+    if (priorOk) {
+      papers.push(paper);
+      continue;
+    }
+    const card = findRewrite(paper, rewrites);
     if (!card) {
       failures.push(`${paper.id}: no rewrite in data/rewrites and no saved card`);
       continue;
     }
-    if (!priorOk) {
-      const errors = cardErrors(card, paper, { phrase: true });
-      if (errors.length) {
-        failures.push(`${paper.id}: ${errors.join('; ')}`);
-        continue;
-      }
+    const errors = cardErrors(card, paper, { phrase: true });
+    if (errors.length) {
+      failures.push(`${paper.id}: ${errors.join('; ')}`);
+      continue;
     }
-    papers.push(withCard(paper, card, priorOk ? (prior.summaryProvider || 'llm') : 'agent'));
+    papers.push(withCard(paper, card, 'agent'));
   }
 
-  for (const [id, count] of counts) {
-    if (count > cap) failures.push(`${id} has ${count} papers; the cap is ${cap}`);
-  }
   if (failures.length) {
     console.error(`Refusing to write ${papersPath}`);
     for (const failure of failures) console.error(`- ${failure}`);
+    process.exit(1);
+  }
+  if (papers.length < existingPapers.length) {
+    console.error(`Refusing to shrink the feed from ${existingPapers.length} to ${papers.length}`);
     process.exit(1);
   }
 
@@ -169,7 +178,7 @@ function main() {
     summaryMode: 'llm',
     summaryProvider: providers.size === 1 ? [...providers][0] : 'mixed',
     journals: selection.journals,
-    papers: assignSlugs(papers),
+    papers: assignSlugs(sortFeed(papers, { journals: selection.journals || config.journals, asOf: selection.asOf || existing.asOf })),
   };
   fs.mkdirSync(path.dirname(papersPath), { recursive: true });
   fs.writeFileSync(papersPath, `${JSON.stringify(payload, null, 2)}\n`);

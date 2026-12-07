@@ -23,7 +23,7 @@ import { selectSpread, windowPlans } from '../src/select.js';
 import { abstractDisagreesWithTitle, decodeText, reconstructAbstract, stripJats } from '../src/text.js';
 import { rewriteCard, detectProvider } from '../src/llm.js';
 import { cleanAbstract } from '../src/summary.js';
-import { classifyRefresh, thinSelection } from '../src/refresh.js';
+import { accumulatePapers, classifyRefresh, hasSavedCard, identityKeys, indexByIdentity, sortFeed, thinSelection } from '../src/refresh.js';
 import { openAccessRecord } from '../src/open-science.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -37,6 +37,18 @@ const mailto = process.env.OPENALEX_MAILTO || 'common-language@example.com';
 const USER_AGENT = `CommonLanguage/0.1 (mailto:${mailto})`;
 const SKIP_TITLE = /^(editorial|correction|erratum|corrigendum|retraction|expression of concern|in memoriam|acknowledgement|acknowledgment|letter to the editor)\b/i;
 let printedOpenAlexNotice = false;
+
+function loadExistingDocument() {
+  try {
+    return JSON.parse(fs.readFileSync(outPath, 'utf8'));
+  } catch {
+    return { papers: [] };
+  }
+}
+
+function loadExistingPapers() {
+  return loadExistingDocument().papers || [];
+}
 
 function loadDotEnv(file) {
   if (!fs.existsSync(file)) return;
@@ -279,7 +291,23 @@ function takeUnique(papers, limit) {
   return kept;
 }
 
-function overlayAbstract(paper, crossrefByDoi) {
+function savedPaper(paper, savedByKey) {
+  if (!savedByKey) return null;
+  for (const key of identityKeys(paper)) {
+    if (savedByKey.has(key)) return savedByKey.get(key);
+  }
+  return null;
+}
+
+function overlayAbstract(paper, crossrefByDoi, savedByKey) {
+  const saved = savedPaper(paper, savedByKey);
+  if (saved && hasSavedCard(saved) && saved.abstract) {
+    return {
+      ...paper,
+      abstract: saved.abstract,
+      abstractSource: saved.abstractSource || paper.abstractSource,
+    };
+  }
   const mismatch = abstractDisagreesWithTitle(paper.title, paper.abstract);
   const extra = paper.doi ? crossrefByDoi.get(paper.doi) : null;
   const crossrefOk = Boolean(
@@ -351,7 +379,7 @@ async function fetchDatedWindow(journal, base, slices, limit, from, to, openEnd)
   return selectSpread(unique, limit, from, to, { openEnd });
 }
 
-async function fetchJournal(journal, cutoffs, limits) {
+async function fetchJournal(journal, cutoffs, limits, savedByKey) {
   const source = journal.openAlexId;
   const base = `primary_location.source.id:${source},has_abstract:true,type:article|review`;
   const plans = windowPlans(cutoffs, limits);
@@ -403,7 +431,7 @@ async function fetchJournal(journal, cutoffs, limits) {
 
   const byDateDesc = (a, b) => String(b.published).localeCompare(String(a.published));
   const byCites = (a, b) => b.citedByCount - a.citedByCount || byDateDesc(a, b);
-  const keepAbstract = (paper) => overlayAbstract(paper, crossrefByDoi);
+  const keepAbstract = (paper) => overlayAbstract(paper, crossrefByDoi, savedByKey);
   const buckets = {
     year: yearWorks.map(keepAbstract).filter(Boolean),
     recent: recentWorks.map(keepAbstract).filter(Boolean),
@@ -553,9 +581,10 @@ async function main() {
     const cutoffs = bucketCutoffs(asOf);
     console.log(`Windows as of ${cutoffs.asOf}: year from ${cutoffs.yearFrom}, recent ${cutoffs.recentFrom} to ${cutoffs.recentTo}, older through ${cutoffs.classicTo}`);
     const journals = await resolveSources(config.journals);
+    const savedByKey = indexByIdentity(loadExistingPapers());
     const groups = [];
     for (const journal of journals) {
-      groups.push(await fetchJournal(journal, cutoffs, limits));
+      groups.push(await fetchJournal(journal, cutoffs, limits, savedByKey));
     }
     const papers = groups.flat();
     raw = {
@@ -585,16 +614,12 @@ async function main() {
   }
   console.log(provider ? `Rewriting cards with ${provider}` : 'No summarizer key. Keeping saved rewrites, and using extractive cards for new papers.');
 
+  const existingDoc = loadExistingDocument();
   const prior = new Map();
-  try {
-    const existing = JSON.parse(fs.readFileSync(outPath, 'utf8'));
-    for (const paper of existing.papers || []) {
-      if (paper.summaryMode === 'llm' && paper.headline && paper.plainSummary && paper.quickSummary && paper.quickPoints?.length === 3) {
-        prior.set(paper.id, paper);
-      }
+  for (const paper of existingDoc.papers || []) {
+    if (paper.summaryMode === 'llm' && paper.headline && paper.plainSummary && paper.quickSummary && paper.quickPoints?.length === 3) {
+      prior.set(paper.id, paper);
     }
-  } catch {
-    /* first fetch has no seed to preserve */
   }
 
   const summarized = await mapPool(raw.papers, provider ? 4 : 8, async (paper) => {
@@ -629,60 +654,65 @@ async function main() {
     };
   });
 
-  const papers = summarized.filter(Boolean);
-  const modes = new Set(papers.map((paper) => paper.summaryMode));
+  const fetched = summarized.filter(Boolean);
+  const thin = thinSelection(fetched, config.journals);
+  if (!thin.ok) {
+    console.error(`Refusing to write a thin dataset: ${thin.total} papers. Short journals: ${thin.short.join(', ') || 'none'}`);
+    process.exit(1);
+  }
+  const mapped = fetched.map((paper) => {
+    const abstract = cleanAbstract(paper.abstract);
+    return {
+      id: paper.id,
+      doi: paper.doi,
+      url: paper.url,
+      title: paper.title,
+      authors: paper.authors,
+      journalId: paper.journalId,
+      journal: paper.journal,
+      published: paper.published,
+      year: paper.year,
+      citedByCount: paper.citedByCount,
+      citationSource: paper.citationSource,
+      abstract: abstract.length >= 80 ? abstract : paper.abstract,
+      abstractSource: paper.abstractSource,
+      headline: paper.headline,
+      plainSummary: paper.plainSummary,
+      bullets: paper.bullets,
+      quickSummary: paper.quickSummary,
+      quickPoints: paper.quickPoints,
+      tags: paper.tags,
+      summary: paper.summary,
+      summaryMode: paper.summaryMode,
+      summaryProvider: paper.summaryProvider,
+    };
+  });
+  const existingPapers = existingDoc.papers || [];
+  const accumulated = accumulatePapers(existingPapers, mapped);
+  if (accumulated.papers.length < existingPapers.length) {
+    console.error(`Refusing to shrink the feed from ${existingPapers.length} to ${accumulated.papers.length}`);
+    process.exit(1);
+  }
+  const journals = (raw.journals || config.journals).map((journal) => ({
+    id: journal.id,
+    name: journal.name,
+    shortName: journal.shortName,
+    issn: journal.issn,
+    color: journal.color,
+  }));
+  const feedPapers = sortFeed(accumulated.papers, { journals, asOf: raw.asOf });
+  const modes = new Set(feedPapers.map((paper) => paper.summaryMode));
   const summaryMode = modes.size === 1 ? [...modes][0] : 'mixed';
+  const providers = new Set(feedPapers.map((paper) => paper.summaryProvider).filter(Boolean));
   const payload = {
     generatedAt: new Date().toISOString(),
     asOf: raw.asOf,
-    shuffleSeed: crypto.randomInt(1, 2 ** 31 - 1),
+    shuffleSeed: existingDoc.shuffleSeed || crypto.randomInt(1, 2 ** 31 - 1),
     summaryMode,
-    summaryProvider: provider,
-    journals: raw.journals.map((journal) => ({
-      id: journal.id,
-      name: journal.name,
-      shortName: journal.shortName,
-      issn: journal.issn,
-      color: journal.color,
-    })),
-    papers: papers.map((paper) => {
-      const abstract = cleanAbstract(paper.abstract);
-      return {
-        id: paper.id,
-        doi: paper.doi,
-        url: paper.url,
-        title: paper.title,
-        authors: paper.authors,
-        journalId: paper.journalId,
-        journal: paper.journal,
-        published: paper.published,
-        year: paper.year,
-        citedByCount: paper.citedByCount,
-        citationSource: paper.citationSource,
-        abstract: abstract.length >= 80 ? abstract : paper.abstract,
-        abstractSource: paper.abstractSource,
-        headline: paper.headline,
-        plainSummary: paper.plainSummary,
-        bullets: paper.bullets,
-        quickSummary: paper.quickSummary,
-        quickPoints: paper.quickPoints,
-        tags: paper.tags,
-        summary: paper.summary,
-        summaryMode: paper.summaryMode,
-        summaryProvider: paper.summaryProvider,
-      };
-    }),
+    summaryProvider: providers.size === 1 ? [...providers][0] : (provider || existingDoc.summaryProvider || null),
+    journals,
+    papers: feedPapers,
   };
-
-  const counts = new Map();
-  for (const paper of payload.papers) {
-    counts.set(paper.journalId, (counts.get(paper.journalId) || 0) + 1);
-  }
-  const short = [...counts.entries()].filter(([, count]) => count < 8);
-  if (payload.papers.length < 100 || short.length) {
-    console.error(`Refusing to write a thin dataset: ${payload.papers.length} papers. Short journals: ${short.map(([id, count]) => `${id}=${count}`).join(', ') || 'none'}`);
-    process.exit(1);
-  }
 
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, `${JSON.stringify(payload, null, 2)}\n`);

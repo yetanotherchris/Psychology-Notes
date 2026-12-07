@@ -21,7 +21,7 @@ npm install
 npm run dev:instapsych
 ```
 
-Open http://127.0.0.1:5173. The seed file already has 160 real papers with plain-English rewrites, so the site works before you fetch anything.
+Open http://127.0.0.1:5173. The feed file already has every paper the site has ever selected, with plain-English rewrites, so the site works before you fetch anything.
 
 To build the static site:
 
@@ -55,9 +55,9 @@ The site is live at [https://instapsych.yetanotherchris.dev](https://instapsych.
 npm run instapsych:fetch
 ```
 
-That script reads [`config/journals.json`](config/journals.json), asks OpenAlex and Crossref for recent work, writes a card for each paper, and replaces `public/data/papers.json`.
+That script reads [`config/journals.json`](config/journals.json), asks OpenAlex and Crossref for recent work, writes a card for each new paper, and adds it to `public/data/papers.json`. Papers already in the file stay. A saved card and its abstract win over the freshly fetched text. Citation counts may refresh.
 
-A scheduled agent with no model key should not use that command. Follow [`BOT_INSTRUCTIONS.md`](BOT_INSTRUCTIONS.md): `npm run instapsych:queue` selects new papers, the agent writes the cards, and `npm run instapsych:merge` then `npm run instapsych:validate` update the feed. A run that finds no new papers does not commit.
+A scheduled agent with no model key should not use that command. Follow [`BOT_INSTRUCTIONS.md`](BOT_INSTRUCTIONS.md): `npm run instapsych:queue` selects new candidates, the agent writes cards only for papers that are not already in the feed, and `npm run instapsych:merge` then `npm run instapsych:validate` update the feed. A run that finds no new papers does not commit. The weekly refresh never drops a paper that already has a saved card.
 
 `npm run instapsych:fetch -- --from-cache` rebuilds the cards from the last download (`data/raw-works.json`, which is not committed) without calling the APIs again.
 
@@ -72,7 +72,7 @@ Papers with no abstract are skipped. Editorials, corrections, and retractions ar
 
 ### Add or remove a journal
 
-Edit the `journals` array in `config/journals.json`. Each entry needs an `id`, `name`, `shortName`, and at least one `issn`. `color` is the dot on the card. `perJournal` sets how many papers to keep from the last year, from one to five years ago, and from the highly cited older set. The last-year and one-to-five-year counts are spread across those windows: each kept paper is the newest one in its own slice. A single newest-first page would fill a busy journal with one recent issue.
+Edit the `journals` array in `config/journals.json`. Each entry needs an `id`, `name`, `shortName`, and at least one `issn`. `color` is the dot on the card. `perJournal` sets how many candidates to fetch from the last year, from one to five years ago, and from the highly cited older set. Those counts limit the weekly fetch only. They are not a cap on the saved feed, which keeps every paper and only adds new ones. The last-year and one-to-five-year counts are spread across those windows: each fetched paper is the newest one in its own slice. A single newest-first page would fill a busy journal with one recent issue.
 
 ```json
 {

@@ -11,13 +11,12 @@ import { openAccessErrors, practiceErrors } from '../src/open-science.js';
 import { cardErrors } from '../src/rewrite.js';
 import { studyErrors, duplicateChipErrors, duplicateTagErrors } from '../src/study.js';
 import { SITE_URL } from '../src/site.js';
-import { doiKey, thinSelection, windowCap } from '../src/refresh.js';
+import { doiKey, thinSelection } from '../src/refresh.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const data = JSON.parse(fs.readFileSync(path.join(root, 'public', 'data', 'papers.json'), 'utf8'));
 const config = JSON.parse(fs.readFileSync(path.join(root, 'config', 'journals.json'), 'utf8'));
 const errors = [];
-const cap = windowCap(config);
 const seenId = new Set();
 const seenDoi = new Set();
 const counts = new Map();
@@ -45,9 +44,6 @@ for (const paper of data.papers || []) {
   counts.set(paper.journalId, (counts.get(paper.journalId) || 0) + 1);
 }
 
-for (const [id, count] of counts) {
-  if (count > cap) errors.push(`${id} has ${count} papers; cap is ${cap}`);
-}
 const thin = thinSelection(data.papers || [], config.journals);
 if (!thin.ok) errors.push(`thin dataset ${thin.total}; ${thin.short.join(', ')}`);
 
