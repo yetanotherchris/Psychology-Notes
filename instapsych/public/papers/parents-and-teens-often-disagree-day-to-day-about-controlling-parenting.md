@@ -17,7 +17,7 @@ On a given day, parents and teens only partly share a picture of controlling par
 
 ## Findings
 
-Canadian parents and teenagers kept a month of daily notes on psychological control and the teen's emotional problems. Within a day their views sometimes matched and sometimes split, families did not share one stable picture, and one day's parenting view was linked with teen behavior the next day.
+Canadian parents and teenagers kept a month of daily notes on psychological control and the teen's emotional problems. Within a day their views sometimes matched and sometimes split, families did not share one stable picture, and cross-day links appeared between parenting perspectives and teen behavior.
 
 - 99 Canadian parent-teen pairs from middle to high income families kept diaries in 2019 and 2020
 - Parents averaged 43.5 years and about 70 percent were women; teens averaged 14.6 years and about 54 percent were girls

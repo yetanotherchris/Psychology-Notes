@@ -12,13 +12,13 @@
 
 Cab drivers recall London in chunks: borders and turns slow them, raw distance does not.
 
-- Routes spanned over 26,000 streets
+- London's network has over 26,000 streets
 - About 1.8 seconds per street name
 - Clusters and turns slowed recall
 
 ## Findings
 
-Licensed London cab drivers named every street in routes across a map of more than 26,000 streets, taking about 1.8 seconds per name. Pauses grew at district borders and at turns, while the distance to the next street barely mattered, which fits planning in clusters rather than searching every path.
+Licensed London cab drivers named every street in routes across a map of more than 26,000 streets, taking about 1.8 seconds per name. Pauses grew at district borders and at turns, while distance across the street network barely mattered, which fits planning in clusters rather than searching every path.
 
 - Licensed London taxi drivers recalled street-by-street plans across more than 26,000 streets.
 - The gap before each next street name averaged about 1.8 seconds.

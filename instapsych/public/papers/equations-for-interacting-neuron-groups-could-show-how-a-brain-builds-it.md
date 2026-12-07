@@ -24,7 +24,7 @@ Brains change because groups of neurons interact in complicated ways, altering b
 - The interactions are complex enough that the developmental mechanisms are hard to identify.
 - In other areas of neurobiology, mathematical models of hidden biological mechanisms have connected observations with theory.
 - The proposed move is to specify brain development as mathematically defined processes that operate under physical constraints.
-- Examples and a broader set of ingredients are still needed as the field looks for computational accounts of system-wide development.
+- The article provides examples and outlines further ingredients the field still needs for computational accounts of development across a whole system.
 
 ## Study details
 

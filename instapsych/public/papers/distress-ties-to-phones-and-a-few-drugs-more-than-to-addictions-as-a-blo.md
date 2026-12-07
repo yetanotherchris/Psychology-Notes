@@ -10,7 +10,7 @@
 
 ## Quick
 
-After shared overlap is pulled out, trauma, depression, and anxiety each connect to particular tech habits and a few drugs.
+After shared overlap is pulled out, trauma and depression connect to specific tech habits and a few drugs, while anxiety links uniquely to smartphone use.
 
 - 4002 Israeli adults in a network model
 - PTSD linked to phones, media, and pills

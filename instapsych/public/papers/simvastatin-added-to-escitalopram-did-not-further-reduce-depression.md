@@ -23,7 +23,7 @@ In a 12-week German trial, adults with major depression and obesity took escital
 - From August 2020 to June 2024, 161 patients enrolled at nine sites and 160 entered the analysis (79 placebo, 81 simvastatin; mean age 39; 79 percent female).
 - Simvastatin was 40 mg daily, and escitalopram was 10 mg for two weeks, then 20 mg, with 95.6 percent retention and four serious adverse events that did not differ by group.
 - The week-12 MADRS difference was 0.47 points (95 percent CI -2.08 to 3.02; P = .71), and mental-health secondary outcomes also showed no statin effect.
-- Versus placebo, simvastatin lowered LDL cholesterol by about 40 mg/dL, total cholesterol by about 39 mg/dL, and C-reactive protein by about 1 mg/L.
+- In the simvastatin arm, LDL fell 40.37 mg/dL vs. 3.78 with placebo, total cholesterol fell 39.07 vs. 4.89 mg/dL, and C-reactive protein fell 1.04 mg/L vs. a 0.57 mg/L rise with placebo.
 
 ## Study details
 

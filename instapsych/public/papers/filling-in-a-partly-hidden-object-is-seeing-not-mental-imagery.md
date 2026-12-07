@@ -1,4 +1,4 @@
-# Filling in a partly hidden object is seeing, not mental imagery
+# Filling in a partly hidden object is better viewed as perception, not mental imagery
 
 - **Date:** 8 Jan 2026
 - **Journal:** Psychological Review
@@ -12,9 +12,9 @@
 
 We build whole objects from partial input, and calling that filling-in mental imagery does not explain the building.
 
-- Vision constructs wholes from partial input
+- Perception builds wholes from partial input
 - A very wide definition of imagery fails
-- Completion stays a fact about seeing
+- Essay argues completion is perception, not imagery
 
 ## Findings
 

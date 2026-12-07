@@ -24,7 +24,7 @@ People with schizophrenia or bipolar disorder were moderately less willing than 
 - Schizophrenia spectrum disorders showed a moderate deficit, g = -0.40.
 - Bipolar disorder was similar, at g = -0.39, while depression was smaller, at g = -0.28.
 - At-risk groups showed no significant drop, g = -0.01.
-- Effort fell off as rewards and odds increased, most sharply in schizophrenia.
+- Patients exerted less effort than controls across rising reward and probability levels, with the sharpest deficit in schizophrenia.
 
 ## Study details
 

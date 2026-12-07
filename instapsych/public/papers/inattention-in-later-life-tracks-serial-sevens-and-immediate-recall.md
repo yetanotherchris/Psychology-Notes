@@ -10,7 +10,7 @@
 
 ## Quick
 
-Focus problems in middle and older age went with poorer counting and short-term memory. Splitting people by age did not change those links.
+Focus problems in middle and older age were tied to Serial 7s and immediate-recall scores. Splitting people by age did not change those links.
 
 - National sample near age 67
 - Two thinking scores tracked inattention
@@ -18,7 +18,7 @@ Focus problems in middle and older age went with poorer counting and short-term 
 
 ## Findings
 
-Among roughly 1,400 people in a national retirement study, average age about 67, self-reported inattention lined up with weaker serial subtraction and weaker immediate memory. That pattern looked the same from middle age through the older groups.
+Among roughly 1,400 people in a national retirement study, average age about 67, self-reported inattention was linked to Serial 7s and immediate recall. That pattern looked the same from middle age through the older groups.
 
 - Participants came from the 2016 Health and Retirement Study and were 41.4 percent male and 60.7 percent White, with a mean age of 66.9.
 - A multigroup path model included inattention, hyperactivity or impulsivity, and depressive symptoms across middle age, young-old, and middle-old adults.

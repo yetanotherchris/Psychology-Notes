@@ -1,4 +1,4 @@
-# Group-focused cultures manage emotional displays; self-focused ones manage inner feelings
+# A review argues group-focused cultures may prioritize managing displays, while self-focused ones prioritize inner feelings
 
 - **Date:** 29 Sep 2026
 - **Journal:** Annual Review of Psychology
@@ -9,7 +9,7 @@
 
 ## Quick
 
-Group-focused cultures manage emotional displays. Self-focused ones manage inner feelings.
+A review argues that group-focused cultures may manage displays first, and self-focused cultures may manage feelings on the inside.
 
 - A review argument, not one new study
 - Interdependent cultures tend to keep displays mild

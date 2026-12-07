@@ -18,7 +18,7 @@ A review checks a 1960 list of language features, and language uses many modes, 
 
 ## Findings
 
-A review checks a 1960 list of 13 design features once offered as the properties common to every language and missing from other communication systems. Drawing on how people think, how languages work, how other animals communicate, and how cultures differ, it argues that language uses many modes and kinds of signs, supports inference and categorization, and gains many of its core traits as people interact and pass it on.
+A review checks a 1960 list of 13 design features once offered as properties common to every language that, as a group, mark language off from other communication systems. Drawing on how people think, how languages work, how other animals communicate, and how cultures differ, it argues that language uses many modes and kinds of signs, supports inference and categorization, and gains many of its core traits as people interact and pass it on.
 
 - Review of which classic design features still hold, not a new experiment
 - Hockett's 1960 list named 13 properties meant to separate language from other communication

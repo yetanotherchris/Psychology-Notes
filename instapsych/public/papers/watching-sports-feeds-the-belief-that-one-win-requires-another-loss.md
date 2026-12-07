@@ -17,7 +17,7 @@ Sports fans were more likely to see success as something that costs another pers
 
 ## Findings
 
-Following sports was tied to stronger zero-sum beliefs, the idea that success means someone else must lose, in surveys, experiments, and a year-long follow-up in the United States and India. Those beliefs also colored views of immigrants and a win-lose stance in negotiation.
+Following sports was tied to stronger zero-sum beliefs, the idea that success means someone else must lose, in surveys, experiments, and a longitudinal study in the United States and India. Those beliefs also colored views of immigrants and a win-lose stance in negotiation.
 
 - Two surveys (788 and 1,994 people), two experiments (1,164 and 585 people), and one longitudinal study (830 people) were run in the United States and India.
 - Watching and following sports was associated with zero-sum thinking both as a correlation and, in the experiments, as a cause.

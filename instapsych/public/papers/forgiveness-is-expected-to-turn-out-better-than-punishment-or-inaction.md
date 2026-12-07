@@ -10,11 +10,11 @@
 
 ## Quick
 
-At every age, forgiving is seen as the kinder aftermath, and people grow less rosy about punishment as they get older.
+At every age, forgiving is seen as the kinder aftermath, and people grow less rosy about punishment or doing nothing as they get older.
 
 - 544 people from childhood to adulthood
 - Forgiving beat punishment and doing nothing
-- Optimism dropped most for punishment
+- Optimism dropped most for punishment and inaction
 
 ## Findings
 

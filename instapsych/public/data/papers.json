@@ -791,7 +791,7 @@
       "quickSummary": "A brief memory cue before fear extinction only slightly limits later relapse.",
       "quickPoints": [
         "The cue beat standard extinction by a little",
-        "The gain was clearest after dropouts were removed",
+        "Results rely on skin conductance in convenience samples",
         "The gain was clearest when non-extinguishers were excluded"
       ],
       "studyDetails": {
@@ -1343,7 +1343,7 @@
         "Schizophrenia spectrum disorders showed a moderate deficit, g = -0.40.",
         "Bipolar disorder was similar, at g = -0.39, while depression was smaller, at g = -0.28.",
         "At-risk groups showed no significant drop, g = -0.01.",
-        "Effort fell off as rewards and odds increased, most sharply in schizophrenia."
+        "Patients exerted less effort than controls across rising reward and probability levels, with the sharpest deficit in schizophrenia."
       ],
       "tags": [
         "mental-health",
@@ -1918,7 +1918,7 @@
       "abstractSource": "openalex",
       "summary": "A review of quasi-experimental studies, built to support stronger causal claims than ordinary correlations, found a small harmful effect of negative parenting on disruptive behavior symptoms in children and adolescents. Positive parenting practices showed no clear effect.",
       "summaryMode": "llm",
-      "headline": "Harsh parenting slightly raises disruptive behavior; warm parenting shows no clear benefit",
+      "headline": "Negative parenting slightly raises disruptive behavior; positive parenting shows no clear benefit",
       "plainSummary": "A review of quasi-experimental studies, built to support stronger causal claims than ordinary correlations, found a small harmful effect of negative parenting on disruptive behavior symptoms in children and adolescents. Positive parenting practices showed no clear effect.",
       "bullets": [
         "The meta-analysis covered 45 studies from 28 cohorts (38,591 people) that used seven quasi-experimental methods. These disorders are estimated at 5.7% globally.",
@@ -1936,7 +1936,7 @@
         "social"
       ],
       "summaryProvider": "llm",
-      "quickSummary": "Harsh parenting slightly raises disruptive behavior. Warm parenting shows no clear benefit.",
+      "quickSummary": "Negative parenting slightly raises disruptive behavior. Positive parenting shows no clear benefit.",
       "quickPoints": [
         "Negative parenting had a small harmful link",
         "Positive practices showed no clear effect",
@@ -1987,7 +1987,7 @@
         "openMaterials": null,
         "preregistered": null
       },
-      "slug": "harsh-parenting-slightly-raises-disruptive-behavior-warm-parenting-shows"
+      "slug": "negative-parenting-slightly-raises-disruptive-behavior-positive-parentin"
     },
     {
       "id": "W4410957985",
@@ -5456,7 +5456,7 @@
         "openMaterials": null,
         "preregistered": null
       },
-      "slug": "people-mix-a-room-based-left-right-with-a-body-based-front-back-in-one-m"
+      "slug": "people-mix-an-environment-based-left-right-with-a-body-based-front-back"
     },
     {
       "id": "W4411048291",
@@ -7397,7 +7397,7 @@
       "abstractSource": "crossref",
       "summary": "This is an argument from a review, not a report of one study: culture changes whether people focus on managing how feelings look or how they feel inside. In more interdependent cultures, such as many East Asian ones, expressions that play out between people may matter more and tend to be kept mild, while in more independent cultures, such as the United States, inner experience may matter more, with a push toward greater pleasure and less displeasure.",
       "summaryMode": "llm",
-      "headline": "Group-focused cultures manage emotional displays; self-focused ones manage inner feelings",
+      "headline": "A review argues group-focused cultures may prioritize managing displays, while self-focused ones prioritize inner feelings",
       "plainSummary": "This is an argument from a review, not a report of one study: culture changes whether people focus on managing how feelings look or how they feel inside. In more interdependent cultures, such as many East Asian ones, expressions that play out between people may matter more and tend to be kept mild, while in more independent cultures, such as the United States, inner experience may matter more, with a push toward greater pleasure and less displeasure.",
       "bullets": [
         "This is a theoretical review, not a single experiment",
@@ -7413,7 +7413,7 @@
         "motivation"
       ],
       "summaryProvider": "llm",
-      "quickSummary": "Group-focused cultures manage emotional displays. Self-focused ones manage inner feelings.",
+      "quickSummary": "A review argues that group-focused cultures may manage displays first, and self-focused cultures may manage feelings on the inside.",
       "quickPoints": [
         "A review argument, not one new study",
         "Interdependent cultures tend to keep displays mild",
@@ -7592,7 +7592,7 @@
       "quickPoints": [
         "Adversity tracks weaker immunity and faster aging",
         "Depression enlarges inflammatory stress responses",
-        "Support and diet can change the path"
+        "Behavior and nutrition can change the path"
       ],
       "openAccess": {
         "isOa": false,
@@ -8081,7 +8081,7 @@
         "openMaterials": null,
         "preregistered": null
       },
-      "slug": "space-gesture-and-pictures-connect-memory-language-stories-and-design"
+      "slug": "a-career-retrospective-spans-spatial-thinking-gesture-pictures-language"
     },
     {
       "id": "W4414954077",
@@ -10548,7 +10548,7 @@
       "abstract": "The popularity of professional sports has increased exponentially in recent decades. Although prior social psychological research has emphasized how sports foster group identification and social bonding, we show that consuming sports-related content has an unintended cognitive consequence: strengthening zero-sum beliefs. Specifically, watching and following sports increases the belief that success inherently requires others to lose. Across two correlational studies (Studies 1 and 2, Ns = 788, 1,994), two experiments (Studies 3 and 4, Ns = 1,164, 585), and one longitudinal study (Study 5, N = 830) conducted in the United States and India, we find that watching and following sports is both correlationally and causally associated with zero-sum thinking. These effects extend beyond sports contexts to shape attitudes toward immigrants and a distributive (win-lose) orientation in negotiation. Together, our findings reveal how sports engagement can systematically influence social cognition and broader worldviews.",
       "abstractSource": "openalex",
       "headline": "Watching sports feeds the belief that one win requires another loss",
-      "plainSummary": "Following sports was tied to stronger zero-sum beliefs, the idea that success means someone else must lose, in surveys, experiments, and a year-long follow-up in the United States and India. Those beliefs also colored views of immigrants and a win-lose stance in negotiation.",
+      "plainSummary": "Following sports was tied to stronger zero-sum beliefs, the idea that success means someone else must lose, in surveys, experiments, and a longitudinal study in the United States and India. Those beliefs also colored views of immigrants and a win-lose stance in negotiation.",
       "bullets": [
         "Two surveys (788 and 1,994 people), two experiments (1,164 and 585 people), and one longitudinal study (830 people) were run in the United States and India.",
         "Watching and following sports was associated with zero-sum thinking both as a correlation and, in the experiments, as a cause.",
@@ -10612,7 +10612,7 @@
           "evidence": ""
         }
       },
-      "summary": "Following sports was tied to stronger zero-sum beliefs, the idea that success means someone else must lose, in surveys, experiments, and a year-long follow-up in the United States and India. Those beliefs also colored views of immigrants and a win-lose stance in negotiation.",
+      "summary": "Following sports was tied to stronger zero-sum beliefs, the idea that success means someone else must lose, in surveys, experiments, and a longitudinal study in the United States and India. Those beliefs also colored views of immigrants and a win-lose stance in negotiation.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "watching-sports-feeds-the-belief-that-one-win-requires-another-loss"
@@ -13823,7 +13823,7 @@
       "abstract": "Music is pervasive across human history, cultures, and development, yet its evolutionary origins remain unresolved due to the interplay of cultural and biological influences. We argue that identifying uniquely human musicality requires cross-primate comparative research that integrates rhythm and melody processing with exposure, computational principles, and intrinsic reward.",
       "abstractSource": "openalex",
       "headline": "Music's origins stay unclear without primate work on rhythm, melody, and reward",
-      "plainSummary": "Music runs through human history, many cultures, and childhood, but culture and biology are so mixed that its evolutionary source is still unsettled. What is special about human music, the argument says, needs comparisons with other primates that join beat and tune with exposure, computing principles, and inborn reward.",
+      "plainSummary": "Music runs through human history, many cultures, and childhood, but culture and biology are so mixed that its evolutionary source is still unsettled. What is special about human music, the argument says, needs comparisons with other primates that join beat and tune with exposure, computing principles, and intrinsic reward.",
       "bullets": [
         "The piece is an evolutionary argument, not a new experiment.",
         "Music is widespread across history, cultures, and development, yet cultural learning and biology are hard to pull apart.",
@@ -13836,7 +13836,7 @@
         "cognition",
         "perception"
       ],
-      "quickSummary": "Where music came from is still open, and studies of other primates on beat, tune, practice, and pleasure could narrow it.",
+      "quickSummary": "Where music came from is still open, and studies of other primates on beat, tune, exposure, and pleasure could narrow it.",
       "quickPoints": [
         "Culture and biology both shape music",
         "Human-only music needs primate comparisons",
@@ -13887,7 +13887,7 @@
           "evidence": ""
         }
       },
-      "summary": "Music runs through human history, many cultures, and childhood, but culture and biology are so mixed that its evolutionary source is still unsettled. What is special about human music, the argument says, needs comparisons with other primates that join beat and tune with exposure, computing principles, and inborn reward.",
+      "summary": "Music runs through human history, many cultures, and childhood, but culture and biology are so mixed that its evolutionary source is still unsettled. What is special about human music, the argument says, needs comparisons with other primates that join beat and tune with exposure, computing principles, and intrinsic reward.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "music-s-origins-stay-unclear-without-primate-work-on-rhythm-melody-and-r"
@@ -14893,10 +14893,10 @@
       "citationSource": "openalex",
       "abstract": "Language is often regarded as a defining trait of our species, but what are its core properties? In 1960, Hockett published 'The origin of speech' enumerating 13 design features presumed to be common to all languages, and which, taken together, separate language from other communication systems. Here. we review which features still hold true in light of new evidence from cognitive science, linguistics, animal cognition, and anthropology, and demonstrate how a revised understanding of language highlights three core aspects: that language is inherently multimodal and semiotically diverse; that it functions as a tool for semantic, pragmatic, and social inference, as well as facilitating categorization; and that the processes of interaction and transmission give rise to central design features of language.",
       "abstractSource": "openalex",
-      "summary": "A review checks a 1960 list of 13 design features once offered as the properties common to every language and missing from other communication systems. Drawing on how people think, how languages work, how other animals communicate, and how cultures differ, it argues that language uses many modes and kinds of signs, supports inference and categorization, and gains many of its core traits as people interact and pass it on.",
+      "summary": "A review checks a 1960 list of 13 design features once offered as properties common to every language that, as a group, mark language off from other communication systems. Drawing on how people think, how languages work, how other animals communicate, and how cultures differ, it argues that language uses many modes and kinds of signs, supports inference and categorization, and gains many of its core traits as people interact and pass it on.",
       "summaryMode": "llm",
       "headline": "Language stands out as multimodal, inferential, and shaped by being shared",
-      "plainSummary": "A review checks a 1960 list of 13 design features once offered as the properties common to every language and missing from other communication systems. Drawing on how people think, how languages work, how other animals communicate, and how cultures differ, it argues that language uses many modes and kinds of signs, supports inference and categorization, and gains many of its core traits as people interact and pass it on.",
+      "plainSummary": "A review checks a 1960 list of 13 design features once offered as properties common to every language that, as a group, mark language off from other communication systems. Drawing on how people think, how languages work, how other animals communicate, and how cultures differ, it argues that language uses many modes and kinds of signs, supports inference and categorization, and gains many of its core traits as people interact and pass it on.",
       "bullets": [
         "Review of which classic design features still hold, not a new experiment",
         "Hockett's 1960 list named 13 properties meant to separate language from other communication",
@@ -14984,7 +14984,7 @@
       "abstractSource": "openalex",
       "summary": "A review says earlier work that tied empathy to neurodiverse and clinical conditions often produced contradictory results and a deficit-focused story, because it overlooked how understanding others and being moved by them interact. The imbalance between those two sides inside one person is tied, in the evidence so far, to autistic traits and to mental health, and the piece discusses possible mechanisms.",
       "summaryMode": "llm",
-      "headline": "A gap between feeling and understanding others tracks traits and mental health",
+      "headline": "A gap between feeling and understanding others tracks autistic traits and mental health",
       "plainSummary": "A review says earlier work that tied empathy to neurodiverse and clinical conditions often produced contradictory results and a deficit-focused story, because it overlooked how understanding others and being moved by them interact. The imbalance between those two sides inside one person is tied, in the evidence so far, to autistic traits and to mental health, and the piece discusses possible mechanisms.",
       "bullets": [
         "Conceptual review and evidence synthesis, not a single experiment",
@@ -15006,7 +15006,7 @@
       "quickPoints": [
         "Earlier studies produced mixed deficit-focused results",
         "They missed how the two empathy sides interact",
-        "The imbalance tracks traits and mental health"
+        "The imbalance tracks autistic traits and mental health"
       ],
       "studyDetails": {
         "approach": {
@@ -15606,7 +15606,7 @@
         "The interactions are complex enough that the developmental mechanisms are hard to identify.",
         "In other areas of neurobiology, mathematical models of hidden biological mechanisms have connected observations with theory.",
         "The proposed move is to specify brain development as mathematically defined processes that operate under physical constraints.",
-        "Examples and a broader set of ingredients are still needed as the field looks for computational accounts of system-wide development."
+        "The article provides examples and outlines further ingredients the field still needs for computational accounts of development across a whole system."
       ],
       "tags": [
         "neuroscience",
@@ -16958,11 +16958,11 @@
         "language",
         "methods"
       ],
-      "quickSummary": "To change an emotion, a person has to come up with a specific move, and the usual stage models skip that step.",
+      "quickSummary": "A proposed framework says changing an emotion includes inventing a specific move, a step that usual stage models leave out.",
       "quickPoints": [
         "Context changes how feelings get regulated",
-        "Standard models stop at choosing a strategy",
-        "Inventing the tactic is its own stage"
+        "Standard stage models omit generating tactics",
+        "A proposed framework adds tactic generation"
       ],
       "openAccess": {
         "isOa": true,
@@ -17832,7 +17832,7 @@
       "citationSource": "openalex",
       "abstract": "How much of what we see is imagined? Perception is a constructive process, supplementing the information available in sensory inputs to build representations of the world, as when one perceives a cat behind a chain-link fence as a whole, intact object, though it produces only a fragmented image on the eye. A recent movement in cognitive science and the philosophy of mind argues that mental imagery supplies much of the material for constructing perceptual representations-filling in the missing parts of the cat, for instance. On this \"Constitutive View\" of imagery's role in perception, perceptual representations routinely contain elements of mental imagery. This view rests on an expansive conception of what mental imagery is: roughly, imagery consists in perceptual processing that is not directly connected to sensory inputs. We challenge the Constitutive View. First, we argue that the expansive conception of imagery on which the view relies is problematic, for it fails to capture a unified psychological kind. We then consider whether phenomena such as perceptual completion, in which the occluded parts of the cat are \"filled in,\" support the Constitutive View. We argue that there is little explanatory utility in construing perceptual completion as a form of imagery. The constructive character of perception, we suggest, is best understood on its own terms, rather than by reference to imagery.",
       "abstractSource": "openalex",
-      "headline": "Filling in a partly hidden object is seeing, not mental imagery",
+      "headline": "Filling in a partly hidden object is better viewed as perception, not mental imagery",
       "plainSummary": "Perception builds a world from incomplete input, as when a cat behind a fence is taken as a whole animal even though the eye gets only fragments. A recent claim says mental imagery supplies the missing pieces, but the essay argues that this stretches the meaning of imagery and that completion is better described as perception on its own.",
       "bullets": [
         "The essay challenges the Constitutive View, which holds that perceptual representations routinely contain imagery.",
@@ -17847,9 +17847,9 @@
       ],
       "quickSummary": "We build whole objects from partial input, and calling that filling-in mental imagery does not explain the building.",
       "quickPoints": [
-        "Vision constructs wholes from partial input",
+        "Perception builds wholes from partial input",
         "A very wide definition of imagery fails",
-        "Completion stays a fact about seeing"
+        "Essay argues completion is perception, not imagery"
       ],
       "openAccess": {
         "isOa": true,
@@ -21749,7 +21749,7 @@
       "quickPoints": [
         "191 proposals were tested in a broad grammar database",
         "Shared ancestry and neighbors were allowed for",
-        "Most patterns that held involve word order"
+        "Most supported patterns involve word order or hierarchy"
       ],
       "studyDetails": {
         "approach": {
@@ -22306,7 +22306,7 @@
         "anxiety",
         "social"
       ],
-      "quickSummary": "Rough childhoods connect to later substance dependence largely through mood and anxiety problems, and genes change how strong that link is.",
+      "quickSummary": "Rough childhoods connect to substance dependence more through mood and anxiety than the reverse, and genetic risk alters how strong that link is.",
       "quickPoints": [
         "12,668 people, with genes in a subset",
         "Mood and anxiety carried the larger path",
@@ -27549,7 +27549,7 @@
         "openMaterials": null,
         "preregistered": null
       },
-      "slug": "picturing-written-words-goes-with-looser-links-across-different-meanings"
+      "slug": "picturing-written-words-goes-with-stronger-links-across-different-meanin"
     },
     {
       "id": "W4412621460",
@@ -27570,8 +27570,8 @@
       "citationSource": "openalex",
       "abstract": "Discrimination is the unjust treatment of people based on their group membership, and detecting discrimination is a necessary first step in countering it. Attributions to discrimination have often been conceptualized in terms of signal detection theory, with researchers speculating about the role of sensitivity (i.e., observers' ability to recognize discrimination) and response bias (i.e., their tendency to judge that discrimination is present) in observers' judgments. Here, we take a first step toward moving beyond conceptual applications to empirical signal detection theory analyses of attributions to discrimination across five studies examining judgments about gender discrimination in corporate pay raise decisions. We find that prototypes (Studies 1-3) and their alignment with the actual pattern of decisions (Studies 2-4) inform observers' response bias, reflecting differences in their attribution of unfair outcomes to discrimination (Study 5). In contrast, the extent of harm caused by discriminatory outcomes exerts a small effect on sensitivity and a large effect on response bias (Studies 1-3), which reflects observers' determination of a fair standard for decisions (Study 5). Theoretically, the present work contributes to the causal analysis of central factors shaping attributions to discrimination. Specifically, we shed light on whether effects of these factors are mediated by response bias or sensitivity, and assess their causal origin in either the application of a merit standard or attributional processing.",
       "abstractSource": "openalex",
-      "headline": "Calls of gender pay discrimination depend more on a yes-bias than on detection skill",
-      "plainSummary": "Across five studies of corporate pay-raise decisions, whether observers called an outcome gender discrimination depended more on a leaning to say discrimination was present than on how sharply they could detect it. Mental prototypes of discrimination, how well those prototypes matched the real pattern, and how much harm was done all shifted that leaning.",
+      "headline": "Prototypes, their match, and harm shift gender-pay calls mainly through response bias",
+      "plainSummary": "Five studies of corporate pay-raise decisions found that prototypes of discrimination, how closely those prototypes matched the real pattern, and the extent of harm changed whether observers called an outcome discriminatory. Those factors worked mainly by shifting response bias, the threshold for saying discrimination was present, rather than by changing detection sensitivity.",
       "bullets": [
         "Five studies used signal detection analysis on judgments of gender discrimination in corporate pay raises.",
         "Prototypes of discrimination, studied in the first three studies, and their match to the actual pattern of decisions, studied in studies two through four, informed response bias.",
@@ -27586,7 +27586,7 @@
         "cognition",
         "clinical"
       ],
-      "quickSummary": "Spotting gender bias in pay is not only about seeing it clearly. Ready-made pictures of discrimination, and the size of the harm, push people toward calling an outcome discriminatory.",
+      "quickSummary": "Across five pay-raise studies, prototypes, how well they fit the decisions, and the size of the harm shaped discrimination calls mainly by shifting response bias rather than detection skill.",
       "quickPoints": [
         "Five studies of pay-raise judgments",
         "Prototypes shifted the yes leaning",
@@ -27637,10 +27637,10 @@
           "evidence": ""
         }
       },
-      "summary": "Across five studies of corporate pay-raise decisions, whether observers called an outcome gender discrimination depended more on a leaning to say discrimination was present than on how sharply they could detect it. Mental prototypes of discrimination, how well those prototypes matched the real pattern, and how much harm was done all shifted that leaning.",
+      "summary": "Five studies of corporate pay-raise decisions found that prototypes of discrimination, how closely those prototypes matched the real pattern, and the extent of harm changed whether observers called an outcome discriminatory. Those factors worked mainly by shifting response bias, the threshold for saying discrimination was present, rather than by changing detection sensitivity.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "calls-of-gender-pay-discrimination-depend-more-on-a-yes-bias-than-on-det"
+      "slug": "prototypes-their-match-and-harm-shift-gender-pay-calls-mainly-through-re"
     },
     {
       "id": "W4414252528",
@@ -29558,7 +29558,7 @@
       "citationSource": "openalex",
       "abstract": "Human adolescence is characterized by a suite of changes in decision-making and emotional regulation that promote risky and impulsive behavior. Accumulating evidence suggests that behavioral and physiological shifts seen in human adolescence are shared by some primates, yet it is unclear if the same cognitive mechanisms are recruited. We examined developmental changes in risky choice, intertemporal choice, and emotional responses to decision outcomes in chimpanzees, our closest-living relatives. We found that adolescent chimpanzees were more risk-seeking than adults, as in humans. However, chimpanzees showed no developmental change in intertemporal choice, unlike humans, although younger chimpanzees did exhibit elevated emotional reactivity to waiting compared to adults. Comparisons of cortisol and testosterone indicated robust age-related variation in these biomarkers, and patterns of individual differences in choices, emotional reactivity, and hormones also supported a developmental dissociation between risk and choice impulsivity. These results show that some but not all core features of human adolescent decision-making are shared with chimpanzees.",
       "abstractSource": "openalex",
-      "headline": "Adolescent chimpanzees take more risks than adults but do not grow more impatient with age",
+      "headline": "Adolescent chimpanzees take more risks than adults, but waiting choices do not shift with age",
       "plainSummary": "Like human teenagers, adolescent chimpanzees chose risky options more than adults did. Unlike humans, they showed no age change in intertemporal choice, decisions about rewards over time, even though younger apes reacted more emotionally to waiting and cortisol and testosterone varied strongly with age.",
       "bullets": [
         "The study measured risky choice, intertemporal choice, and emotional responses to decision outcomes in chimpanzees.",
@@ -29627,7 +29627,7 @@
       "summary": "Like human teenagers, adolescent chimpanzees chose risky options more than adults did. Unlike humans, they showed no age change in intertemporal choice, decisions about rewards over time, even though younger apes reacted more emotionally to waiting and cortisol and testosterone varied strongly with age.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "adolescent-chimpanzees-take-more-risks-than-adults-but-do-not-grow-more"
+      "slug": "adolescent-chimpanzees-take-more-risks-than-adults-but-waiting-choices-d"
     },
     {
       "id": "W4307429707",
@@ -30735,7 +30735,7 @@
       "abstractSource": "openalex",
       "summary": "A position piece rather than a single experiment presents a free computer-vision workflow for turning ordinary video into body-movement time series, studying the timing of interactions between two people, and masking recordings so they can be archived with more privacy. It illustrates the workflow with sibling pairs cooperating on a task in more than one culture and with infants and caregivers in free play followed over time.",
       "summaryMode": "llm",
-      "headline": "An open video pipeline tracks two-person movement and can hide faces",
+      "headline": "An open video pipeline tracks two-person movement and can mask recordings for privacy",
       "plainSummary": "A position piece rather than a single experiment presents a free computer-vision workflow for turning ordinary video into body-movement time series, studying the timing of interactions between two people, and masking recordings so they can be archived with more privacy. It illustrates the workflow with sibling pairs cooperating on a task in more than one culture and with infants and caregivers in free play followed over time.",
       "bullets": [
         "Argues that hand-coding of behavior is costly and open to bias from coding schemes and from human raters",
@@ -30803,7 +30803,7 @@
         "openMaterials": null,
         "preregistered": null
       },
-      "slug": "an-open-video-pipeline-tracks-two-person-movement-and-can-hide-faces"
+      "slug": "an-open-video-pipeline-tracks-two-person-movement-and-can-mask-recording"
     },
     {
       "id": "W7115032682",
@@ -34713,7 +34713,7 @@
       "citationSource": "openalex",
       "abstract": "People increasingly live their lives online, which means that their identities are increasingly constituted by and displayed through their activities on digital platforms. Existing theorizing about the psychology of digital identity has emphasized the social roles that people perceive and aim to verify online. These accounts can explain how digital identities are shaped by the social environment but not how they come together to create social life online. Moreover, there are unique features of digital identities, imposed by the digital platforms on which they are enacted, that cannot be accounted for by existing theories of offline social identity. To address these limitations, in the current article we propose a social digital identity theory that outlines how a person's digital identity is shaped by their online and offline group memberships, as well as the implications of this psychological process for the well-being and performance of both individuals and groups. In outlining this theory, we aim to extend theorizing around social identity and digital identity by integrating these fields within a framework that recognizes and helps us better understand the merging of online and offline life.",
       "abstractSource": "openalex",
-      "headline": "Online and offline groups jointly build a digital identity",
+      "headline": "A proposed theory links digital identity to online and offline groups",
       "plainSummary": "As more of life happens on platforms, who someone is online is formed by what they do there, and older accounts miss how those identities add up to social life. A proposed theory says memberships in online and offline groups shape that identity, with effects on well-being and performance for both people and groups.",
       "bullets": [
         "Existing accounts emphasize social roles people perceive and try to verify online.",
@@ -34727,11 +34727,11 @@
         "social",
         "wellbeing"
       ],
-      "quickSummary": "Group ties on both sides of the screen shape who you are online and how you fare.",
+      "quickSummary": "A proposed theory argues that group ties on both sides of the screen shape who you are online and how you fare.",
       "quickPoints": [
         "Roles alone miss online social life",
         "Platforms add features of their own",
-        "Groups affect well-being and performance"
+        "Proposed effects on well-being and performance"
       ],
       "openAccess": {
         "isOa": true,
@@ -40366,7 +40366,7 @@
       "abstract": "Humans show an impressive ability to plan over complex situations and environments. A classic approach to explaining such planning has been tree-search algorithms which search through alternative state sequences for the most efficient path through states. However, this approach fails when the number of states is large due to the time to compute all possible sequences. Hierarchical route planning has been proposed as an alternative, offering a computationally efficient mechanism in which the representation of the environment is segregated into clusters. Current evidence for hierarchical planning comes from experimentally created environments which have clearly defined boundaries and far fewer states than the real-world. To test for real-world hierarchical planning we exploited the capacity of London licensed taxi drivers to use their memory to construct a street by street plan across London, UK (>26,000 streets). The time to recall each successive street name was treated as the response time, with a rapid average of 1.8 s between each street. In support of hierarchical planning we find that the clustered structure of London's regions impacts the response times, with minimal impact of the distance across the street network (as would be predicted by tree-search). We also find that changing direction during the plan (e.g. turning left or right) is associated with delayed response times. Thus, our results provide real-world evidence for how humans structure planning over a very large number of states, and give a measure of human expertise in planning.",
       "abstractSource": "openalex",
       "headline": "London taxi drivers plan big routes by neighborhood, not street distance",
-      "plainSummary": "Licensed London cab drivers named every street in routes across a map of more than 26,000 streets, taking about 1.8 seconds per name. Pauses grew at district borders and at turns, while the distance to the next street barely mattered, which fits planning in clusters rather than searching every path.",
+      "plainSummary": "Licensed London cab drivers named every street in routes across a map of more than 26,000 streets, taking about 1.8 seconds per name. Pauses grew at district borders and at turns, while distance across the street network barely mattered, which fits planning in clusters rather than searching every path.",
       "bullets": [
         "Licensed London taxi drivers recalled street-by-street plans across more than 26,000 streets.",
         "The gap before each next street name averaged about 1.8 seconds.",
@@ -40381,7 +40381,7 @@
       ],
       "quickSummary": "Cab drivers recall London in chunks: borders and turns slow them, raw distance does not.",
       "quickPoints": [
-        "Routes spanned over 26,000 streets",
+        "London's network has over 26,000 streets",
         "About 1.8 seconds per street name",
         "Clusters and turns slowed recall"
       ],
@@ -40430,7 +40430,7 @@
           "evidence": ""
         }
       },
-      "summary": "Licensed London cab drivers named every street in routes across a map of more than 26,000 streets, taking about 1.8 seconds per name. Pauses grew at district borders and at turns, while the distance to the next street barely mattered, which fits planning in clusters rather than searching every path.",
+      "summary": "Licensed London cab drivers named every street in routes across a map of more than 26,000 streets, taking about 1.8 seconds per name. Pauses grew at district borders and at turns, while distance across the street network barely mattered, which fits planning in clusters rather than searching every path.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "london-taxi-drivers-plan-big-routes-by-neighborhood-not-street-distance"
@@ -48145,7 +48145,7 @@
         "emotion",
         "methods"
       ],
-      "quickSummary": "Prevention lessons in the teen years reached grandchildren's generation through problem-solving and the home those adults later made.",
+      "quickSummary": "Prevention lessons in the teen years reached the next generation through problem-solving and the home those adults later made.",
       "quickPoints": [
         "395 parents from a teen prevention trial",
         "Problem-solving linked to later home life",
@@ -48535,7 +48535,7 @@
       "quickPoints": [
         "101 toddlers in Poland and Norway",
         "Mouth beats eyes at both ages",
-        "Bigger vocabularies aid unfamiliar speech"
+        "Bigger vocabularies tracked mouth-looking in unfamiliar speech"
       ],
       "openAccess": {
         "isOa": true,
@@ -49177,11 +49177,11 @@
         "social",
         "cognition"
       ],
-      "quickSummary": "At every age, forgiving is seen as the kinder aftermath, and people grow less rosy about punishment as they get older.",
+      "quickSummary": "At every age, forgiving is seen as the kinder aftermath, and people grow less rosy about punishment or doing nothing as they get older.",
       "quickPoints": [
         "544 people from childhood to adulthood",
         "Forgiving beat punishment and doing nothing",
-        "Optimism dropped most for punishment"
+        "Optimism dropped most for punishment and inaction"
       ],
       "openAccess": {
         "isOa": true,
@@ -49705,7 +49705,7 @@
       "abstract": "Using month-long daily diary data collected between 2019 and 2020 among 99 dyads of Canadian parents (58.6% White, Mage = 43.5, 69.7% female) and adolescents (51.5% White, Mage = 14.6, 53.5% female) from middle to high socioeconomic status families, this study investigated parents' and adolescents' daily shared and unique perceptions of parental psychological control and adolescent emotional problems at within- and between-family level, and examined their cross-day associations. Multilevel multi-trait multi-method confirmatory factor analysis revealed both convergence and divergence across parent-adolescent perceptions at the within level, but no convergence at the between level. Dynamic structural equation modeling revealed cross-day associations across different perspectives of parenting and adolescent behaviors. Findings contribute novel knowledge to understanding parent-child daily interactions with a multi-informant approach.",
       "abstractSource": "openalex",
       "headline": "Parents and teens often disagree day to day about controlling parenting",
-      "plainSummary": "Canadian parents and teenagers kept a month of daily notes on psychological control and the teen's emotional problems. Within a day their views sometimes matched and sometimes split, families did not share one stable picture, and one day's parenting view was linked with teen behavior the next day.",
+      "plainSummary": "Canadian parents and teenagers kept a month of daily notes on psychological control and the teen's emotional problems. Within a day their views sometimes matched and sometimes split, families did not share one stable picture, and cross-day links appeared between parenting perspectives and teen behavior.",
       "bullets": [
         "99 Canadian parent-teen pairs from middle to high income families kept diaries in 2019 and 2020",
         "Parents averaged 43.5 years and about 70 percent were women; teens averaged 14.6 years and about 54 percent were girls",
@@ -49772,7 +49772,7 @@
           "evidence": ""
         }
       },
-      "summary": "Canadian parents and teenagers kept a month of daily notes on psychological control and the teen's emotional problems. Within a day their views sometimes matched and sometimes split, families did not share one stable picture, and one day's parenting view was linked with teen behavior the next day.",
+      "summary": "Canadian parents and teenagers kept a month of daily notes on psychological control and the teen's emotional problems. Within a day their views sometimes matched and sometimes split, families did not share one stable picture, and cross-day links appeared between parenting perspectives and teen behavior.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "parents-and-teens-often-disagree-day-to-day-about-controlling-parenting"
@@ -51498,11 +51498,11 @@
         "anxiety",
         "emotion"
       ],
-      "quickSummary": "For teens already in care, an illness identity is not one thing. Agency and stigma help decide whether it helps or hurts.",
+      "quickSummary": "Among teens with internalizing disorders, most in treatment, illness identity took varied forms tied to life context and factors like agency and stigma.",
       "quickPoints": [
         "69 Dutch teens with internalizing disorders",
         "Most were already in treatment",
-        "Agency and stigma shaped that identity"
+        "Linked to factors like agency and stigma"
       ],
       "openAccess": {
         "isOa": true,
@@ -52045,10 +52045,10 @@
       "citationSource": "openalex",
       "abstract": "Sexual minority women and gender diverse (SMWGD) individuals are at elevated risk for alcohol and cannabis use disorders compared with cisgender, heterosexual women. This has been attributed to the unique stressors that SMWGD experience (i.e., sexual minority stress); however, recent studies have found mixed evidence for a link between sexual minority stress and substance use. The current manuscript introduces and tests a novel theoretical model derived from integrating minority stress theory and the multistage model of drug addiction to explain these mixed findings. We used data from a 30-day ecological momentary assessment (EMA) study of substance use among SMWGD to determine whether event-level associations between enacted stigma (bias from others) and same-/next-day alcohol and cannabis use are dependent on an individual's typical pattern of substance use (e.g., frequency, quantity, motives, and substance use disorder [SUD] symptoms). Findings indicate that enacted stigma predicted an increased likelihood of alcohol and cannabis use among those who used frequently and those who had a probable alcohol or cannabis use disorder and predicted a decreased likelihood of use among those who used less frequently. Enacted stigma also predicted cannabis (but not alcohol) use among those who reported high coping motives for use. Findings provide initial evidence in support of an integrated model of minority stress theory and the multistage model of drug addiction. Findings suggest that alcohol and cannabis use disorder interventions for SMWGD would benefit from addressing sexual minority stress and coping skill-building.",
       "abstractSource": "openalex",
-      "headline": "Stigma raised substance use for heavy users and lowered it for light users",
+      "headline": "Among sexual minority women and gender-diverse people, stigma raised use for heavy users and lowered it for light users",
       "plainSummary": "Across a month of phone check-ins, stigma directed at sexual minority women and gender-diverse people made alcohol and cannabis use more likely that day or the next among people who already used often or likely had a use disorder, and less likely among people who used rarely. Strong motives to cope with cannabis also linked that stigma to cannabis, but not to drinking.",
       "bullets": [
-        "A 30-day momentary study tested whether enacted stigma predicted same-day or next-day alcohol and cannabis use",
+        "A 30-day momentary study of sexual minority women and gender-diverse people tested whether enacted stigma predicted same-day or next-day alcohol and cannabis use",
         "The link was expected to depend on typical frequency, quantity, motives, and substance-use-disorder symptoms",
         "Stigma predicted more use among frequent users and people with a probable alcohol or cannabis use disorder",
         "Stigma predicted less use among people who used less frequently",
@@ -52061,9 +52061,9 @@
         "bias",
         "methods"
       ],
-      "quickSummary": "Bias from other people pushed drinking and cannabis up for people who already used a lot, and down for people who rarely used.",
+      "quickSummary": "For sexual minority women and gender-diverse people, bias from others pushed drinking and cannabis up for heavy users and down for light users.",
       "quickPoints": [
-        "Month of check-ins on stigma and use",
+        "Check-ins with sexual minority women and gender-diverse people",
         "Heavy users used more after stigma",
         "Coping motives tied stigma to cannabis"
       ],
@@ -54321,7 +54321,7 @@
         "depression",
         "anxiety"
       ],
-      "quickSummary": "After shared overlap is pulled out, trauma, depression, and anxiety each connect to particular tech habits and a few drugs.",
+      "quickSummary": "After shared overlap is pulled out, trauma and depression connect to specific tech habits and a few drugs, while anxiety links uniquely to smartphone use.",
       "quickPoints": [
         "4002 Israeli adults in a network model",
         "PTSD linked to phones, media, and pills",
@@ -61722,7 +61722,7 @@
       "abstract": "BACKGROUND: Clinical course in attention-deficit/hyperactivity disorder (ADHD) is highly heterogeneous with respect to both core symptoms and associated features and impairment. Onset of comorbid anxiety and mood disorders during later childhood and adolescence is one critical aspect of divergent outcomes in ADHD. Characterizing heterogeneity in onset of anxiety and depression and identifying prospective predictors of these divergent courses may facilitate early identification of the children most at risk. METHODS: A total of 849 children recruited for a case-control study of ADHD development, aged 7-12 years at baseline, completed up to six annual waves of comprehensive clinical and cognitive assessment, including multi-informant behavior ratings, parent semi-structured clinical diagnostic interviews, and measures of executive function (EF). Latent class growth curve analyses (LCGAs) characterized patterns of anxiety and depression over time. Trajectories were predicted from baseline parent-rated child temperament, lab-measured child EF, coded parental criticism, and child-reported self-blame for inter-parental conflict. RESULTS: Latent class growth curve analyses separately identified three trajectories for anxiety and three for depression: persistently high, persistently low, and increasing. Temperamental fear/sadness and irritability were independent predictors that interacted with family characteristics. Baseline parental criticism and self-blame for inter-parental conflict exerted influence but only in the context of low temperamental risk. Better baseline child working memory was associated with delayed onset of depression. CONCLUSIONS: The interaction of baseline child emotional features with EF or family environment predicted divergent courses of both anxiety and depression from middle-childhood to mid-adolescence. Results suggest modifiable risk factors associated with prospective differences in long-term outcomes.",
       "abstractSource": "openalex",
       "headline": "Temperament and family climate forecast later anxiety and depression in ADHD",
-      "plainSummary": "Yearly visits with 849 children, first seen at ages 7 to 12, traced three courses for anxiety and three for low mood: staying high, staying low, or climbing. Fear, sadness, and irritability were strong early markers, and memory skill plus parental criticism or self-blame about parents' fights helped separate the courses when that emotional risk was low.",
+      "plainSummary": "Yearly visits with 849 children, first seen at ages 7 to 12, traced three courses for anxiety and three for low mood: staying high, staying low, or climbing. Fear, sadness, and irritability were strong early markers, parental criticism and self-blame about parents' fights mattered only when that emotional risk was low, and better working memory lined up with a delayed onset of depression.",
       "bullets": [
         "Children recruited for an ADHD case-control study completed up to six annual waves of clinical interviews, behavior ratings, and executive-function tests.",
         "Latent class growth models separately found persistently high, persistently low, and increasing trajectories for anxiety and for depression.",
@@ -61742,7 +61742,7 @@
       "quickPoints": [
         "Three courses for anxiety and mood",
         "Fear and irritability were early signals",
-        "Better memory came with later depression"
+        "Better memory linked to delayed depression onset"
       ],
       "openAccess": {
         "isOa": true,
@@ -61789,7 +61789,7 @@
           "evidence": ""
         }
       },
-      "summary": "Yearly visits with 849 children, first seen at ages 7 to 12, traced three courses for anxiety and three for low mood: staying high, staying low, or climbing. Fear, sadness, and irritability were strong early markers, and memory skill plus parental criticism or self-blame about parents' fights helped separate the courses when that emotional risk was low.",
+      "summary": "Yearly visits with 849 children, first seen at ages 7 to 12, traced three courses for anxiety and three for low mood: staying high, staying low, or climbing. Fear, sadness, and irritability were strong early markers, parental criticism and self-blame about parents' fights mattered only when that emotional risk was low, and better working memory lined up with a delayed onset of depression.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "temperament-and-family-climate-forecast-later-anxiety-and-depression-in"
@@ -62664,7 +62664,7 @@
       "citationSource": "openalex",
       "abstract": "Autistic adults face higher rates of loneliness and depression than non-autistic adults. Self-compassion may offer a protective buffer against mental health difficulties, but its measurement validity and interaction with loneliness have not been studied in autistic populations. This two-part study examined (1) the dimensional structure of the Self-Compassion Scale (SCS) in a global sample of autistic (n = 377) and non-autistic (n = 196) adults, and (2) whether self-compassion moderates the relationship between loneliness and depression in both groups. Confirmatory factor analyses tested multiple models of the SCS, and multigroup regression models tested moderation effects using loneliness and depression scores. The SCS was best represented by two factors-compassionate and uncompassionate self-responding-in both autistic and non-autistic groups. Measurement invariance was supported. In moderation analyses, uncompassionate self-responding significantly moderated the relationship between loneliness and depressive symptoms among non-autistic adults, but not autistic adults. Uncompassionate self-responding was significantly associated with greater depression symptoms in both groups. These findings support using a two-factor structure of the SCS in autistic samples and suggest that reducing uncompassionate self-responding may benefit mental health broadly. However, self-compassion did not buffer the loneliness-depression link for autistic adults, highlighting the need for alternative protective factors tailored to this population.",
       "abstractSource": "openalex",
-      "headline": "Harsh self-talk tracked depression but did not ease loneliness in autism",
+      "headline": "Harsh self-talk tracked depression, and self-compassion did not buffer the loneliness-depression link in autism",
       "plainSummary": "A self-compassion questionnaire fit the same two parts, kind responding and harsh responding, in 377 autistic adults and 196 adults who were not autistic. Harsh responding went with more depression in both groups, but it changed the loneliness-to-depression relationship only among the non-autistic adults.",
       "bullets": [
         "Confirmatory factor analyses supported two factors, compassionate and uncompassionate self-responding, and measurement invariance held across groups.",
@@ -62735,7 +62735,7 @@
       "summary": "A self-compassion questionnaire fit the same two parts, kind responding and harsh responding, in 377 autistic adults and 196 adults who were not autistic. Harsh responding went with more depression in both groups, but it changed the loneliness-to-depression relationship only among the non-autistic adults.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "harsh-self-talk-tracked-depression-but-did-not-ease-loneliness-in-autism"
+      "slug": "harsh-self-talk-tracked-depression-and-self-compassion-did-not-buffer-th"
     },
     {
       "id": "W4411066868",
@@ -64164,7 +64164,7 @@
       "abstract": "OBJECTIVE: Although inattention symptoms have been previously linked to cognitive performance in younger samples, few studies have examined links between ADHD symptoms and cognitive performance for middle aged and older adults. METHODS: In this study, we drew from a nationally representative sample from the Health and Retirement Study (HRS) of ~1,400 middle to older adults (Mage = 66.9, SD = 8.4; 41.4% male; 60.7% White) who completed a set of cognitive measures and an ADHD symptomatology questionnaire in the 2016 Wave of the HRS. A multigroup path model was run by examining the association between self-reported ADHD symptom subscale scores for inattention and hyperactivity/impulsivity as well as self-reported depressive symptoms and cognitive outcomes across three groups: middle age, young-old, and middle-old. RESULTS: Inattention symptoms were significantly associated with Serial 7s and Immediate Recall, however the constrained model was the best fitting model, suggesting no differences in the associations between self-reported inattention symptoms and cognitive outcomes by age. CONCLUSION: These results are consistent with previous work on the links between ADHD symptoms and cognitive performance in younger populations and add to the literature on ADHD in later life. This may have implications for clinicians and practitioners as well as future research on older adults with ADHD.",
       "abstractSource": "openalex",
       "headline": "Inattention in later life tracks serial sevens and immediate recall",
-      "plainSummary": "Among roughly 1,400 people in a national retirement study, average age about 67, self-reported inattention lined up with weaker serial subtraction and weaker immediate memory. That pattern looked the same from middle age through the older groups.",
+      "plainSummary": "Among roughly 1,400 people in a national retirement study, average age about 67, self-reported inattention was linked to Serial 7s and immediate recall. That pattern looked the same from middle age through the older groups.",
       "bullets": [
         "Participants came from the 2016 Health and Retirement Study and were 41.4 percent male and 60.7 percent White, with a mean age of 66.9.",
         "A multigroup path model included inattention, hyperactivity or impulsivity, and depressive symptoms across middle age, young-old, and middle-old adults.",
@@ -64179,7 +64179,7 @@
         "depression",
         "health"
       ],
-      "quickSummary": "Focus problems in middle and older age went with poorer counting and short-term memory. Splitting people by age did not change those links.",
+      "quickSummary": "Focus problems in middle and older age were tied to Serial 7s and immediate-recall scores. Splitting people by age did not change those links.",
       "quickPoints": [
         "National sample near age 67",
         "Two thinking scores tracked inattention",
@@ -64230,7 +64230,7 @@
           "evidence": ""
         }
       },
-      "summary": "Among roughly 1,400 people in a national retirement study, average age about 67, self-reported inattention lined up with weaker serial subtraction and weaker immediate memory. That pattern looked the same from middle age through the older groups.",
+      "summary": "Among roughly 1,400 people in a national retirement study, average age about 67, self-reported inattention was linked to Serial 7s and immediate recall. That pattern looked the same from middle age through the older groups.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "inattention-in-later-life-tracks-serial-sevens-and-immediate-recall"
@@ -64451,11 +64451,11 @@
         "adhd",
         "psychiatry"
       ],
-      "quickSummary": "A small share of Korean adults flagged for ADHD symptoms also described a harder emotional and social life during the pandemic. The youngest adults carried more alcohol, depression, and gaming problems.",
+      "quickSummary": "A small share of Korean adults flagged for ADHD symptoms also described a harder emotional and social life during the pandemic. Adults ages 18 to 29 with ADHD symptoms also had high rates of alcohol, depression, and gaming problems.",
       "quickPoints": [
         "Screen rate was 3.1 percent",
         "Loneliness up, satisfaction down",
-        "Ages 18 to 29 looked hardest hit"
+        "High comorbidity in ages 18 to 29"
       ],
       "openAccess": {
         "isOa": false,
@@ -65416,7 +65416,7 @@
       "citationSource": "openalex",
       "abstract": "Importance: Head-to-head comparisons of evidence-based treatments for borderline personality disorder (BPD), including dialectical behavior therapy (DBT) and schema therapy (ST), remain scarce, despite their widely recognized relevance. Objective: To compare the effectiveness of DBT and ST in a multicenter trial among outpatients with BPD. Design, Setting, and Participants: This 3-year multicenter superiority randomized clinical trial (RCT), part of the BOOTS (Borderline Optimal Treatment Selection) project, was conducted between January 2019 and April 2025. The trial was conducted in 9 Dutch outpatient centers among individuals aged 18 to 65 years with BPD. Assessments were administered by assessors blinded to treatment allocation. Interventions: Participants were randomized to DBT or ST via computerized covariate-adaptive randomization accounting for sex and BPD severity. Both treatments were delivered over 2 years in a combined group-individual format. Main Outcomes and Measures: The primary outcome was the rate of change in DSM-5 BPD severity from baseline to 1-year posttreatment follow-up (3 years after baseline), assessed by the Borderline Personality Disorder Severity Index, fifth version (BPDSI-5) total score. Secondary outcomes included DSM-5 BPD criteria, general symptom severity, functioning, quality of life, well-being, sleep problems, and treatment dropout. Results: Of 204 participants (172 female [84.3%]; mean [SD] age, 32.21 [9.57] years), 95 (46.6%) received DBT and 109 (53.4%) received ST. Intention-to-treat analysis revealed no significant difference between DBT and ST in reducing BPD severity (P =.27, r = 0.09), with large improvements in both treatments. At 36-month follow-up, the estimated mean difference was -1.09 on the BPDSI-5 (Cohen d = 0.15; 95% CI, -0.17 to 0.47). No significant differences between treatments were observed on any secondary outcome, with marked improvements over time in both treatments. Dropout did not differ significantly (DBT: 34% at 1 year, 52% at 2 years; ST: 29% at 1 year, 46% at 2 years). Conclusions and Relevance: This multicenter RCT found no significant differences in effectiveness between DBT and ST for outpatients with BPD, with substantial improvements across outcomes. Future research is warranted to assess equivalence and to determine which treatment works best for whom and why. Trial Registration: https://onderzoekmetmensen.nl Identifier: NL-OMON49443.",
       "abstractSource": "openalex",
-      "headline": "Dialectical behavior therapy and schema therapy helped borderline symptoms equally",
+      "headline": "Dialectical behavior therapy and schema therapy showed similar borderline symptom gains",
       "plainSummary": "In nine Dutch outpatient centers, 204 adults with borderline personality disorder were assigned to dialectical behavior therapy or schema therapy for two years. Both brought large improvements, and severity, functioning, quality of life, and dropout did not differ significantly between them.",
       "bullets": [
         "Participants were ages 18 to 65 (172 women; mean age 32.21); 95 received dialectical behavior therapy and 109 received schema therapy, both in a group-plus-individual format.",
@@ -65817,7 +65817,7 @@
         "From August 2020 to June 2024, 161 patients enrolled at nine sites and 160 entered the analysis (79 placebo, 81 simvastatin; mean age 39; 79 percent female).",
         "Simvastatin was 40 mg daily, and escitalopram was 10 mg for two weeks, then 20 mg, with 95.6 percent retention and four serious adverse events that did not differ by group.",
         "The week-12 MADRS difference was 0.47 points (95 percent CI -2.08 to 3.02; P = .71), and mental-health secondary outcomes also showed no statin effect.",
-        "Versus placebo, simvastatin lowered LDL cholesterol by about 40 mg/dL, total cholesterol by about 39 mg/dL, and C-reactive protein by about 1 mg/L."
+        "In the simvastatin arm, LDL fell 40.37 mg/dL vs. 3.78 with placebo, total cholesterol fell 39.07 vs. 4.89 mg/dL, and C-reactive protein fell 1.04 mg/L vs. a 0.57 mg/L rise with placebo."
       ],
       "tags": [
         "mental-health",
@@ -66403,7 +66403,7 @@
       "citationSource": "openalex",
       "abstract": "Importance: Reducing the use of coercion in mental health care is crucial from a human rights and public health perspective. Psychiatric advance directives (PADs) are promising tools that may reduce compulsory admissions. Assessments of PADs have included facilitation by health care agents but not facilitation by peer workers. Objective: To determine the efficacy of PADs facilitated by peer workers (PW-PAD) in people with mental disorders. Design, Setting, and Participants: A multicenter randomized clinical trial was conducted in 7 French mental health facilities. Adults with a DSM-5 diagnosis of schizophrenia, bipolar I disorder, or schizoaffective disorder who had a compulsory admission in the past 12 months and the capacity to consent were enrolled between January 2019 and June 2020 and followed up for 12 months. Interventions: The PW-PAD group was invited to fill out a PAD form and meet a peer worker who was trained to assist in completing and sharing the form with relatives and psychiatrists. Main Outcomes and Measures: The primary outcome was the rate of compulsory admission at 12 months after randomization. The overall psychiatric admission rate, therapeutic alliance, quality of life, mental health symptoms, empowerment, and recovery outcomes were also investigated. Results: Among 394 allocated participants (median age, 39 years; 39.3% female; 45% with schizophrenia, 36% bipolar I disorder, and 19% schizoaffective disorder), 196 were assigned to the PW-PAD group and 198 to the control group. In the PW-PAD group, 27.0% had compulsory admissions compared with 39.9% in the control group (risk difference, -0.13; 95% CI, -0.22 to -0.04; P =.007). No significant differences were found in the rate of overall admissions, therapeutic alliance score, and quality of life. Participants in the PW-PAD group exhibited fewer symptoms (effect size, -0.20; 95% CI, -0.40 to 0.00), greater empowerment (effect size, 0.30; 95% CI, 0.10 to 0.50), and a higher recovery score (effect size, 0.44; 95% CI, 0.24 to 0.65), compared with those in the control group. Conclusions and Relevance: Peer worker-facilitated PADs are effective in decreasing compulsory hospital admissions and increasing some mental health outcomes (self-perceived symptoms, empowerment, and recovery). Involving peer workers in the completion of PADs supports the current shift of mental health care from substitute decision-making to supported decision-making. Trial Registration: ClinicalTrials.gov Identifier: NCT03630822.",
       "abstractSource": "openalex",
-      "headline": "Peer-written psychiatric advance directives lowered forced admissions",
+      "headline": "Peer-facilitated psychiatric advance directives lowered forced admissions",
       "plainSummary": "Adults in France with schizophrenia, bipolar I disorder, or schizoaffective disorder were less often hospitalized compulsorily over the next year if a trained peer helped them complete a psychiatric advance directive. They also reported fewer symptoms, more empowerment, and higher recovery, while overall admissions, therapeutic alliance, and quality of life did not differ.",
       "bullets": [
         "The trial in seven French facilities enrolled 394 adults with a compulsory admission in the prior year and capacity to consent (median age 39; 39.3 percent women).",
@@ -66477,7 +66477,7 @@
       "summary": "Adults in France with schizophrenia, bipolar I disorder, or schizoaffective disorder were less often hospitalized compulsorily over the next year if a trained peer helped them complete a psychiatric advance directive. They also reported fewer symptoms, more empowerment, and higher recovery, while overall admissions, therapeutic alliance, and quality of life did not differ.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "peer-written-psychiatric-advance-directives-lowered-forced-admissions"
+      "slug": "peer-facilitated-psychiatric-advance-directives-lowered-forced-admission"
     },
     {
       "id": "W7241956687",
@@ -67067,7 +67067,7 @@
       "citationSource": "openalex",
       "abstract": "OBJECTIVE: The authors compared the risk of mental disorders between patients with cannabis use disorder (CUD) and those with other substance use disorders (SUDs). METHODS: The TriNetX Research Network was queried to identify patients with SUDs and no preceding mental disorders and compare 1) adult patients with CUD only versus those with other SUDs, 2) pediatric patients with CUD only versus those with other SUDs, and 3) adult patients with CUD plus another SUD versus those with comorbid noncannabis SUDs. Propensity score matching was performed on demographic characteristics and 24 risk factors or comorbidities. Subsequent diagnosis of schizophrenia and other common mental disorders was assessed. RESULTS: Compared to adults with other SUDs, those with noncomorbid CUD (N=345,903 for both cohorts) had a lower risk of schizophrenia (0.34% vs. 0.42%; relative risk [RR]=0.81, 95% CI=0.75, 0.88), depression (1.35% vs. 1.74%; RR=0.78, 95% CI=0.75, 0.81), and psychotic disorders (0.36% vs. 0.52%; RR=0.68, 95% CI=0.63, 0.73). Compared to pediatric patients with other SUDs, those with CUD (N=24,793 for both cohorts) had a higher risk of schizophrenia (0.29% vs. 0.19%; RR=1.52, 95% CI=1.06, 2.19), depression (1.65% vs. 1.27%; RR=1.30, 95% CI=1.13, 1.51), and anxiety disorders (8.13% vs. 6.71%; RR=1.21, 95% CI=1.14, 1.29). Compared to adult patients with other SUDs, those with CUD and a comorbid SUD (N=203,916 for both cohorts) had a decreased risk of schizophrenia (1.94% vs. 2.25%; RR=0.86, 95% CI=0.83, 0.90), depression (3.98% vs. 5.67%; RR=0.70, 95% CI=0.68, 0.72), bipolar disorder (4.23% vs. 5.60%; RR=0.76, 95% CI=0.74, 0.78), and anxiety disorders (16.20% vs. 21.36%; RR=0.76, 95% CI=0.75, 0.77). CONCLUSIONS: CUD-associated mental health risks varied by age and comorbid SUDs, possibly due to earlier onset of mental disorders in cannabis users or age-related differences in CUD effects.",
       "abstractSource": "openalex",
-      "headline": "Cannabis-only disorder meant lower later psychiatric risk in adults and higher risk in youth",
+      "headline": "Versus other substance disorders, cannabis-only disorder meant lower later psychiatric risk in adults and higher risk in youth",
       "plainSummary": "Matched medical-record cohorts found that adults whose only substance diagnosis was cannabis later showed schizophrenia, depression, and psychosis less often than adults with other substance diagnoses. The pediatric cannabis-only group ran in the opposite direction for schizophrenia and depression, and also showed more anxiety.",
       "bullets": [
         "TriNetX records included patients with a substance use disorder and no mental disorder recorded beforehand.",
@@ -67138,7 +67138,7 @@
       "summary": "Matched medical-record cohorts found that adults whose only substance diagnosis was cannabis later showed schizophrenia, depression, and psychosis less often than adults with other substance diagnoses. The pediatric cannabis-only group ran in the opposite direction for schizophrenia and depression, and also showed more anxiety.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "cannabis-only-disorder-meant-lower-later-psychiatric-risk-in-adults-and"
+      "slug": "versus-other-substance-disorders-cannabis-only-disorder-meant-lower-late"
     },
     {
       "id": "W7117877133",
@@ -70959,7 +70959,7 @@
       "citationSource": "openalex",
       "abstract": "OBJECTIVE: Effective Skills to Empower Effective Men (ESTEEM) represents the first intervention to address the psychological pathways through which minority stress undermines young sexual minority men's (SMM's) mental and sexual health using transdiagnostic cognitive-behavioral therapy. This study compared the efficacy of ESTEEM against two existing interventions. METHOD: Participants were young HIV-negative SMM (N = 254; ages = 18-35; 67.2% racial/ethnic minority) experiencing a depression, anxiety, and/or stress-/trauma-related disorder and past-90-day HIV transmission risk behavior. After completing HIV testing and counseling, participants were randomized to receive 10-session ESTEEM (n = 100); 10-session community-based LGBQ-affirmative counseling (n = 102); or only HIV testing and counseling (n = 52). RESULTS: For the primary outcome of any HIV transmission risk behavior at 8 months, ESTEEM was not significantly associated with greater reduction compared to HIV testing and counseling (risk ratio [RR] = 0.89, p =.52). Supportive analyses of the frequency of HIV transmission risk behavior at 8 months showed a nonsignificant difference between ESTEEM compared to HIV testing and counseling (RR = 0.69) and LGBQ-affirmative counseling (RR = 0.62). For secondary outcomes (e.g., depression, anxiety, substance use, suicidality, number of mental health diagnoses) at 8 months, ESTEEM had a larger effect size than the two comparison conditions, but these comparisons did not reach statistical significance when adjusting for the false discovery rate. Observed effect sizes for condition comparisons were smaller than the effect sizes used to power the study. In exploratory analyses, ESTEEM showed promise for reducing comorbidity. CONCLUSIONS: Because the control conditions were associated with stronger effects than anticipated, and given the heterogeneous nature of transdiagnostic outcomes, the study possessed insufficient power to statistically detect the consistently small-to-moderate benefit of ESTEEM compared to the two control conditions.",
       "abstractSource": "openalex",
-      "headline": "Affirmative CBT did not clearly beat two comparison programs for young men",
+      "headline": "LGBQ-affirmative CBT did not clearly beat two comparison programs for young gay and bisexual men",
       "plainSummary": "Young sexual minority men who received 10 sessions of ESTEEM, a transdiagnostic cognitive-behavioral therapy for minority stress, were not significantly less likely to report HIV transmission risk behavior at 8 months than men who received only HIV testing and counseling. Mental health comparisons favored ESTEEM in size but did not stay significant after a false-discovery correction, and the trial was underpowered for the small effects it found.",
       "bullets": [
         "254 HIV-negative men ages 18 to 35, 67.2 percent from racial or ethnic minority groups, were randomized after HIV testing and counseling.",
@@ -70977,7 +70977,7 @@
       ],
       "quickSummary": "ESTEEM's advantages over affirmative counseling and over HIV testing alone were small, and this trial could not show they were reliable.",
       "quickPoints": [
-        "254 young men in three arms",
+        "254 young gay and bisexual men in three arms",
         "HIV-risk behavior was not clearly lower",
         "Mental health edges failed a multiple-test correction"
       ],
@@ -71723,10 +71723,10 @@
         "personality",
         "health"
       ],
-      "quickSummary": "For these young people, borderline severity, avoidant personality, and psychosis each lined up with a poorer day-to-day life. Mood and antisocial diagnoses did not.",
+      "quickSummary": "Among young people with borderline features, severity, avoidant personality, and psychosis each lined up with a poorer day-to-day life. Mood and antisocial diagnoses did not.",
       "quickPoints": [
-        "208 youths ages 15 to 25 in Melbourne",
-        "Three diagnoses independently predicted overall quality of life",
+        "208 Melbourne youths with borderline features",
+        "BPD severity, avoidant PD, and psychosis each predicted poorer QoL",
         "Mood and antisocial diagnoses did not"
       ],
       "openAccess": {

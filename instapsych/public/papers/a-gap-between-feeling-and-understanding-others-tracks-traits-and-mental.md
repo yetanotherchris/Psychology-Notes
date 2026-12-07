@@ -1,4 +1,4 @@
-# A gap between feeling and understanding others tracks traits and mental health
+# A gap between feeling and understanding others tracks autistic traits and mental health
 
 - **Date:** 22 Nov 2025
 - **Journal:** Trends in Cognitive Sciences
@@ -14,7 +14,7 @@ Earlier empathy studies produced mixed, deficit-focused results by missing how t
 
 - Earlier studies produced mixed deficit-focused results
 - They missed how the two empathy sides interact
-- The imbalance tracks traits and mental health
+- The imbalance tracks autistic traits and mental health
 
 ## Findings
 

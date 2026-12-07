@@ -1,4 +1,4 @@
-# Affirmative CBT did not clearly beat two comparison programs for young men
+# LGBQ-affirmative CBT did not clearly beat two comparison programs for young gay and bisexual men
 
 - **Date:** 1 Jun 2022
 - **Journal:** Journal of Consulting and Clinical Psychology
@@ -12,7 +12,7 @@
 
 ESTEEM's advantages over affirmative counseling and over HIV testing alone were small, and this trial could not show they were reliable.
 
-- 254 young men in three arms
+- 254 young gay and bisexual men in three arms
 - HIV-risk behavior was not clearly lower
 - Mental health edges failed a multiple-test correction
 

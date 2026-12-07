@@ -1,4 +1,4 @@
-# Stigma raised substance use for heavy users and lowered it for light users
+# Among sexual minority women and gender-diverse people, stigma raised use for heavy users and lowered it for light users
 
 - **Date:** 1 May 2023
 - **Journal:** Journal of Psychopathology and Clinical Science
@@ -10,9 +10,9 @@
 
 ## Quick
 
-Bias from other people pushed drinking and cannabis up for people who already used a lot, and down for people who rarely used.
+For sexual minority women and gender-diverse people, bias from others pushed drinking and cannabis up for heavy users and down for light users.
 
-- Month of check-ins on stigma and use
+- Check-ins with sexual minority women and gender-diverse people
 - Heavy users used more after stigma
 - Coping motives tied stigma to cannabis
 
@@ -20,7 +20,7 @@ Bias from other people pushed drinking and cannabis up for people who already us
 
 Across a month of phone check-ins, stigma directed at sexual minority women and gender-diverse people made alcohol and cannabis use more likely that day or the next among people who already used often or likely had a use disorder, and less likely among people who used rarely. Strong motives to cope with cannabis also linked that stigma to cannabis, but not to drinking.
 
-- A 30-day momentary study tested whether enacted stigma predicted same-day or next-day alcohol and cannabis use
+- A 30-day momentary study of sexual minority women and gender-diverse people tested whether enacted stigma predicted same-day or next-day alcohol and cannabis use
 - The link was expected to depend on typical frequency, quantity, motives, and substance-use-disorder symptoms
 - Stigma predicted more use among frequent users and people with a probable alcohol or cannabis use disorder
 - Stigma predicted less use among people who used less frequently

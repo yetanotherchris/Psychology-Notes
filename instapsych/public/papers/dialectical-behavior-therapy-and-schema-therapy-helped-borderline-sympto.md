@@ -1,4 +1,4 @@
-# Dialectical behavior therapy and schema therapy helped borderline symptoms equally
+# Dialectical behavior therapy and schema therapy showed similar borderline symptom gains
 
 - **Date:** 22 Apr 2026
 - **Journal:** JAMA Psychiatry

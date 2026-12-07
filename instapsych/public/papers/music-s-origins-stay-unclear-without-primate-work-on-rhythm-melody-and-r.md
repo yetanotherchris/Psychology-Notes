@@ -10,7 +10,7 @@
 
 ## Quick
 
-Where music came from is still open, and studies of other primates on beat, tune, practice, and pleasure could narrow it.
+Where music came from is still open, and studies of other primates on beat, tune, exposure, and pleasure could narrow it.
 
 - Culture and biology both shape music
 - Human-only music needs primate comparisons
@@ -18,7 +18,7 @@ Where music came from is still open, and studies of other primates on beat, tune
 
 ## Findings
 
-Music runs through human history, many cultures, and childhood, but culture and biology are so mixed that its evolutionary source is still unsettled. What is special about human music, the argument says, needs comparisons with other primates that join beat and tune with exposure, computing principles, and inborn reward.
+Music runs through human history, many cultures, and childhood, but culture and biology are so mixed that its evolutionary source is still unsettled. What is special about human music, the argument says, needs comparisons with other primates that join beat and tune with exposure, computing principles, and intrinsic reward.
 
 - The piece is an evolutionary argument, not a new experiment.
 - Music is widespread across history, cultures, and development, yet cultural learning and biology are hard to pull apart.

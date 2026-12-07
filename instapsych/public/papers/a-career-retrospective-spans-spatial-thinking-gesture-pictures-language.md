@@ -39,5 +39,5 @@ A first-person career commentary, not a new study, traces work from the early ye
 
 My career began with the exciting beginnings of cognitive psychology. It took me to memory, mental representations, categorization, spatial cognition, language, event cognition, stories, discourse, visualizations, comics, gesture, joint action, creativity, design, and more. On the way I enjoyed collaborations with friends and students in many areas and many countries. I am slowing down just as brain, AI, computational models, and big data are taking over the field, bringing new methods and new ways of thinking and, with that, new talent and inspired minds.
 
-Permalink: https://instapsych.yetanotherchris.dev/#/p/space-gesture-and-pictures-connect-memory-language-stories-and-design
+Permalink: https://instapsych.yetanotherchris.dev/#/p/a-career-retrospective-spans-spatial-thinking-gesture-pictures-language
 

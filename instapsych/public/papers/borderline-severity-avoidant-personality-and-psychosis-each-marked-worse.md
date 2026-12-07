@@ -9,10 +9,10 @@
 
 ## Quick
 
-For these young people, borderline severity, avoidant personality, and psychosis each lined up with a poorer day-to-day life. Mood and antisocial diagnoses did not.
+Among young people with borderline features, severity, avoidant personality, and psychosis each lined up with a poorer day-to-day life. Mood and antisocial diagnoses did not.
 
-- 208 youths ages 15 to 25 in Melbourne
-- Three diagnoses independently predicted overall quality of life
+- 208 Melbourne youths with borderline features
+- BPD severity, avoidant PD, and psychosis each predicted poorer QoL
 - Mood and antisocial diagnoses did not
 
 ## Findings

@@ -9,11 +9,11 @@
 
 ## Quick
 
-A small share of Korean adults flagged for ADHD symptoms also described a harder emotional and social life during the pandemic. The youngest adults carried more alcohol, depression, and gaming problems.
+A small share of Korean adults flagged for ADHD symptoms also described a harder emotional and social life during the pandemic. Adults ages 18 to 29 with ADHD symptoms also had high rates of alcohol, depression, and gaming problems.
 
 - Screen rate was 3.1 percent
 - Loneliness up, satisfaction down
-- Ages 18 to 29 looked hardest hit
+- High comorbidity in ages 18 to 29
 
 ## Findings
 

@@ -10,11 +10,11 @@
 
 ## Quick
 
-To change an emotion, a person has to come up with a specific move, and the usual stage models skip that step.
+A proposed framework says changing an emotion includes inventing a specific move, a step that usual stage models leave out.
 
 - Context changes how feelings get regulated
-- Standard models stop at choosing a strategy
-- Inventing the tactic is its own stage
+- Standard stage models omit generating tactics
+- A proposed framework adds tactic generation
 
 ## Findings
 

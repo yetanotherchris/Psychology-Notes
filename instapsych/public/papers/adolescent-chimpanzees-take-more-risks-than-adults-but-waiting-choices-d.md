@@ -1,4 +1,4 @@
-# Adolescent chimpanzees take more risks than adults but do not grow more impatient with age
+# Adolescent chimpanzees take more risks than adults, but waiting choices do not shift with age
 
 - **Date:** 1 Jun 2023
 - **Journal:** Journal of Experimental Psychology: General
@@ -40,5 +40,5 @@ Like human teenagers, adolescent chimpanzees chose risky options more than adult
 
 Human adolescence is characterized by a suite of changes in decision-making and emotional regulation that promote risky and impulsive behavior. Accumulating evidence suggests that behavioral and physiological shifts seen in human adolescence are shared by some primates, yet it is unclear if the same cognitive mechanisms are recruited. We examined developmental changes in risky choice, intertemporal choice, and emotional responses to decision outcomes in chimpanzees, our closest-living relatives. We found that adolescent chimpanzees were more risk-seeking than adults, as in humans. However, chimpanzees showed no developmental change in intertemporal choice, unlike humans, although younger chimpanzees did exhibit elevated emotional reactivity to waiting compared to adults. Comparisons of cortisol and testosterone indicated robust age-related variation in these biomarkers, and patterns of individual differences in choices, emotional reactivity, and hormones also supported a developmental dissociation between risk and choice impulsivity. These results show that some but not all core features of human adolescent decision-making are shared with chimpanzees.
 
-Permalink: https://instapsych.yetanotherchris.dev/#/p/adolescent-chimpanzees-take-more-risks-than-adults-but-do-not-grow-more
+Permalink: https://instapsych.yetanotherchris.dev/#/p/adolescent-chimpanzees-take-more-risks-than-adults-but-waiting-choices-d
 

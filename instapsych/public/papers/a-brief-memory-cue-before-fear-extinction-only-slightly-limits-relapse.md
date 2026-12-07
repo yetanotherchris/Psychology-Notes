@@ -12,7 +12,7 @@
 A brief memory cue before fear extinction only slightly limits later relapse.
 
 - The cue beat standard extinction by a little
-- The gain was clearest after dropouts were removed
+- Results rely on skin conductance in convenience samples
 - The gain was clearest when non-extinguishers were excluded
 
 ## Findings

@@ -1,4 +1,4 @@
-# Online and offline groups jointly build a digital identity
+# A proposed theory links digital identity to online and offline groups
 
 - **Date:** 6 Mar 2026
 - **Journal:** Perspectives on Psychological Science
@@ -10,11 +10,11 @@
 
 ## Quick
 
-Group ties on both sides of the screen shape who you are online and how you fare.
+A proposed theory argues that group ties on both sides of the screen shape who you are online and how you fare.
 
 - Roles alone miss online social life
 - Platforms add features of their own
-- Groups affect well-being and performance
+- Proposed effects on well-being and performance
 
 ## Findings
 

@@ -13,7 +13,7 @@ Stress, depression, and difficult relationships wear on immunity, from vaccines 
 
 - Adversity tracks weaker immunity and faster aging
 - Depression enlarges inflammatory stress responses
-- Support and diet can change the path
+- Behavior and nutrition can change the path
 
 ## Findings
 

@@ -14,7 +14,7 @@ At 18 and 24 months, toddlers lock onto talking mouths, especially in a tongue t
 
 - 101 toddlers in Poland and Norway
 - Mouth beats eyes at both ages
-- Bigger vocabularies aid unfamiliar speech
+- Bigger vocabularies tracked mouth-looking in unfamiliar speech
 
 ## Findings
 

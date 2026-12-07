@@ -9,7 +9,7 @@
 
 ## Quick
 
-Prevention lessons in the teen years reached grandchildren's generation through problem-solving and the home those adults later made.
+Prevention lessons in the teen years reached the next generation through problem-solving and the home those adults later made.
 
 - 395 parents from a teen prevention trial
 - Problem-solving linked to later home life

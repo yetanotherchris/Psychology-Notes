@@ -14,7 +14,7 @@
 
 - 191 proposals were tested in a broad grammar database
 - Shared ancestry and neighbors were allowed for
-- Most patterns that held involve word order
+- Most supported patterns involve word order or hierarchy
 
 ## Findings
 

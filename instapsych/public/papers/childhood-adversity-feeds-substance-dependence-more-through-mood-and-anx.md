@@ -10,7 +10,7 @@
 
 ## Quick
 
-Rough childhoods connect to later substance dependence largely through mood and anxiety problems, and genes change how strong that link is.
+Rough childhoods connect to substance dependence more through mood and anxiety than the reverse, and genetic risk alters how strong that link is.
 
 - 12,668 people, with genes in a subset
 - Mood and anxiety carried the larger path

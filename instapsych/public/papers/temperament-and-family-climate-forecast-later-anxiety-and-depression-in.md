@@ -14,11 +14,11 @@ Children with ADHD did not follow one path into anxiety or low mood. Early emoti
 
 - Three courses for anxiety and mood
 - Fear and irritability were early signals
-- Better memory came with later depression
+- Better memory linked to delayed depression onset
 
 ## Findings
 
-Yearly visits with 849 children, first seen at ages 7 to 12, traced three courses for anxiety and three for low mood: staying high, staying low, or climbing. Fear, sadness, and irritability were strong early markers, and memory skill plus parental criticism or self-blame about parents' fights helped separate the courses when that emotional risk was low.
+Yearly visits with 849 children, first seen at ages 7 to 12, traced three courses for anxiety and three for low mood: staying high, staying low, or climbing. Fear, sadness, and irritability were strong early markers, parental criticism and self-blame about parents' fights mattered only when that emotional risk was low, and better working memory lined up with a delayed onset of depression.
 
 - Children recruited for an ADHD case-control study completed up to six annual waves of clinical interviews, behavior ratings, and executive-function tests.
 - Latent class growth models separately found persistently high, persistently low, and increasing trajectories for anxiety and for depression.

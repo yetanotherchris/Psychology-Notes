@@ -10,11 +10,11 @@
 
 ## Quick
 
-For teens already in care, an illness identity is not one thing. Agency and stigma help decide whether it helps or hurts.
+Among teens with internalizing disorders, most in treatment, illness identity took varied forms tied to life context and factors like agency and stigma.
 
 - 69 Dutch teens with internalizing disorders
 - Most were already in treatment
-- Agency and stigma shaped that identity
+- Linked to factors like agency and stigma
 
 ## Findings
 
