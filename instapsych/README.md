@@ -8,7 +8,7 @@ Each paper is a card with three faces. Topic tags stay at the top. The journal a
 2. **Findings.** The same headline, a longer plain-English summary, and three to five key facts. The headline is not the paper’s title.
 3. **Abstract.** The real paper title, the original abstract, the authors, the journal, the date, and a link to the paper. Use the tabs to switch faces. A sideways swipe does the same thing.
 
-Journal, topic, and open-science filters sit in a left drawer, with a search box above them. An About note, with a link to this readme, is the last section in the drawer and starts collapsed. Search covers the headline, quick points, findings, title, abstract, tags, and journal, and it combines with the filters. On a wide screen the drawer is open and stays put while the feed scrolls; the Filters button collapses it. On a small screen it stays closed until Filters is tapped, then slides in over a dimmed page. Press `/` to focus search. Open access, open data, and preregistration badges appear only when a record or the paper's own wording supports them. The feed loads 24 cards at a time and brings in the next 24 as you near the bottom. A “Load more” button does the same thing if the automatic loading does not. The feed stays a single column, about 580 pixels wide, centered beside the drawer. On a wide screen the site title starts at the drawer's right edge, in line with the feed.
+Sort, journal, topic, and open-science controls sit in a left drawer, with a search box above them. Sort by is Random unless the address has `?sort=latest`. An About note, with a link to this readme, is the last section in the drawer and starts collapsed. Search covers the headline, quick points, findings, title, abstract, tags, and journal, and it combines with the filters. On a wide screen the drawer is open and stays put while the feed scrolls; the Filters button collapses it. On a small screen it stays closed until Filters is tapped, then slides in over a dimmed page. Press `/` to focus search. Open access, open data, and preregistration badges appear only when a record or the paper's own wording supports them. The feed loads 24 cards at a time and brings in the next 24 as you near the bottom. A “Load more” button does the same thing if the automatic loading does not. The feed stays a single column, about 580 pixels wide, centered beside the drawer. On a wide screen the site title starts at the drawer's right edge, in line with the feed.
 
 Each paper has a stable slug. The card is at `/#/p/<slug>`, and a Markdown link on the Abstract face points at `/papers/<slug>.md`. `npm run build:instapsych` also writes `index.md`, `llms.txt`, `search.json`, and `sitemap.xml`.
 
@@ -144,13 +144,12 @@ Then run `npm run fetch` again.
 
 ## How the feed is ordered
 
-Ordering happens in the browser from the publication date and citation count, using the same rules as the tests in `src/order.js`. Filters run first. The page then shows that ordered list 24 cards at a time.
+The on-page feed has a **Sort by** control in the filter drawer. Filters run first. The page then shows that list 24 cards at a time, and each filter change starts again at the first 24.
 
-1. **Published in the last year**, newest first.
-2. **One to five years ago**, newest first.
-3. **Older than five years**, shuffled. A paper’s weight is `sqrt(citations) + 1`, so widely cited papers tend to land higher up, and the list is not a citation chart. The shuffle seed is stored in `papers.json` when you refresh, so the order stays put while you read and changes the next time you fetch.
+- **Random** is selected by default, and it does not add a query parameter. Every paper that passes the other filters appears once, in a new shuffle each time the page loads. Changing a journal, topic, open-science filter, or the search keeps that same order for the visit. Reloading shuffles again. There is no date-window grouping, and older papers are not held until the end.
+- **Latest** (`?sort=latest`) lists every paper newest publication date first.
 
-Journal chips and topic badges filter that same ordered feed, and each change starts again at the first 24 cards. On a phone the chips scroll sideways.
+`orderPapers` in `src/order.js` still orders the generated `index.md`, `llms.txt`, and sitemap, not the page: last year newest first, then one to five years ago newest first, then older papers in a seeded weighted shuffle (`sqrt(citations) + 1`). The shuffle seed stays in `papers.json` for those files.
 
 ## Journals in the seed
 

@@ -130,13 +130,18 @@ Status line:
 
 ### Ordering and the shuffle seed
 
-The JSON file is not the on-screen order. The browser sorts with `orderPapers` in `src/order.js`:
+The JSON file is not the on-screen order. The page has a Sort by control:
+
+- **Random** (default, no query parameter). A fresh uniform shuffle of every paper that passes the other filters, generated once per page load. Changing journal, topic, open-science, or search filters keeps that order. Reloading shuffles again. The page does not group that shuffle by date window, and it does not hold classics until the end.
+- **Latest** (`?sort=latest`). Every paper, newest publication date first. On this sort the page still labels the date windows ("This past year", "One to five years ago", "Older, widely cited") from the viewer's local date.
+
+`orderPapers` in `src/order.js` still orders the generated agent files (`index.md`, `llms.txt`, sitemap), not the page:
 
 1. Last year, newest publication date first.
 2. One to five years ago, newest first.
 3. Older than five years, shuffled. Weight is `sqrt(citations) + 1`. The shuffle is Efraimidis–Spirakis (`U ^ (1 / weight)`), seeded by `papers.json` `shuffleSeed` through mulberry32. It is not a citation sort.
 
-The site uses the viewer's local date for those buckets, so a paper can move from "this past year" to "one to five years ago" without a fetch. `asOf` stored in `papers.json` is the UTC date of the selection. Tests use that stored date.
+`asOf` stored in `papers.json` is the UTC date of the selection. Tests and the agent files use that stored date.
 
 `npm run instapsych:merge` keeps the existing `shuffleSeed`. It does not roll a new one. It also rebuilds the static agent files: `instapsych/public/papers/<slug>.md`, `instapsych/public/index.md`, `instapsych/public/llms.txt`, `instapsych/public/search.json`, and `instapsych/public/sitemap.xml`. Links in those files use the site base URL in `instapsych/config/site.json`. A refresh commits only when the set of papers changes (an id, DOI, or title was added). A saved paper is not removed. A change in citation count alone is not a new paper and must not be a commit.
 

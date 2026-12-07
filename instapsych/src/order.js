@@ -1,10 +1,13 @@
 /**
- * Feed order:
+ * Generated-file order (`index.md`, `llms.txt`, sitemap) via `orderPapers`:
  * 1. Published in the last year, newest first.
  * 2. Published one to five years ago, newest first.
  * 3. Older than five years, in a seeded shuffle. Citation count is the
  *    interest weight (square root, so a widely cited paper tends to rise
  *    without locking the list into a citation ranking).
+ *
+ * The on-page feed uses `sortVisible` instead: Random (a uniform shuffle)
+ * or Latest (newest publication date first, across every paper).
  */
 
 export function utcDay(value) {
@@ -145,4 +148,56 @@ export function orderPapers(papers, { asOf, seed } = {}) {
     classic: shuffled,
     ordered: [...year, ...recent, ...shuffled],
   };
+}
+
+/** `latest` when the URL asks for it. Anything else, including a missing param, is Random. */
+export function feedSort(value) {
+  return value === 'latest' ? 'latest' : 'random';
+}
+
+/** Newest publication date first. Same-day papers break ties by id. */
+export function latestPapers(papers) {
+  return papers.slice().sort(byDateDesc);
+}
+
+function numericSeed(seed) {
+  return typeof seed === 'number' && Number.isFinite(seed)
+    ? seed >>> 0
+    : hashSeed(seed ?? 'visit');
+}
+
+/** Fisher–Yates. Same seed, same order. A new seed is a new shuffle. */
+export function randomPapers(papers, seed) {
+  const rng = mulberry32(numericSeed(seed));
+  const copy = papers.slice();
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(rng() * (i + 1));
+    const swap = copy[i];
+    copy[i] = copy[j];
+    copy[j] = swap;
+  }
+  return copy;
+}
+
+/** Rank of each id after one shuffle. Filtering by this map keeps the visit order. */
+export function randomRanks(papers, seed) {
+  return new Map(randomPapers(papers, seed).map((paper, index) => [paper.id, index]));
+}
+
+/**
+ * On-page order. Random with `ranks` (from the full feed) stays put when
+ * other filters change. Random with `seed` shuffles `papers` themselves.
+ * Latest ignores both and sorts every paper by publication date.
+ */
+export function sortVisible(papers, { mode = 'random', seed, ranks } = {}) {
+  if (feedSort(mode) === 'latest') return latestPapers(papers);
+  if (ranks instanceof Map) {
+    return papers.slice().sort((a, b) => {
+      const ai = ranks.has(a.id) ? ranks.get(a.id) : Number.MAX_SAFE_INTEGER;
+      const bi = ranks.has(b.id) ? ranks.get(b.id) : Number.MAX_SAFE_INTEGER;
+      if (ai !== bi) return ai - bi;
+      return String(a.id).localeCompare(String(b.id));
+    });
+  }
+  return randomPapers(papers, seed);
 }

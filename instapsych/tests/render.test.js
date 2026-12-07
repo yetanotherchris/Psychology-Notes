@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { renderCard, renderShell } from '../src/render.js';
+import { renderCard, renderItems, renderShell } from '../src/render.js';
 
 const paper = {
   id: 'W1',
@@ -137,11 +137,17 @@ test('journal and topic filters live in a drawer beside a wide feed', () => {
   assert.match(drawer, /Open science/);
   assert.match(drawer, /data-practice="access"/);
   assert.match(drawer, /data-practice="prereg"/);
+  const sortAt = drawer.indexOf('>Sort by<');
   const journalsAt = drawer.indexOf('>Journals<');
   const topicsAt = drawer.indexOf('>Topics<');
   const scienceAt = drawer.indexOf('>Open science<');
   const aboutAt = drawer.indexOf('>About<');
-  assert.ok(journalsAt > 0 && journalsAt < topicsAt && topicsAt < scienceAt && scienceAt < aboutAt);
+  assert.ok(sortAt > 0 && sortAt < journalsAt && journalsAt < topicsAt && topicsAt < scienceAt && scienceAt < aboutAt);
+  assert.match(drawer, /data-section-toggle="sort"[^>]*aria-expanded="false"/);
+  assert.match(drawer, /data-sort="random"[^>]*aria-pressed="true"[^>]*>Random</);
+  assert.match(drawer, /data-sort="latest"[^>]*aria-pressed="false"[^>]*>Latest</);
+  assert.match(drawer, /data-sort="random"[^>]*dark:aria-pressed:bg-zinc-100[^"]*dark:aria-pressed:text-zinc-900/);
+  assert.match(drawer, /data-sort="latest"[^>]*aria-pressed:bg-zinc-900[^"]*dark:aria-pressed:bg-zinc-100/);
   assert.match(drawer, /id="about-title"[^>]*data-section-toggle="about"[^>]*aria-expanded="false"[^>]*aria-controls="section-about"/);
   assert.match(drawer, /id="section-about"[^>]*hidden/);
   assert.match(drawer, /InstaPsych provides summaries of new papers from twenty leading psychology journals\./);
@@ -152,4 +158,20 @@ test('journal and topic filters live in a drawer beside a wide feed', () => {
   assert.doesNotMatch(html, /id="date-months"/);
   assert.doesNotMatch(html, /data-range=/);
   assert.doesNotMatch(html, /Past week/);
+});
+
+test('a random feed draws no date-window headings', () => {
+  const papers = [
+    { id: 'new', published: '2026-11-01', headline: 'Newer finding', title: 'New title', abstract: 'New abstract.' },
+    { id: 'old', published: '2010-01-01', headline: 'Older finding', title: 'Old title', abstract: 'Old abstract.' },
+  ];
+  const journals = new Map();
+  const flat = renderItems(papers, 0, papers, journals, '2026-12-05', { sections: false });
+  assert.doesNotMatch(flat, /<h3/);
+  assert.doesNotMatch(flat, /This past year/);
+  assert.doesNotMatch(flat, /Older, widely cited/);
+  assert.ok(flat.indexOf('data-id="new"') < flat.indexOf('data-id="old"'));
+  const grouped = renderItems(papers, 0, papers, journals, '2026-12-05');
+  assert.match(grouped, /This past year/);
+  assert.match(grouped, /Older, widely cited/);
 });

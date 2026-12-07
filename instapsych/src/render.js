@@ -184,13 +184,13 @@ export function renderCard(paper, journal = {}) {
   </article>`;
 }
 
-export function renderItems(all, start, slice, journalsById, asOf) {
+export function renderItems(all, start, slice, journalsById, asOf, { sections = true } = {}) {
   let html = '';
   slice.forEach((paper, index) => {
     const position = start + index;
     const bucket = bucketOf(paper.published, asOf);
     const previous = position === 0 ? null : bucketOf(all[position - 1].published, asOf);
-    if (bucket !== previous) html += renderSection(bucket);
+    if (sections && bucket !== previous) html += renderSection(bucket);
     html += renderCard(paper, journalsById.get(paper.journalId) || {});
   });
   return html;
@@ -271,6 +271,10 @@ export function renderShell({ journals, tags }) {
           </div>
           <p id="search-count" class="mt-1 text-xs text-zinc-500 dark:text-zinc-400" hidden></p>
         </div>
+        ${filterSection('sort', 'Sort by', [
+          `<button type="button" data-sort="random" class="${CHIP}" aria-pressed="true">Random</button>`,
+          `<button type="button" data-sort="latest" class="${CHIP}" aria-pressed="false">Latest</button>`,
+        ].join(''))}
         ${filterSection('journals', 'Journals', journalChips)}
         ${filterSection('topics', 'Topics', tagChips)}
         ${filterSection('science', 'Open science', [

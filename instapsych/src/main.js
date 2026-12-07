@@ -2,7 +2,7 @@ import '@fontsource/literata/latin-600.css';
 import '@fontsource/source-sans-3/latin-400.css';
 import '@fontsource/source-sans-3/latin-600.css';
 import './style.css';
-import { orderPapers } from './order.js';
+import { feedSort, randomRanks, sortVisible } from './order.js';
 import { filterPapers, PAGE_SIZE } from './page.js';
 import { renderItems, renderShell } from './render.js';
 import { SITE_NAME, siteUrl } from './site.js';
@@ -50,6 +50,9 @@ let openAccess = false;
 let openData = false;
 let preregistered = false;
 let query = '';
+let sort = 'random';
+const visitSeed = Math.floor(Math.random() * 4294967296);
+let visitRanks = null;
 let searchTimer = 0;
 let shown = 0;
 let loading = false;
@@ -69,11 +72,18 @@ function criteria() {
   };
 }
 
+function rankMap() {
+  if (!visitRanks) visitRanks = randomRanks(data.papers, visitSeed);
+  return visitRanks;
+}
+
 function ordered() {
-  const key = `${journal}|${tag}|${openAccess}|${openData}|${preregistered}|${query}|${data.shuffleSeed}|${todayString()}`;
+  const key = `${sort}|${journal}|${tag}|${openAccess}|${openData}|${preregistered}|${query}`;
   if (key === cacheKey) return cached;
   const filtered = filterPapers(data.papers, criteria());
-  cached = orderPapers(filtered, { asOf: todayString(), seed: data.shuffleSeed }).ordered;
+  cached = sort === 'latest'
+    ? sortVisible(filtered, { mode: 'latest' })
+    : sortVisible(filtered, { mode: 'random', ranks: rankMap() });
   cacheKey = key;
   return cached;
 }
@@ -86,6 +96,7 @@ function writeUrl() {
   if (openData) params.set('data', '1');
   if (preregistered) params.set('prereg', '1');
   if (query) params.set('q', query);
+  if (sort === 'latest') params.set('sort', 'latest');
   const search = params.toString();
   const next = `${location.pathname}${search ? `?${search}` : ''}${location.hash}`;
   history.replaceState(null, '', next);
@@ -108,7 +119,13 @@ function syncChips() {
       || (button.dataset.practice === 'prereg' && preregistered);
     button.setAttribute('aria-pressed', String(on));
   });
+  document.querySelectorAll('[data-sort]').forEach((button) => {
+    if (button.closest('#feed')) return;
+    button.setAttribute('aria-pressed', String((button.dataset.sort || '') === sort));
+  });
   const scienceCount = (openAccess ? 1 : 0) + (openData ? 1 : 0) + (preregistered ? 1 : 0);
+  const sortCount = sort === 'latest' ? 1 : 0;
+  setSectionCount('sort', sortCount);
   setSectionCount('journals', journal ? 1 : 0);
   setSectionCount('topics', tag ? 1 : 0);
   setSectionCount('science', scienceCount);
@@ -120,7 +137,7 @@ function syncChips() {
     const total = ordered().length;
     searchCount.textContent = `${total} ${total === 1 ? 'result' : 'results'}`;
   }
-  const count = (journal ? 1 : 0) + (tag ? 1 : 0) + scienceCount + (query ? 1 : 0);
+  const count = sortCount + (journal ? 1 : 0) + (tag ? 1 : 0) + scienceCount + (query ? 1 : 0);
   const badge = document.querySelector('#filter-count');
   if (badge) {
     badge.hidden = count === 0;
@@ -136,7 +153,7 @@ function syncChips() {
 }
 
 const SECTION_KEY = 'pp-filter-sections';
-const FILTER_SECTIONS = ['journals', 'topics', 'science', 'about'];
+const FILTER_SECTIONS = ['sort', 'journals', 'topics', 'science', 'about'];
 
 function readSections() {
   const closed = Object.fromEntries(FILTER_SECTIONS.map((id) => [id, false]));
@@ -246,7 +263,9 @@ function paint(reset) {
     const have = feed.querySelectorAll('article').length;
     const slice = list.slice(have, shown);
     if (slice.length) {
-      feed.insertAdjacentHTML('beforeend', renderItems(list, have, slice, journalsById, todayString()));
+      feed.insertAdjacentHTML('beforeend', renderItems(list, have, slice, journalsById, todayString(), {
+        sections: sort === 'latest',
+      }));
     }
   }
   const visible = Math.min(shown, list.length);
@@ -308,6 +327,15 @@ function applyTheme(next, { explicit = false } = {}) {
   if (button) button.textContent = next === 'dark' ? 'Light mode' : 'Dark mode';
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.content = next === 'dark' ? '#4a1d72' : '#8e3dbf';
+}
+
+function selectSort(value) {
+  const next = feedSort(value);
+  if (next === sort) return;
+  sort = next;
+  writeUrl();
+  resetFeed();
+  closeOverlay();
 }
 
 function selectJournal(value) {
@@ -407,6 +435,11 @@ function bind(root) {
     const sectionToggle = event.target.closest('[data-section-toggle]');
     if (sectionToggle) {
       toggleSection(sectionToggle.dataset.sectionToggle || '');
+      return;
+    }
+    const sortButton = event.target.closest('[data-sort]');
+    if (sortButton && !sortButton.closest('#feed')) {
+      selectSort(sortButton.dataset.sort || '');
       return;
     }
     const practiceButton = event.target.closest('[data-practice]');
@@ -518,6 +551,7 @@ async function start() {
   openAccess = params.get('oa') === '1';
   openData = params.get('data') === '1';
   preregistered = params.get('prereg') === '1';
+  sort = feedSort(params.get('sort'));
   query = (params.get('q') || '').trim();
   const search = document.querySelector('#search');
   if (search) search.value = query;
