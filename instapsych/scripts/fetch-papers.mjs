@@ -162,9 +162,10 @@ async function resolveSources(journals) {
 
 function normalizeOpenAlex(work, journal) {
   const title = decodeText(work.display_name || '');
-  if (title.length < 12 || SKIP_TITLE.test(title)) return null;
+  if (title.length < 12 || SKIP_TITLE.test(title) || /^introduction$/i.test(title.trim())) return null;
   const abstract = reconstructAbstract(work.abstract_inverted_index);
   if (abstract.length < 80) return null;
+  if (/previous page\s*\|\s*next page/i.test(abstract)) return null;
   if (/outgoing editorial team|\bthis editorial\b/i.test(abstract)) return null;
   const published = work.publication_date;
   if (!published) return null;
@@ -227,9 +228,10 @@ function crossrefDate(item) {
 
 function normalizeCrossref(item, journal) {
   const title = decodeText((item.title || [])[0] || '');
-  if (title.length < 12 || SKIP_TITLE.test(title)) return null;
+  if (title.length < 12 || SKIP_TITLE.test(title) || /^introduction$/i.test(title.trim())) return null;
   const abstract = stripJats(item.abstract || '');
   if (abstract.length < 80) return null;
+  if (/previous page\s*\|\s*next page/i.test(abstract)) return null;
   const doi = doiKey(item.DOI);
   if (doi && abstractDisagreesWithTitle(title, abstract)) {
     console.warn(`Skipping crossref ${doi}: abstract language does not match the title`);
