@@ -10,7 +10,9 @@ This document is the runbook for auditing the AI-generated paper summaries in [`
 
 1. **Ensure the repo is up to date with `origin/main`** before auditing (`git status` / `git pull`, or check with the user if local uncommitted changes exist). Auditing a stale feed produces outdated issues.
 2. **Inspect the current feed size** (`instapsych/public/data/papers.json`) to confirm the total number of papers and journals (e.g., 316 papers across 20 journals; this grows as journals are added).
-3. **Check open issues** (`gh issue list --state open`) so you don't duplicate an already-open audit issue for the same refresh.
+3. **Read previous `InstaPsych:` issues** (`gh issue list --state all --search "in:title InstaPsych:" --limit 20` — all InstaPsych review issues start with `InstaPsych: `) before auditing:
+   - Avoid re-reporting problems that are already tracked in an open issue or were previously reviewed and intentionally left as-is (e.g., where Grok Bot or the maintainer commented with reasoning).
+   - Note the date/scope of the most recent completed audit so you can prioritize **new or modified papers since that audit** (for example by checking `git log -- instapsych/public/data/papers.json`) instead of needlessly re-auditing unchanged papers that already passed—unless the user explicitly asks for a full feed re-audit.
 
 ---
 
@@ -30,9 +32,10 @@ For full card-generation rules, see [`BOT_INSTRUCTIONS.md`](BOT_INSTRUCTIONS.md)
 
 To avoid context-window degradation across hundreds of papers:
 
-1. **Split `papers.json` into batches** of ~20–32 papers in a temporary/scratch directory (never commit batch files to the repo). Include only the fields needed for review: `index`, `id`, `slug`, `doi`, `journal`, `published`, `title`, `abstract`, `headline`, `quickSummary`, `quickPoints`, `plainSummary`, `bullets`.
-2. **Run parallel read-only audit subagents** (one per batch) so every single paper is checked against its own `title` and `abstract`.
-3. **Confirm 100% coverage:** Verify that the sum of audited papers across all batches equals the exact total in `papers.json`.
+1. **Select the papers to audit:** By default, audit papers added or modified since the last completed audit issue (plus any previously flagged papers whose fixes should be spot-checked). If this is a full re-audit (or no prior audit covers the current feed), include all papers in `papers.json`.
+2. **Split the selected papers into batches** of ~20–32 papers in a temporary/scratch directory (never commit batch files to the repo). Include only the fields needed for review: `index`, `id`, `slug`, `doi`, `journal`, `published`, `title`, `abstract`, `headline`, `quickSummary`, `quickPoints`, `plainSummary`, `bullets`.
+3. **Run parallel read-only audit subagents** (one per batch) so every selected paper is checked against its own `title` and `abstract`.
+4. **Confirm 100% coverage:** Verify that the sum of audited papers across all batches equals the exact count selected for review.
 
 ---
 
@@ -79,7 +82,7 @@ If **zero** genuine High or Medium issues are found, report that to the user and
 Otherwise, open a single GitHub issue using this template:
 
 - **Title:** `InstaPsych: <brief summary of issues> (YYYY-MM-DD)`
-  - Always start with `InstaPsych: ` and put the audit date in brackets at the end.
+  - **Required prefix:** Every issue title must start with `InstaPsych: ` (so future reviews can reliably find prior issues by title) and end with the audit date in brackets `(YYYY-MM-DD)`.
   - Example: `InstaPsych: Audit of 316-paper feed Quick and Findings summaries (2026-12-06)`
 - **Description:**
   - Near the very top, include:
