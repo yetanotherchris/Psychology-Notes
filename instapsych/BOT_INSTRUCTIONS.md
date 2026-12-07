@@ -6,7 +6,7 @@ Do the steps in order. Stop at the first hard failure. Do not invent a workaroun
 
 ## 1. Purpose and journals
 
-The site lists recent papers from twenty psychology journals. Each paper is a card: a findings headline, a short plain-English summary, and key facts, plus a second face with the real title and the original abstract.
+The site lists recent papers from twenty-six psychology journals. Each paper is a card: a findings headline, a short plain-English summary, and key facts, plus a second face with the real title and the original abstract.
 
 `instapsych/config/journals.json` is the source of truth for which journals are included and how many papers each one contributes. Do not hard-code a different list. Today that file names:
 
@@ -32,6 +32,12 @@ The site lists recent papers from twenty psychology journals. Each paper is a ca
 | `psychological-medicine` | Psychological Medicine |
 | `health-psychology` | Health Psychology |
 | `applied-psychology` | Journal of Applied Psychology |
+| `jcpp` | Journal of Child Psychology and Psychiatry |
+| `autism-research` | Autism Research |
+| `attention-disorders` | Journal of Attention Disorders |
+| `jama-psychiatry` | JAMA Psychiatry |
+| `american-journal-of-psychiatry` | American Journal of Psychiatry |
+| `psychotherapy-research` | Psychotherapy Research |
 
 `perJournal` in the same file is how many candidates one refresh fetches from each journal. It is not a cap on the saved feed:
 
@@ -415,6 +421,12 @@ per journal:
   psychological-medicine: selected <n>, added <n>, removed <n>
   health-psychology: selected <n>, added <n>, removed <n>
   applied-psychology: selected <n>, added <n>, removed <n>
+  jcpp: selected <n>, added <n>, removed <n>
+  autism-research: selected <n>, added <n>, removed <n>
+  attention-disorders: selected <n>, added <n>, removed <n>
+  jama-psychiatry: selected <n>, added <n>, removed <n>
+  american-journal-of-psychiatry: selected <n>, added <n>, removed <n>
+  psychotherapy-research: selected <n>, added <n>, removed <n>
 skipped: <works dropped for no abstract, short abstract, or editorial title; "not counted" if the fetch log did not list them>
 validate: pass | fail | not run
 test: pass | fail | not run

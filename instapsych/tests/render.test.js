@@ -150,7 +150,7 @@ test('journal and topic filters live in a drawer beside a wide feed', () => {
   assert.match(drawer, /data-sort="latest"[^>]*aria-pressed:bg-zinc-900[^"]*dark:aria-pressed:bg-zinc-100/);
   assert.match(drawer, /id="about-title"[^>]*data-section-toggle="about"[^>]*aria-expanded="false"[^>]*aria-controls="section-about"/);
   assert.match(drawer, /id="section-about"[^>]*hidden/);
-  assert.match(drawer, /InstaPsych provides summaries of new papers from twenty leading psychology journals\. Updated every Monday\./);
+  assert.match(drawer, /InstaPsych provides summaries of new papers from twenty-six leading psychology journals\. Updated every Monday\./);
   assert.doesNotMatch(drawer, /Older, widely cited/);
   assert.doesNotMatch(drawer, /classic/i);
   assert.match(drawer, /class="about-link[^"]*"[^>]*href="https:\/\/github\.com\/yetanotherchris\/Psychology-Notes\/blob\/main\/instapsych\/README\.md"[^>]*target="_blank"[^>]*rel="noopener"[^>]*>Github</);

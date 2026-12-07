@@ -143,6 +143,54 @@
       "shortName": "J. Appl. Psych.",
       "issn": ["0021-9010", "1939-1854"],
       "color": "#ad1457"
+    },
+    {
+      "id": "jcpp",
+      "name": "Journal of Child Psychology and Psychiatry",
+      "shortName": "JCPP",
+      "issn": ["0021-9630", "1469-7610"],
+      "openAlexId": "S177929781",
+      "color": "#2c6e8a"
+    },
+    {
+      "id": "autism-research",
+      "name": "Autism Research",
+      "shortName": "Autism Res.",
+      "issn": ["1939-3792", "1939-3806"],
+      "openAlexId": "S191399632",
+      "color": "#6b4c9a"
+    },
+    {
+      "id": "attention-disorders",
+      "name": "Journal of Attention Disorders",
+      "shortName": "J. Atten. Disord.",
+      "issn": ["1087-0547", "1557-1246"],
+      "openAlexId": "S4019948",
+      "color": "#c47b2b"
+    },
+    {
+      "id": "jama-psychiatry",
+      "name": "JAMA Psychiatry",
+      "shortName": "JAMA Psychiatry",
+      "issn": ["2168-622X", "2168-6238"],
+      "openAlexId": "S2495708506",
+      "color": "#8b2942"
+    },
+    {
+      "id": "american-journal-of-psychiatry",
+      "name": "American Journal of Psychiatry",
+      "shortName": "Am. J. Psychiatry",
+      "issn": ["0002-953X", "1535-7228"],
+      "openAlexId": "S116025658",
+      "color": "#1b4d4a"
+    },
+    {
+      "id": "psychotherapy-research",
+      "name": "Psychotherapy Research",
+      "shortName": "Psychother. Res.",
+      "issn": ["1050-3307", "1468-4381"],
+      "openAlexId": "S204777700",
+      "color": "#3d6b4f"
     }
   ]
 }

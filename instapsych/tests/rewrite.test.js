@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { fallbackCard, parseCardRewrite, sharesLongPhrase } from '../src/rewrite.js';
+import { fallbackCard, guessTags, parseCardRewrite, sharesLongPhrase } from '../src/rewrite.js';
 import { rewriteCard } from '../src/llm.js';
 
 const card = {
@@ -11,6 +11,18 @@ const card = {
   quickPoints: ['Names were learned before bed', 'Poor sleep cut next-day recall', 'Older adults showed the same gap'],
   tags: ['memory', 'health'],
 };
+
+test('ADHD, autism, and psychiatry wording get clinical topic tags', () => {
+  const adhd = guessTags('ADHD symptoms and hyperactivity in adults');
+  assert.ok(adhd.includes('mental-health'));
+  assert.ok(adhd.includes('cognition'));
+  const autism = guessTags('Autistic children and autism spectrum traits');
+  assert.ok(autism.includes('mental-health'));
+  assert.ok(autism.includes('development'));
+  const psychiatry = guessTags('A psychiatry trial of psychiatric treatment');
+  assert.ok(psychiatry.includes('mental-health'));
+  assert.ok(psychiatry.includes('clinical'));
+});
 
 test('a fenced JSON card is accepted', () => {
   const parsed = parseCardRewrite(`\`\`\`json\n${JSON.stringify(card)}\n\`\`\``);

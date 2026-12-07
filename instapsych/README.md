@@ -1,6 +1,6 @@
 # InstaPsych
 
-A small static site of papers from twenty leading psychology journals. The tagline is “The latest papers from psychology journals”. The public site is [https://instapsych.yetanotherchris.dev](https://instapsych.yetanotherchris.dev). That base URL lives in `config/site.json`.
+A small static site of papers from twenty-six leading psychology journals. The tagline is “The latest papers from psychology journals”. The public site is [https://instapsych.yetanotherchris.dev](https://instapsych.yetanotherchris.dev). That base URL lives in `config/site.json`.
 
 Each paper is a card with three faces. Topic tags stay at the top. The journal and date sit in a footer.
 

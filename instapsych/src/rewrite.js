@@ -4,8 +4,8 @@ import { TAG_IDS } from './tags.js';
 const TAG_RULES = [
   ['attachment', /\battachment\b|\bromantic\b|\bpartner(?:s|ed)?\b|\bbreak-?ups?\b/i],
   ['loneliness', /\blonel/i],
-  ['mental-health', /\bdepress|\banxiety|\bmental health|\bpsychopath|\bdisorder\b/i],
-  ['clinical', /\bclinical\b|\btherap|\bpatient|\btreatment\b/i],
+  ['mental-health', /\bdepress|\banxiety|\bmental health|\bpsychopath|\bdisorder\b|\badhd\b|\bautis|\bpsychiatr/i],
+  ['clinical', /\bclinical\b|\btherap|\bpatient|\btreatment\b|\bpsychiatr/i],
   ['memory', /\bmemor|\brecall\b/i],
   ['learning', /\blearn|\bcondition(?:ing|ed)\b/i],
   ['language', /\blanguage\b|\bspeech\b|\bwords?\b/i],
@@ -18,13 +18,13 @@ const TAG_RULES = [
   ['personality', /\bpersonality\b|\btraits?\b/i],
   ['identity', /\bidentity\b|\bself-esteem\b/i],
   ['relationships', /\brelationship|\bmarriage|\bfriend(?:s|ship)?\b/i],
-  ['development', /\bchild(?:ren|hood)?\b|\binfant|\badolescen|\bdevelop/i],
+  ['development', /\bchild(?:ren|hood)?\b|\binfant|\badolescen|\bdevelop|\bautis/i],
   ['culture', /\bcultur|\bcross-cultural\b/i],
   ['neuroscience', /\bbrain\b|\bneural\b|\bfmri\b|\bneuroscien/i],
   ['health', /\bhealth\b|\billness\b|\bsleep\b/i],
   ['wellbeing', /\bwell-?being\b|\bhappiness\b|\blife satisfaction\b/i],
   ['social', /\bsocial\b|\bgroups?\b/i],
-  ['cognition', /\bcognit|\bthinking\b|\battention\b/i],
+  ['cognition', /\bcognit|\bthinking\b|\battention\b|\badhd\b|\bhyperactiv/i],
   ['methods', /\bmeta-analysis\b|\bmethods?\b|\bstatistical\b|\bmodels?\b/i],
 ];
 
