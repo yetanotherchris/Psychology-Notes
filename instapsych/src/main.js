@@ -2,21 +2,14 @@ import '@fontsource/literata/latin-600.css';
 import '@fontsource/source-sans-3/latin-400.css';
 import '@fontsource/source-sans-3/latin-600.css';
 import './style.css';
-import { feedSort, randomRanks, sortVisible } from './order.js';
-import { filterPapers, PAGE_SIZE } from './page.js';
+import { MAX_YEARS, feedSort, papersWithinYears, randomRanks, sortVisible } from './order.js';
+import { PAGE_SIZE, visiblePapers } from './page.js';
 import { renderItems, renderShell } from './render.js';
 import { SITE_NAME, siteUrl } from './site.js';
 import { TAGS } from './tags.js';
 import { resolveTheme } from './theme.js';
 
 const app = document.querySelector('#app');
-
-function todayString() {
-  const now = new Date();
-  const month = String(now.getMonth() + 1).padStart(2, '0');
-  const day = String(now.getDate()).padStart(2, '0');
-  return `${now.getFullYear()}-${month}-${day}`;
-}
 
 const themeQuery = window.matchMedia('(prefers-color-scheme: dark)');
 let themeChosen = false;
@@ -53,6 +46,7 @@ let query = '';
 let sort = 'random';
 const visitSeed = Math.floor(Math.random() * 4294967296);
 let visitRanks = null;
+let poolYears = 2;
 let searchTimer = 0;
 let shown = 0;
 let loading = false;
@@ -73,17 +67,20 @@ function criteria() {
 }
 
 function rankMap() {
-  if (!visitRanks) visitRanks = randomRanks(data.papers, visitSeed);
+  if (!visitRanks) {
+    visitRanks = randomRanks(papersWithinYears(data.papers, data.asOf, MAX_YEARS), visitSeed);
+  }
   return visitRanks;
 }
 
 function ordered() {
   const key = `${sort}|${journal}|${tag}|${openAccess}|${openData}|${preregistered}|${query}`;
   if (key === cacheKey) return cached;
-  const filtered = filterPapers(data.papers, criteria());
+  const view = visiblePapers(data.papers, { asOf: data.asOf, ...criteria() });
+  poolYears = view.years;
   cached = sort === 'latest'
-    ? sortVisible(filtered, { mode: 'latest' })
-    : sortVisible(filtered, { mode: 'random', ranks: rankMap() });
+    ? sortVisible(view.papers, { mode: 'latest' })
+    : sortVisible(view.papers, { mode: 'random', ranks: rankMap() });
   cacheKey = key;
   return cached;
 }
@@ -263,8 +260,9 @@ function paint(reset) {
     const have = feed.querySelectorAll('article').length;
     const slice = list.slice(have, shown);
     if (slice.length) {
-      feed.insertAdjacentHTML('beforeend', renderItems(list, have, slice, journalsById, todayString(), {
+      feed.insertAdjacentHTML('beforeend', renderItems(list, have, slice, journalsById, data.asOf, {
         sections: sort === 'latest',
+        windowYears: poolYears,
       }));
     }
   }
@@ -535,7 +533,9 @@ async function start() {
   data = await response.json();
   document.title = SITE_NAME;
   journalsById = new Map((data.journals || []).map((item) => [item.id, item]));
-  const used = new Set(data.papers.flatMap((paper) => paper.tags || []));
+  const used = new Set(
+    papersWithinYears(data.papers, data.asOf, MAX_YEARS).flatMap((paper) => paper.tags || []),
+  );
   const tags = TAGS.filter((id) => used.has(id));
   app.innerHTML = renderShell({ journals: data.journals || [], tags });
   applySections(readSections());

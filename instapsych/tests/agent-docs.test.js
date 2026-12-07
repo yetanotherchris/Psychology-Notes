@@ -31,6 +31,14 @@ const data = {
         significance: { label: 'Not reported' },
       },
     },
+    {
+      id: 'W1983',
+      slug: 'old-symptom-checklist',
+      headline: 'A brief symptom checklist stands in well for the longer SCL-90-R',
+      journal: 'Psychological Medicine',
+      published: '1983-08-01',
+      doi: '10.1000/old',
+    },
   ],
 };
 
@@ -54,7 +62,13 @@ test('agent files use the configured site name and absolute URLs', () => {
   assert.ok(llms.includes(`${SITE_URL}/index.md`));
   assert.ok(llms.includes(`${SITE_URL}/search.json`));
   const search = searchIndex(data);
+  assert.equal(search.papers.length, 1);
   assert.equal(search.papers[0].slug, 'anxiety-drops');
   assert.equal(search.papers[0].md, `${SITE_URL}/papers/anxiety-drops.md`);
-  assert.match(sitemapXml(data), new RegExp(`${SITE_URL}/papers/anxiety-drops\\.md`));
+  const sitemap = sitemapXml(data);
+  assert.match(sitemap, new RegExp(`${SITE_URL}/papers/anxiety-drops\\.md`));
+  assert.equal(index.includes('old-symptom-checklist'), false);
+  assert.equal(llms.includes('old-symptom-checklist'), false);
+  assert.equal(sitemap.includes('old-symptom-checklist'), false);
+  assert.equal(search.papers.some((paper) => paper.slug === 'old-symptom-checklist'), false);
 });

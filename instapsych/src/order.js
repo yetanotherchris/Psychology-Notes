@@ -1,14 +1,23 @@
 /**
- * Generated-file order (`index.md`, `llms.txt`, sitemap) via `orderPapers`:
+ * Stored-file order (`papers.json`) via `orderPapers`:
  * 1. Published in the last year, newest first.
  * 2. Published one to five years ago, newest first.
  * 3. Older than five years, in a seeded shuffle. Citation count is the
  *    interest weight (square root, so a widely cited paper tends to rise
  *    without locking the list into a citation ranking).
  *
- * The on-page feed uses `sortVisible` instead: Random (a uniform shuffle)
- * or Latest (newest publication date first, across every paper).
+ * Agent files list only the first two groups. The on-page feed uses
+ * `sortVisible` on the active pool: the last two years of `asOf`, or the
+ * last five when filters leave fewer than `MIN_VISIBLE` papers. Papers
+ * older than five years stay in the file and are not shown.
  */
+
+/** Default on-page window, in years before `asOf`. */
+export const RECENT_YEARS = 2;
+/** Widest window the page or the agent files will list. */
+export const MAX_YEARS = 5;
+/** Widen from two years to five when the filtered pool is smaller than this. */
+export const MIN_VISIBLE = 20;
 
 export function utcDay(value) {
   if (value instanceof Date && !Number.isNaN(value.getTime())) {
@@ -75,6 +84,19 @@ export function bucketOf(published, asOf) {
   if (publishedDay >= utcDay(cutoffs.yearFrom)) return 'year';
   if (publishedDay >= utcDay(cutoffs.recentFrom)) return 'recent';
   return 'classic';
+}
+
+/** True when `published` falls on `asOf` minus `years`, or any later day. */
+export function withinYears(published, asOf, years) {
+  const publishedDay = utcDay(published);
+  const day = utcDay(asOf);
+  const span = Number(years);
+  if (!publishedDay || !day || !Number.isFinite(span)) return false;
+  return publishedDay >= addYears(day, -span);
+}
+
+export function papersWithinYears(papers, asOf, years) {
+  return (papers || []).filter((paper) => withinYears(paper.published, asOf, years));
 }
 
 export function mulberry32(seed) {

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
-import { addYears, bucketCutoffs, bucketOf, formatDay, orderPapers, utcDay } from '../src/order.js';
+import { addYears, bucketCutoffs, bucketOf, formatDay, orderPapers, papersWithinYears, utcDay } from '../src/order.js';
 import { splitSentences } from '../src/summary.js';
 import { openAccessErrors, practiceErrors } from '../src/open-science.js';
 import { studyErrors } from '../src/study.js';
@@ -75,6 +75,14 @@ test('seed dataset covers the journals with plain-English cards', () => {
   const cites = ordered.classic.map((paper) => paper.citedByCount);
   const sorted = cites.slice().sort((a, b) => b - a);
   assert.notDeepEqual(cites, sorted);
+
+  const five = papersWithinYears(data.papers, asOf, 5);
+  const two = papersWithinYears(data.papers, asOf, 2);
+  assert.ok(buckets.classic > 0);
+  assert.ok(two.length >= 20);
+  assert.ok(five.length > two.length);
+  assert.ok(five.length < data.papers.length);
+  assert.ok(five.every((paper) => bucketOf(paper.published, asOf) !== 'classic'));
 });
 
 test('last-year and one-to-five-year papers are spread across those windows', () => {

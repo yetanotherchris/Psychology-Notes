@@ -150,7 +150,9 @@ test('journal and topic filters live in a drawer beside a wide feed', () => {
   assert.match(drawer, /data-sort="latest"[^>]*aria-pressed:bg-zinc-900[^"]*dark:aria-pressed:bg-zinc-100/);
   assert.match(drawer, /id="about-title"[^>]*data-section-toggle="about"[^>]*aria-expanded="false"[^>]*aria-controls="section-about"/);
   assert.match(drawer, /id="section-about"[^>]*hidden/);
-  assert.match(drawer, /InstaPsych provides summaries of new papers from twenty leading psychology journals\./);
+  assert.match(drawer, /InstaPsych provides summaries of new papers from twenty leading psychology journals\. Updated every Monday\./);
+  assert.doesNotMatch(drawer, /Older, widely cited/);
+  assert.doesNotMatch(drawer, /classic/i);
   assert.match(drawer, /class="about-link[^"]*"[^>]*href="https:\/\/github\.com\/yetanotherchris\/Psychology-Notes\/blob\/main\/instapsych\/README\.md"[^>]*target="_blank"[^>]*rel="noopener"[^>]*>Github</);
   assert.doesNotMatch(html, /data-section-toggle="date"/);
   assert.doesNotMatch(html, /By year/);
@@ -163,15 +165,21 @@ test('journal and topic filters live in a drawer beside a wide feed', () => {
 test('a random feed draws no date-window headings', () => {
   const papers = [
     { id: 'new', published: '2026-11-01', headline: 'Newer finding', title: 'New title', abstract: 'New abstract.' },
+    { id: 'mid', published: '2025-06-01', headline: 'Middle finding', title: 'Mid title', abstract: 'Mid abstract.' },
     { id: 'old', published: '2010-01-01', headline: 'Older finding', title: 'Old title', abstract: 'Old abstract.' },
   ];
   const journals = new Map();
-  const flat = renderItems(papers, 0, papers, journals, '2026-12-05', { sections: false });
+  const flat = renderItems(papers, 0, papers, journals, '2026-12-05', { sections: false, windowYears: 2 });
   assert.doesNotMatch(flat, /<h3/);
   assert.doesNotMatch(flat, /This past year/);
   assert.doesNotMatch(flat, /Older, widely cited/);
-  assert.ok(flat.indexOf('data-id="new"') < flat.indexOf('data-id="old"'));
-  const grouped = renderItems(papers, 0, papers, journals, '2026-12-05');
-  assert.match(grouped, /This past year/);
-  assert.match(grouped, /Older, widely cited/);
+  assert.ok(flat.indexOf('data-id="new"') < flat.indexOf('data-id="mid"'));
+  const twoYear = renderItems(papers, 0, papers, journals, '2026-12-05', { windowYears: 2 });
+  assert.match(twoYear, /This past year/);
+  assert.match(twoYear, /One to two years ago/);
+  assert.doesNotMatch(twoYear, /One to five years ago/);
+  assert.doesNotMatch(twoYear, /Older, widely cited/);
+  const fiveYear = renderItems(papers, 0, papers, journals, '2026-12-05', { windowYears: 5 });
+  assert.match(fiveYear, /One to five years ago/);
+  assert.doesNotMatch(fiveYear, /Older, widely cited/);
 });

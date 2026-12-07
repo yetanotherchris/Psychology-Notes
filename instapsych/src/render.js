@@ -26,18 +26,20 @@ const TAB = [
   'dark:aria-pressed:border-zinc-500 dark:aria-pressed:bg-zinc-500 dark:aria-pressed:text-white',
 ].join(' ');
 
-const SECTIONS = {
-  year: 'This past year',
-  recent: 'One to five years ago',
-  classic: 'Older, widely cited',
-};
+export function sectionLabel(bucket, windowYears = 5) {
+  if (bucket === 'year') return 'This past year';
+  if (bucket === 'recent') {
+    return Number(windowYears) <= 2 ? 'One to two years ago' : 'One to five years ago';
+  }
+  return '';
+}
 
 function safeUrl(url) {
   return /^https:\/\//i.test(url || '') ? url : '#';
 }
 
-export function renderSection(bucket) {
-  const label = SECTIONS[bucket];
+export function renderSection(bucket, windowYears) {
+  const label = sectionLabel(bucket, windowYears);
   if (!label) return '';
   return `<h3 class="col-span-full pt-2 text-xs font-semibold uppercase tracking-[0.14em] text-zinc-500 dark:text-zinc-400">${escapeHtml(label)}</h3>`;
 }
@@ -184,19 +186,19 @@ export function renderCard(paper, journal = {}) {
   </article>`;
 }
 
-export function renderItems(all, start, slice, journalsById, asOf, { sections = true } = {}) {
+export function renderItems(all, start, slice, journalsById, asOf, { sections = true, windowYears = 5 } = {}) {
   let html = '';
   slice.forEach((paper, index) => {
     const position = start + index;
     const bucket = bucketOf(paper.published, asOf);
     const previous = position === 0 ? null : bucketOf(all[position - 1].published, asOf);
-    if (sections && bucket !== previous) html += renderSection(bucket);
+    if (sections && bucket !== previous) html += renderSection(bucket, windowYears);
     html += renderCard(paper, journalsById.get(paper.journalId) || {});
   });
   return html;
 }
 
-const ABOUT_COPY = 'InstaPsych provides summaries of new papers from twenty leading psychology journals.';
+const ABOUT_COPY = 'InstaPsych provides summaries of new papers from twenty leading psychology journals. Updated every Monday.';
 const ABOUT_HREF = 'https://github.com/yetanotherchris/Psychology-Notes/blob/main/instapsych/README.md';
 
 function aboutSection() {

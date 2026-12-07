@@ -1,3 +1,4 @@
+import { MAX_YEARS, MIN_VISIBLE, RECENT_YEARS, papersWithinYears } from './order.js';
 import { matchesQuery } from './search.js';
 
 /** How many cards mount at once. The next batch is the same size. */
@@ -20,6 +21,24 @@ export function filterPapers(papers, {
     if (!matchesQuery(paper, query)) return false;
     return true;
   });
+}
+
+/**
+ * Papers the page may show. Start with the last two years of `asOf`.
+ * If the active filters leave fewer than 20, use the last five years.
+ * Papers older than five years are never included.
+ */
+export function visiblePapers(papers, {
+  asOf,
+  minCount = MIN_VISIBLE,
+  ...criteria
+} = {}) {
+  const recent = filterPapers(papersWithinYears(papers, asOf, RECENT_YEARS), criteria);
+  if (recent.length >= minCount) return { papers: recent, years: RECENT_YEARS };
+  return {
+    papers: filterPapers(papersWithinYears(papers, asOf, MAX_YEARS), criteria),
+    years: MAX_YEARS,
+  };
 }
 
 /** First page, or the next batch, never past the end of the filtered list. */

@@ -1,4 +1,4 @@
-import { orderPapers } from './order.js';
+import { MAX_YEARS, orderPapers, papersWithinYears } from './order.js';
 import { formatIssueDate } from './format.js';
 import { participantSummary } from './study.js';
 import { SITE_NAME, SITE_TAGLINE, siteUrl } from './site.js';
@@ -82,8 +82,13 @@ export function paperMarkdown(paper) {
   return `${lines.join('\n')}\n`;
 }
 
+/** Papers the site can show, and the only papers the agent files list. */
+export function listedPapers(data) {
+  return papersWithinYears(data.papers || [], data.asOf, MAX_YEARS);
+}
+
 export function orderedPapers(data) {
-  return orderPapers(data.papers || [], { asOf: data.asOf, seed: data.shuffleSeed }).ordered;
+  return orderPapers(listedPapers(data), { asOf: data.asOf, seed: data.shuffleSeed }).ordered;
 }
 
 export function indexMarkdown(data) {
@@ -113,7 +118,7 @@ export function llmsText(data) {
 
 > ${SITE_TAGLINE}
 
-A static feed of recent papers from twenty leading psychology journals. Each paper has a plain-language Quick face, a Findings summary, study details taken from the paper, and the original abstract.
+A static feed of papers from the last five years, drawn from twenty leading psychology journals. Each paper has a plain-language Quick face, a Findings summary, study details taken from the paper, and the original abstract.
 
 ## Docs
 
@@ -129,7 +134,7 @@ ${items.join('\n')}
 
 export function searchIndex(data) {
   return {
-    papers: (data.papers || []).map((paper) => ({
+    papers: listedPapers(data).map((paper) => ({
       slug: paper.slug,
       headline: paper.headline,
       title: paper.title,

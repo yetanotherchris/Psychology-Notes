@@ -81,6 +81,7 @@ export function selectSpread(papers, limit, from, to, { openEnd = false } = {}) 
  * The OpenAlex date filters for one refresh.
  * `year` and `recent` are one query per kept slot. The last year slice has
  * `to: null` so a paper dated after asOf is still eligible.
+ * Papers older than five years are not requested.
  */
 export function windowPlans(cutoffs, limits) {
   const year = dateSlices(cutoffs.yearFrom, cutoffs.asOf, limits.lastYear).map((slice, index, all) => ({
@@ -91,9 +92,27 @@ export function windowPlans(cutoffs, limits) {
     from: slice.from,
     to: slice.to,
   }));
-  return {
-    year,
-    recent,
-    classicTo: cutoffs.classicTo,
-  };
+  return { year, recent };
+}
+
+/** The OpenAlex queries one journal refresh sends. No classics query. */
+export function openAlexFilters(base, cutoffs, limits) {
+  const plans = windowPlans(cutoffs, limits);
+  const rows = [];
+  for (const slice of plans.year) {
+    const upper = slice.to ? `,to_publication_date:${slice.to}` : '';
+    rows.push({
+      window: 'year',
+      filter: `${base},from_publication_date:${slice.from}${upper}`,
+      sort: 'publication_date:desc',
+    });
+  }
+  for (const slice of plans.recent) {
+    rows.push({
+      window: 'recent',
+      filter: `${base},from_publication_date:${slice.from},to_publication_date:${slice.to}`,
+      sort: 'publication_date:desc',
+    });
+  }
+  return rows;
 }

@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import test from 'node:test';
 import { addDays, bucketCutoffs, formatDay, utcDay } from '../src/order.js';
-import { dateSlices, selectSpread, windowPlans } from '../src/select.js';
+import { dateSlices, openAlexFilters, selectSpread, windowPlans } from '../src/select.js';
 
 const AS_OF = '2026-12-05';
 
@@ -97,7 +98,27 @@ test('queue plans ask for each slot of the window, not one newest page', () => {
   assert.equal(plans.recent[0].from, '2021-12-05');
   assert.equal(plans.recent.at(-1).to, '2025-12-04');
   assert.ok(plans.recent.some((slice) => slice.to < '2024-01-01'));
-  assert.equal(plans.classicTo, '2021-12-04');
+  assert.equal(plans.classicTo, undefined);
   const recentDays = plans.recent.map((slice) => slice.from);
   assert.deepEqual(recentDays, [...recentDays].sort());
+});
+
+test('the weekly fetch does not request papers older than five years', () => {
+  const config = JSON.parse(fs.readFileSync(new URL('../config/journals.json', import.meta.url), 'utf8'));
+  assert.equal(config.perJournal.older ?? 0, 0);
+  assert.equal(config.perJournal.lastYear, 8);
+  assert.equal(config.perJournal.oneToFiveYears, 8);
+  const cutoffs = bucketCutoffs(AS_OF);
+  const base = 'primary_location.source.id:S1,has_abstract:true,type:article|review';
+  const rows = openAlexFilters(base, cutoffs, config.perJournal);
+  assert.equal(rows.length, 16);
+  assert.deepEqual([...new Set(rows.map((row) => row.window))].sort(), ['recent', 'year']);
+  for (const row of rows) {
+    assert.equal(row.sort, 'publication_date:desc');
+    assert.equal(row.filter.includes('cited_by_count'), false);
+    const from = /from_publication_date:(\d{4}-\d{2}-\d{2})/.exec(row.filter);
+    assert.ok(from, row.filter);
+    assert.ok(from[1] >= cutoffs.recentFrom, row.filter);
+    assert.equal(row.filter.includes(`to_publication_date:${cutoffs.classicTo}`) && !row.filter.includes('from_publication_date'), false);
+  }
 });

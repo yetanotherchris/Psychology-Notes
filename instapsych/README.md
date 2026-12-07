@@ -8,7 +8,7 @@ Each paper is a card with three faces. Topic tags stay at the top. The journal a
 2. **Findings.** The same headline, a longer plain-English summary, and three to five key facts. The headline is not the paper’s title.
 3. **Abstract.** The real paper title, the original abstract, the authors, the journal, the date, and a link to the paper. Use the tabs to switch faces. A sideways swipe does the same thing.
 
-Sort, journal, topic, and open-science controls sit in a left drawer, with a search box above them. Sort by is Random unless the address has `?sort=latest`. An About note, with a link to this readme, is the last section in the drawer and starts collapsed. Search covers the headline, quick points, findings, title, abstract, tags, and journal, and it combines with the filters. On a wide screen the drawer is open and stays put while the feed scrolls; the Filters button collapses it. On a small screen it stays closed until Filters is tapped, then slides in over a dimmed page. Press `/` to focus search. Open access, open data, and preregistration badges appear only when a record or the paper's own wording supports them. The feed loads 24 cards at a time and brings in the next 24 as you near the bottom. A “Load more” button does the same thing if the automatic loading does not. The feed stays a single column, about 580 pixels wide, centered beside the drawer. On a wide screen the site title starts at the drawer's right edge, in line with the feed.
+Sort, journal, topic, and open-science controls sit in a left drawer, with a search box above them. Sort by is Random unless the address has `?sort=latest`. An About note, with a link to this readme, is the last section in the drawer and starts collapsed. It says the feed is updated every Monday. Search covers the headline, quick points, findings, title, abstract, tags, and journal, and it combines with the filters. On a wide screen the drawer is open and stays put while the feed scrolls; the Filters button collapses it. On a small screen it stays closed until Filters is tapped, then slides in over a dimmed page. Press `/` to focus search. Open access, open data, and preregistration badges appear only when a record or the paper's own wording supports them. The feed loads 24 cards at a time and brings in the next 24 as you near the bottom. A “Load more” button does the same thing if the automatic loading does not. The feed stays a single column, about 580 pixels wide, centered beside the drawer. On a wide screen the site title starts at the drawer's right edge, in line with the feed.
 
 Each paper has a stable slug. The card is at `/#/p/<slug>`, and a Markdown link on the Abstract face points at `/papers/<slug>.md`. `npm run build:instapsych` also writes `index.md`, `llms.txt`, `search.json`, and `sitemap.xml`.
 
@@ -65,14 +65,14 @@ Set `OPENALEX_MAILTO` to your email so requests sit in the polite pool. A free `
 
 ### Where the records come from
 
-- **OpenAlex** is the main source. It has reconstructed abstracts and the citation counts used to weight older papers. Journals are matched by ISSN.
+- **OpenAlex** is the main source. It has reconstructed abstracts and citation counts. Journals are matched by ISSN.
 - **Crossref** is the same API behind public DOI tools such as [Academic Article Search](https://psychology-notes.yetanotherchris.dev/tools/academic-search/). The script calls `https://api.crossref.org/journals/{issn}/works` and, when the publisher deposited an abstract, prefers that text. Several APA journals deposit no abstracts to Crossref, so those cards stay on the OpenAlex text. Citation counts still come from OpenAlex when a work is listed there.
 
 Papers with no abstract are skipped. Editorials, corrections, and retractions are skipped by title.
 
 ### Add or remove a journal
 
-Edit the `journals` array in `config/journals.json`. Each entry needs an `id`, `name`, `shortName`, and at least one `issn`. `color` is the dot on the card. `perJournal` sets how many candidates to fetch from the last year, from one to five years ago, and from the highly cited older set. Those counts limit the weekly fetch only. They are not a cap on the saved feed, which keeps every paper and only adds new ones. The last-year and one-to-five-year counts are spread across those windows: each fetched paper is the newest one in its own slice. A single newest-first page would fill a busy journal with one recent issue.
+Edit the `journals` array in `config/journals.json`. Each entry needs an `id`, `name`, `shortName`, and at least one `issn`. `color` is the dot on the card. `perJournal` sets how many candidates to fetch from the last year and from one to five years ago. The weekly fetch does not request papers older than five years. Those counts limit the weekly fetch only. They are not a cap on the saved feed, which keeps every paper and only adds new ones. Papers older than five years stay in the file; the site and the agent files stop listing them. The last-year and one-to-five-year counts are spread across those windows: each fetched paper is the newest one in its own slice. A single newest-first page would fill a busy journal with one recent issue.
 
 ```json
 {
@@ -144,12 +144,12 @@ Then run `npm run fetch` again.
 
 ## How the feed is ordered
 
-The on-page feed has a **Sort by** control in the filter drawer. Filters run first. The page then shows that list 24 cards at a time, and each filter change starts again at the first 24.
+The on-page feed has a **Sort by** control in the filter drawer. Both sorts use the same pool. The pool is papers published in the last two years of `papers.json` `asOf`. If the active filters and search leave fewer than 20 papers in that pool, it widens to the last five years. Papers older than five years are never shown. The page then shows that list 24 cards at a time, and each filter change starts again at the first 24.
 
-- **Random** is selected by default, and it does not add a query parameter. Every paper that passes the other filters appears once, in a new shuffle each time the page loads. Changing a journal, topic, open-science filter, or the search keeps that same order for the visit. Reloading shuffles again. There is no date-window grouping, and older papers are not held until the end.
-- **Latest** (`?sort=latest`) lists every paper newest publication date first.
+- **Random** is selected by default, and it does not add a query parameter. The five-year pool is shuffled once when the page loads. The two-year view is that shuffle restricted to the active pool, so a filter that widens the pool keeps the relative order of papers that were already included. Changing a journal, topic, open-science filter, or the search keeps that same order for the visit. Reloading shuffles again. There is no date-window grouping.
+- **Latest** (`?sort=latest`) lists the active pool newest publication date first. Headings are "This past year" and either "One to two years ago" or, when the pool has widened, "One to five years ago".
 
-`orderPapers` in `src/order.js` still orders the generated `index.md`, `llms.txt`, and sitemap, not the page: last year newest first, then one to five years ago newest first, then older papers in a seeded weighted shuffle (`sqrt(citations) + 1`). The shuffle seed stays in `papers.json` for those files.
+`index.md`, `llms.txt`, `search.json`, `sitemap.xml`, and the per-paper markdown pages list the five-year window only: last year newest first, then one to five years ago newest first. `papers.json` still keeps older papers, ordered after those two groups.
 
 ## Journals in the seed
 

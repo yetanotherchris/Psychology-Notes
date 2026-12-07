@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { HEADERS, indexMarkdown, llmsText, paperMarkdown, searchIndex, sitemapXml } from '../src/agent-docs.js';
+import { HEADERS, indexMarkdown, listedPapers, llmsText, paperMarkdown, searchIndex, sitemapXml } from '../src/agent-docs.js';
 import { assignSlugs } from '../src/slug.js';
 import { SITE_URL } from '../src/site.js';
 
@@ -38,9 +38,10 @@ export function generateAgentDocs() {
     fs.writeFileSync(papersPath, `${JSON.stringify(data, null, 2)}\n`);
   }
   const feed = { ...data, papers };
+  const listed = listedPapers(feed);
   fs.mkdirSync(papersDir, { recursive: true });
   const keep = new Set();
-  for (const paper of papers) {
+  for (const paper of listed) {
     const name = `${paper.slug}.md`;
     keep.add(name);
     fs.writeFileSync(path.join(papersDir, name), paperMarkdown(paper));
@@ -56,7 +57,7 @@ export function generateAgentDocs() {
   const html = fs.readFileSync(indexHtmlPath, 'utf8');
   const nextHtml = ensureHead(html);
   if (nextHtml !== html) fs.writeFileSync(indexHtmlPath, nextHtml);
-  return papers.length;
+  return listed.length;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

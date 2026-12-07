@@ -12,6 +12,7 @@ import {
   randomRanks,
   sortVisible,
   weightedShuffle,
+  withinYears,
 } from '../src/order.js';
 
 const AS_OF = '2026-12-05';
@@ -31,6 +32,11 @@ test('cutoffs split the last year, the previous four, and everything older', () 
   assert.equal(bucketOf('2021-12-05', AS_OF), 'recent');
   assert.equal(bucketOf('2021-12-04', AS_OF), 'classic');
   assert.equal(bucketOf('2011-01-15', AS_OF), 'classic');
+  assert.equal(withinYears('2024-12-05', AS_OF, 2), true);
+  assert.equal(withinYears('2024-12-04', AS_OF, 2), false);
+  assert.equal(withinYears('2021-12-05', AS_OF, 5), true);
+  assert.equal(withinYears('2021-12-04', AS_OF, 5), false);
+  assert.equal(withinYears('1983-08-01', AS_OF, 5), false);
 });
 
 test('recent papers stay newest-first and ahead of older papers', () => {

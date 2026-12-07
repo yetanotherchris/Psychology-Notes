@@ -19,7 +19,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { bucketCutoffs, bucketOf } from '../src/order.js';
-import { selectSpread, windowPlans } from '../src/select.js';
+import { openAlexFilters, selectSpread } from '../src/select.js';
 import { abstractDisagreesWithTitle, decodeText, reconstructAbstract, stripJats } from '../src/text.js';
 import { rewriteCard, detectProvider } from '../src/llm.js';
 import { cleanAbstract } from '../src/summary.js';
@@ -358,19 +358,12 @@ async function citationCounts(dois) {
   return { counts, access };
 }
 
-async function fetchDatedWindow(journal, base, slices, limit, from, to, openEnd) {
+async function fetchFilterRows(journal, rows, limit, from, to, openEnd) {
   const collected = [];
-  for (let index = 0; index < slices.length; index += 1) {
-    const slice = slices[index];
-    const upper = slice.to ? `,to_publication_date:${slice.to}` : '';
-    const works = await fetchOpenAlexWindow(
-      journal,
-      `${base},from_publication_date:${slice.from}${upper}`,
-      12,
-      'publication_date:desc',
-    );
+  for (let index = 0; index < rows.length; index += 1) {
+    const works = await fetchOpenAlexWindow(journal, rows[index].filter, 12, rows[index].sort);
     collected.push(...works);
-    if (index < slices.length - 1) await sleep(40);
+    if (index < rows.length - 1) await sleep(40);
   }
   const unique = takeUnique(
     collected.sort((a, b) => String(b.published).localeCompare(String(a.published)) || String(a.id).localeCompare(String(b.id))),
@@ -382,43 +375,30 @@ async function fetchDatedWindow(journal, base, slices, limit, from, to, openEnd)
 async function fetchJournal(journal, cutoffs, limits, savedByKey) {
   const source = journal.openAlexId;
   const base = `primary_location.source.id:${source},has_abstract:true,type:article|review`;
-  const plans = windowPlans(cutoffs, limits);
-  const [yearWorks, recentWorks, classicWorks] = await Promise.all([
-    fetchDatedWindow(
+  const rows = openAlexFilters(base, cutoffs, limits);
+  const [yearWorks, recentWorks] = await Promise.all([
+    fetchFilterRows(
       journal,
-      base,
-      plans.year,
+      rows.filter((row) => row.window === 'year'),
       limits.lastYear,
       cutoffs.yearFrom,
       cutoffs.asOf,
       true,
     ),
-    fetchDatedWindow(
+    fetchFilterRows(
       journal,
-      base,
-      plans.recent,
+      rows.filter((row) => row.window === 'recent'),
       limits.oneToFiveYears,
       cutoffs.recentFrom,
       cutoffs.recentTo,
       false,
-    ),
-    fetchOpenAlexWindow(
-      journal,
-      `${base},to_publication_date:${cutoffs.classicTo}`,
-      Math.max(limits.older + 6, 8),
-      'cited_by_count:desc',
     ),
   ]);
 
   await sleep(150);
   let crossrefWorks = [];
   try {
-    const recent = await fetchCrossref(journal, 'published', 40);
-    await sleep(200);
-    const cited = recent.length
-      ? await fetchCrossref(journal, 'is-referenced-by-count', 20)
-      : [];
-    crossrefWorks = [...recent, ...cited];
+    crossrefWorks = await fetchCrossref(journal, 'published', 40);
   } catch (error) {
     console.warn(`Crossref skipped for ${journal.name}: ${error.message}`);
   }
@@ -429,31 +409,22 @@ async function fetchJournal(journal, cutoffs, limits, savedByKey) {
     if (!crossrefByDoi.has(paper.doi)) crossrefByDoi.set(paper.doi, paper);
   }
 
-  const byDateDesc = (a, b) => String(b.published).localeCompare(String(a.published));
-  const byCites = (a, b) => b.citedByCount - a.citedByCount || byDateDesc(a, b);
   const keepAbstract = (paper) => overlayAbstract(paper, crossrefByDoi, savedByKey);
   const buckets = {
     year: yearWorks.map(keepAbstract).filter(Boolean),
     recent: recentWorks.map(keepAbstract).filter(Boolean),
-    classic: takeUnique(
-      classicWorks.map(keepAbstract).filter(Boolean).sort(byCites),
-      limits.older,
-    ),
   };
 
   const have = new Set(
-    [...buckets.year, ...buckets.recent, ...buckets.classic].map((paper) => paper.doi || titleKey(paper.title)),
+    [...buckets.year, ...buckets.recent].map((paper) => paper.doi || titleKey(paper.title)),
   );
   const additions = [];
   for (const paper of crossrefWorks) {
     const key = paper.doi || titleKey(paper.title);
     if (have.has(key)) continue;
     const bucket = bucketOf(paper.published, cutoffs.asOf);
-    const limit = bucket === 'year'
-      ? limits.lastYear
-      : bucket === 'recent'
-        ? limits.oneToFiveYears
-        : limits.older;
+    if (bucket !== 'year' && bucket !== 'recent') continue;
+    const limit = bucket === 'year' ? limits.lastYear : limits.oneToFiveYears;
     if (buckets[bucket].length >= limit) continue;
     buckets[bucket].push(paper);
     have.add(key);
@@ -471,10 +442,10 @@ async function fetchJournal(journal, cutoffs, limits, savedByKey) {
     }
   }
 
-  const papers = [...buckets.year, ...buckets.recent, ...buckets.classic];
+  const papers = [...buckets.year, ...buckets.recent];
   const fromCrossref = papers.filter((paper) => paper.abstractSource === 'crossref').length;
   console.log(
-    `${journal.shortName}: year ${buckets.year.length}, recent ${buckets.recent.length}, older ${buckets.classic.length}, crossref abstracts ${fromCrossref}`,
+    `${journal.shortName}: year ${buckets.year.length}, recent ${buckets.recent.length}, crossref abstracts ${fromCrossref}`,
   );
   return papers;
 }
@@ -579,7 +550,7 @@ async function main() {
   } else {
     const asOf = new Date();
     const cutoffs = bucketCutoffs(asOf);
-    console.log(`Windows as of ${cutoffs.asOf}: year from ${cutoffs.yearFrom}, recent ${cutoffs.recentFrom} to ${cutoffs.recentTo}, older through ${cutoffs.classicTo}`);
+    console.log(`Windows as of ${cutoffs.asOf}: year from ${cutoffs.yearFrom}, recent ${cutoffs.recentFrom} to ${cutoffs.recentTo}`);
     const journals = await resolveSources(config.journals);
     const savedByKey = indexByIdentity(loadExistingPapers());
     const groups = [];
