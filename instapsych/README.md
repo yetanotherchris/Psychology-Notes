@@ -93,7 +93,7 @@ Grok Bot, the owner's AI assistant, does the scheduled work with Cursor cloud ag
 Monday runs in this order:
 
 1. **Paper refresh, around 07:00.** Grok Bot follows [`BOT_INSTRUCTIONS.md`](BOT_INSTRUCTIONS.md): queue new papers from the configured journals, write the cards, merge, validate, and build. It pushes straight to `main` only when there are new papers, usually by about 08:00. The commit message looks like `InstaPsych weekly refresh: N new papers`.
-2. **Gemini review, after the refresh.** The owner's Gemini review acts as an independent peer reviewer and opens GitHub issues about problems with the paper summaries.
+2. **Gemini review, after the refresh.** The owner's Gemini review acts as an independent peer reviewer following [`REVIEW-AGENT.md`](REVIEW-AGENT.md) and opens GitHub issues about problems with the paper summaries.
 3. **Review-issue fixes, around 12:00.** Grok Bot checks each claim against the paper. When the claim is right, it fixes the card data, validates, builds, pushes to `main` with `Fixes #N`, and closes the issue with a note. When it disagrees, it comments with the reasoning and leaves the issue open for the owner.
 
 Grok Bot acts only on issues opened by yetanotherchris, or on issues that carry a maintainer-applied label such as `instapsych`. Issues from anyone else are left untouched. If Gemini opens issues from another account, label them `instapsych`.
@@ -102,7 +102,7 @@ Grok Bot acts only on issues opened by yetanotherchris, or on issues that carry 
 
 Audits compare each paper's AI-generated **Quick** and **Findings** fields in `public/data/papers.json` against its source `title` and `abstract` for factual errors, invented claims, wrong numbers, reversed effects, or overstatements.
 
-When opening a GitHub issue for problems found during an audit, use this template:
+Full audit steps, review criteria, and verification rules live in [`REVIEW-AGENT.md`](REVIEW-AGENT.md). When opening a GitHub issue for problems found during an audit, use this template:
 
 - **Title:** `InstaPsych: <brief summary of issues> (YYYY-MM-DD)` — always start with `InstaPsych: ` and put the audit date in brackets at the end.
 - **Description:** Include the audit date near the top (e.g. `**Audit date:** YYYY-MM-DD`), followed by a brief summary and each flagged paper with its `id`/`slug`, the affected field (`headline`, `quickSummary`, `quickPoints`, `plainSummary`, or `bullets`), what conflicts with the abstract, and the relevant quote or correction.
