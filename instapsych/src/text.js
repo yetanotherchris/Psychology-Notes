@@ -76,6 +76,30 @@ function languageScores(text) {
   return { english, other };
 }
 
+const FRONT_MATTER_TYPES = new Set(['editorial', 'erratum', 'paratext']);
+
+/**
+ * Issue overviews and other editorial front matter, not studies.
+ * The abstract and title checks are anchored at the start, so a study that
+ * only mentions "this issue" later in the text is kept.
+ */
+const ISSUE_ABSTRACT = /^(?:this issue of the journal|in this month['’]s issue|in this issue|this issue)\b/i;
+const ISSUE_TITLE = /^in this issue\b/i;
+
+function workKind(type) {
+  const value = String(type || '').trim().toLowerCase();
+  if (!value) return '';
+  const slash = value.lastIndexOf('/');
+  return slash >= 0 ? value.slice(slash + 1) : value;
+}
+
+export function isEditorialFrontMatter({ title = '', abstract = '', type = '' } = {}) {
+  if (FRONT_MATTER_TYPES.has(workKind(type))) return true;
+  if (ISSUE_TITLE.test(String(title || '').trim())) return true;
+  if (ISSUE_ABSTRACT.test(String(abstract || '').trim())) return true;
+  return false;
+}
+
 /**
  * True when an English title is paired with an abstract in another language.
  * OpenAlex sometimes attaches a different repository article's abstract to a

@@ -20,7 +20,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { bucketCutoffs, bucketOf } from '../src/order.js';
 import { openAlexFilters, selectSpread } from '../src/select.js';
-import { abstractDisagreesWithTitle, decodeText, reconstructAbstract, stripJats } from '../src/text.js';
+import { abstractDisagreesWithTitle, decodeText, isEditorialFrontMatter, reconstructAbstract, stripJats } from '../src/text.js';
 import { rewriteCard, detectProvider } from '../src/llm.js';
 import { cleanAbstract } from '../src/summary.js';
 import { accumulatePapers, classifyRefresh, hasSavedCard, identityKeys, indexByIdentity, sortFeed, thinSelection } from '../src/refresh.js';
@@ -162,8 +162,9 @@ async function resolveSources(journals) {
 
 function normalizeOpenAlex(work, journal) {
   const title = decodeText(work.display_name || '');
-  if (title.length < 12 || SKIP_TITLE.test(title) || /^introduction$/i.test(title.trim())) return null;
   const abstract = reconstructAbstract(work.abstract_inverted_index);
+  if (isEditorialFrontMatter({ title, abstract, type: work.type })) return null;
+  if (title.length < 12 || SKIP_TITLE.test(title) || /^introduction$/i.test(title.trim())) return null;
   if (abstract.length < 80) return null;
   if (/previous page\s*\|\s*next page/i.test(abstract)) return null;
   if (/outgoing editorial team|\bthis editorial\b/i.test(abstract)) return null;
@@ -228,8 +229,9 @@ function crossrefDate(item) {
 
 function normalizeCrossref(item, journal) {
   const title = decodeText((item.title || [])[0] || '');
-  if (title.length < 12 || SKIP_TITLE.test(title) || /^introduction$/i.test(title.trim())) return null;
   const abstract = stripJats(item.abstract || '');
+  if (isEditorialFrontMatter({ title, abstract, type: item.type })) return null;
+  if (title.length < 12 || SKIP_TITLE.test(title) || /^introduction$/i.test(title.trim())) return null;
   if (abstract.length < 80) return null;
   if (/previous page\s*\|\s*next page/i.test(abstract)) return null;
   const doi = doiKey(item.DOI);
@@ -411,7 +413,11 @@ async function fetchJournal(journal, cutoffs, limits, savedByKey) {
     if (!crossrefByDoi.has(paper.doi)) crossrefByDoi.set(paper.doi, paper);
   }
 
-  const keepAbstract = (paper) => overlayAbstract(paper, crossrefByDoi, savedByKey);
+  const keepAbstract = (paper) => {
+    const overlaid = overlayAbstract(paper, crossrefByDoi, savedByKey);
+    if (!overlaid || isEditorialFrontMatter(overlaid)) return null;
+    return overlaid;
+  };
   const buckets = {
     year: yearWorks.map(keepAbstract).filter(Boolean),
     recent: recentWorks.map(keepAbstract).filter(Boolean),

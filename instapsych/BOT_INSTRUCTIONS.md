@@ -110,6 +110,10 @@ What it does:
    - The reconstructed or Crossref abstract is under 80 characters.
    - The title is under 12 characters.
    - The title starts with editorial, correction, erratum, corrigendum, retraction, expression of concern, in memoriam, acknowledgement, acknowledgment, or letter to the editor.
+   - The title is exactly "Introduction", or it starts with "In This Issue".
+   - The abstract starts with "This issue of the Journal", "In this issue", "This issue", or "In this month's issue". These are journal issue overviews, not studies.
+   - The abstract contains "previous page | next page", or it names an outgoing editorial team or "this editorial".
+   - The OpenAlex or Crossref type is editorial, erratum, or paratext. The OpenAlex query already asks only for articles and reviews.
    - There is no DOI and no landing-page URL.
 6. Dedupes inside a window by DOI, then by normalized title. The same paper is not kept twice.
 7. Compares the selection with `instapsych/public/data/papers.json`. A selected paper is already in the feed when any identity matches:
