@@ -1,4 +1,4 @@
-# Teen girls with ADHD and depression improved less in CBT overall, yet gained nearly twice as much one-on-one
+# Depressed teen girls with ADHD improved less in CBT than depressed boys, while girls gained nearly twice as much one-on-one
 
 - **Date:** 26 Jan 2026
 - **Journal:** Journal of Attention Disorders
@@ -10,7 +10,7 @@
 
 ## Quick
 
-CBT helped teens with ADHD, but depressed girls improved less and did almost twice as well in solo sessions.
+CBT helped teens with ADHD, though depressed girls improved less than depressed boys; overall, girls gained almost twice as much in solo sessions.
 
 - Trial data covered 200 European teens aged 12 to 18
 - Depression dampened ADHD CBT gains more for girls
@@ -39,5 +39,5 @@ Looking across randomized trials of 200 adolescents aged 12 to 18 in Norway and 
 
 OBJECTIVE: This study investigates the effectiveness of Cognitive Behavioral Therapy (CBT) for adolescents with ADHD, while focusing on gender differences and comorbid internalizing symptoms. METHOD: A quantitative secondary data analysis was performed on 200 adolescents aged 12 to 18 years who participated in randomized control trials in either the Netherlands or Norway. RESULTS: Overall, CBT significantly reduced ADHD symptoms from pretest to posttest on parent measures; however, treatment response varied based on gender, internalizing symptoms, and treatment formats. Girls with elevated depression showed significantly smaller reductions in ADHD symptoms compared to boys with similar depressive profiles (p =.02), even after controlling for baseline ADHD severity. Effect size analyses revealed that girls benefited from both CBT delivery formats, but symptom improvement was nearly twice as large in individual CBT (d = 0.90, large effect) compared to group CBT (d = 0.49, moderate effect). CONCLUSION: These findings suggest that depression may impact treatment response among girls, and that individual CBT may offer enhanced benefits for adolescent girls with ADHD.
 
-Permalink: https://instapsych.yetanotherchris.dev/#/p/teen-girls-with-adhd-and-depression-improved-less-in-cbt-overall-yet-gai
+Permalink: https://instapsych.yetanotherchris.dev/#/p/depressed-teen-girls-with-adhd-improved-less-in-cbt-than-depressed-boys
 

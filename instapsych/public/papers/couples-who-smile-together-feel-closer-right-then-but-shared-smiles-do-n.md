@@ -18,7 +18,7 @@ Couples whose smiles match feel closer in that moment, yet matching smiles do no
 
 ## Findings
 
-Across 50 distressed couples in weekly therapy, partners whose smiles synced up during six-minute video chats reported stronger relationship quality at that same point in time, even after accounting for how much each person smiled alone. However, matched smiling during one session did not predict whether the relationship improved by the next session or after treatment ended.
+Across 50 distressed couples in weekly therapy, partners whose smiles synced up during six-minute recorded conversations reported stronger relationship quality at that same point in time, even after accounting for how much each person smiled alone. However, matched smiling during one session did not predict whether the relationship improved by the next session or after treatment ended.
 
 - Fifty distressed couples completed 11 to 14 weekly sessions of Emotion-Focused Couple Therapy and recorded six-minute conversations before each session.
 - Automated facial coding measured moment-to-moment smile intensity and calculated maximum cross-correlation synchrony between partners.

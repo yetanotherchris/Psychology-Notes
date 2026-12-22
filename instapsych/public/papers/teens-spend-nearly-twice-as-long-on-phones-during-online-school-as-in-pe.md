@@ -10,15 +10,15 @@
 
 ## Quick
 
-Tracked phone data from 139 teens showed much heavier phone use during online classes than in-person school. Most of that time went to off-task social media.
+Tracked phone data from 139 teens showed much heavier phone use during online classes than in-person school. Much of that use was off-task, with social media the top category.
 
 - Online classes had 133.5 median minutes of use
 - In-person classes cut median use to 70.7 minutes
-- Off-task social media drove most school-hour use
+- Off-task use was common, led by social media
 
 ## Findings
 
-Six months of objective phone tracking among 139 U.S. teens showed that school-hour phone time varied sharply by class format. Teens spent a median of 133.5 minutes on phones during online classes, compared with 70.7 minutes during in-person classes and 92.4 minutes on non-school days, mostly off-task on social media.
+Six months of objective phone tracking among 139 U.S. teens showed that school-hour phone time varied sharply by class format. Teens spent a median of 133.5 minutes on phones during online classes, compared with 70.7 minutes during in-person classes and 92.4 minutes on non-school days, often off-task with social media the most used category.
 
 - Researchers tracked smartphone activity objectively over six months in 2021–2022 among 139 U.S. teens aged 13 to 17 (mean age 15.52, 47.2% female).
 - Median phone use during school hours was highest during online classes (133.50 minutes), lowest during face-to-face classes (70.74 minutes), and in between on non-school days (92.38 minutes).

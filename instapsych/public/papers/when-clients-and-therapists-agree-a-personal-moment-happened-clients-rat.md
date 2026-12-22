@@ -9,7 +9,7 @@
 
 ## Quick
 
-Therapists and clients usually agree on when the therapist opened up in the moment. Better agreement makes sessions feel more helpful over time, even if daily functioning stays the same.
+Better agreement tracks with sessions feeling more helpful over time, though it was not linked to changes in daily functioning.
 
 - 102 clients and 60 therapists tracked in-session disclosures
 - Both parties generally agreed on when disclosures occurred
@@ -17,7 +17,7 @@ Therapists and clients usually agree on when the therapist opened up in the mome
 
 ## Findings
 
-When therapists shared real-time reactions about the therapy relationship, clients and clinicians generally agreed on which sessions included those disclosures. Pairs who stayed more in sync on when those moments occurred saw larger gains in how helpful clients felt sessions were, though overall symptom functioning did not change.
+When therapists shared real-time reactions about the therapy relationship, clients and clinicians generally agreed on which sessions included those disclosures. Pairs who stayed more in sync on when those moments occurred saw larger gains in how helpful clients felt sessions were, though congruence was not linked to changes in clients' overall functioning.
 
 - At a university clinic, 102 clients and 60 therapists reported after every session whether immediate therapist self-disclosure had taken place.
 - Clients also rated their general functioning before each session and the session's quality afterward.

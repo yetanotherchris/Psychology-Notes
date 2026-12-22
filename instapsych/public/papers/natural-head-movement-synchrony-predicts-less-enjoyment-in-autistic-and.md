@@ -18,7 +18,7 @@ Teens and kids matched each other's head movements just as much in mixed pairs, 
 
 ## Findings
 
-Using computer vision to track video chats between autistic and non-autistic youth, investigators found real head-movement synchrony across every pairing type, with no gap between mixed and matched pairs. Surprisingly, stronger head synchrony went along with less enjoyment and greater discomfort for the young people talking.
+Using computer vision to track video-recorded conversations between autistic and non-autistic youth, investigators found real head-movement synchrony across every pairing type, with no gap between mixed and matched pairs. Surprisingly, stronger head synchrony went along with less enjoyment and greater discomfort for the young people talking.
 
 - Autistic and non-autistic youth were paired into autistic-only, mixed, and non-autistic-only pairs for a short videotaped getting-to-know-you conversation.
 - Head positions were tracked frame by frame with OpenPose and analyzed using cross-wavelet coherence to measure natural movement synchrony.

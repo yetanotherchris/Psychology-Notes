@@ -10,11 +10,11 @@
 
 ## Quick
 
-Data from 36 trials show that mixing trauma therapy with substance-use medicine cuts PTSD and drinking most. Most active therapies still helped over a year.
+Data from 36 trials show that mixing trauma therapy with substance-use medicine cuts PTSD and drinking most. Nearly all treatments reduced PTSD symptoms and drinking.
 
 - Meta-analysis combined 4,046 patients across 36 clinical trials
 - Trauma therapy plus addiction medicine gave largest symptom drops
-- Nearly all active treatments beat usual care over time
+- Nearly all treatments reduced PTSD symptoms and alcohol use
 
 ## Findings
 
@@ -23,7 +23,7 @@ Combining data from 4,046 adults across 36 trials showed that pairing trauma-foc
 - The individual-patient meta-analysis pooled 36 clinical trials covering 4,046 adults diagnosed with both PTSD and alcohol or drug use disorders.
 - Against treatment as usual, pairing trauma-focused therapy with substance-use medication achieved the largest end-of-treatment improvements in PTSD (d = -0.92) and alcohol severity (d = -1.10).
 - Standalone addiction medications and both integrated and nonintegrated trauma-focused therapies also delivered large benefits compared with usual care.
-- Improvements in PTSD and drinking appeared across almost all tested treatments and persisted at 12-month follow-up.
+- Reductions in PTSD and drinking appeared across almost all tested treatments, with combined behavioral and alcohol-medication care yielding early and sustained gains.
 
 ## Study details
 

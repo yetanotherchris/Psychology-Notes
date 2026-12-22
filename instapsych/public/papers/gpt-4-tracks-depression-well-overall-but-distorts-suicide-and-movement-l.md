@@ -1,4 +1,4 @@
-# GPT-4 and GPT-5 track depression well overall, yet distort suicide and movement links
+# GPT-4 tracks depression well overall but distorts suicide and movement links, while GPT-5 shifts slightly
 
 - **Date:** 27 Jul 2026
 - **Journal:** Journal of Psychopathology and Clinical Science
@@ -40,5 +40,5 @@ A measurement analysis tested how GPT-4 and GPT-5 connect depression symptoms wh
 
 The use of large language models (LLMs) such as ChatGPT (GPT-4/GPT-5) for mental health is growing rapidly, including their use to assess and help people with mood disorders, such as depression. However, we have a limited understanding of the schema of mental disorders in these language models, that is, how they internally associate and interpret the symptoms. In this work, we used contemporary measurement theory to decode how GPT-4 and GPT-5 interrelate depressive symptoms, providing an explanation of how large language models behave in clinical applications. First, we evaluated whether these models can reliably detect depressive constructs, finding that GPT-4 (a) demonstrated strong convergent validity with standard instruments and expert judgments (r =.70-.81). We mapped the model's internal schema of depression, showing that it (b) organized symptoms into an interconnected network (symptom correlations r =.23-.78) that largely aligned with the established clinical literature. However, it (c) underemphasized the relationship between suicidality and other symptoms while overemphasizing the importance of psychomotor symptoms. Finally, the associations (d) suggested novel hypotheses for symptom mechanisms, for instance, indicating that sleep and fatigue are broadly influenced by other depressive symptoms, whereas worthlessness/guilt is selectively associated with depressed mood. GPT-5 showed slightly lower convergence with self-report, which our analysis attributed to changes in the relationships among symptoms. These insights provide a generalizable, empirical foundation for understanding language models' mental health assessments across models and disorders.
 
-Permalink: https://instapsych.yetanotherchris.dev/#/p/gpt-4-and-gpt-5-track-depression-well-overall-yet-distort-suicide-and-mo
+Permalink: https://instapsych.yetanotherchris.dev/#/p/gpt-4-tracks-depression-well-overall-but-distorts-suicide-and-movement-l
 

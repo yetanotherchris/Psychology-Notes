@@ -10,10 +10,10 @@
 
 ## Quick
 
-Teenagers got better at ignoring angry faces as they grew older, unless they had faced threatening adversity.
+Teenagers got better at ignoring angry faces as they grew older, though those exposed to more threatening adversity improved less.
 
 - 902 teens tested twice between ages 12 and 16
-- Threat exposure slowed progress in curbing angry reactions
+- Threat exposure slowed gains in ignoring angry faces
 - Deprivation did not blunt emotional control gains
 
 ## Findings

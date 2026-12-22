@@ -10,10 +10,10 @@
 
 ## Quick
 
-Online parent classes help families of kids with neurodisabilities thrive, and adding a coach makes the gains stick.
+Among families who completed most modules, online parent classes improved family well-being, with coaching yielding steadier gains.
 
-- Randomized 454 families over a 10-month trial
-- Up to 28% saw meaningful clinical family gains
+- Analyzed 248 adherent families from 454 randomized
+- 10 to 28 percent of adherent families saw reliable gains
 - Coaching strengthened and extended communication improvements
 
 ## Findings

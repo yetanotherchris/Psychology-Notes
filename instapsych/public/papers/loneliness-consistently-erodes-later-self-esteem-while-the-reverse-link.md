@@ -1,4 +1,4 @@
-# Loneliness consistently erodes later self-esteem, while low self-esteem rarely drives future loneliness
+# Loneliness consistently erodes later self-esteem, while the reverse link is less consistent
 
 - **Date:** 14 Dec 2026
 - **Journal:** Journal of Personality and Social Psychology
@@ -39,5 +39,5 @@ Tracking 19,841 Dutch residents over 17 years and 16,006 German residents over 1
 
 How does individuals’ subjective evaluation of their social world (i.e., loneliness) relate to their evaluation of their inner world (i.e., self-esteem)? Existing longitudinal evidence has yielded mixed conclusions regarding both the direction and magnitude of the association, because prior studies have often conflated stable between-person differences with within-person changes and relied on fixed but heterogeneous measurement intervals. Using continuous-time modeling, we examined how within-person dynamics between loneliness and self-esteem unfold across time in two large-scale panel studies. In Study 1, a nationally representative Dutch panel study spanning 17 years (Longitudinal Internet Studies for the Social Sciences; N = 19,841), loneliness and self-esteem showed reciprocal associations after accounting for stable between-person differences. However, the loneliness-to-self-esteem scar pathway was stronger than the self-esteem-to-loneliness vulnerability pathway. This pattern generalized across global, emotional, and social loneliness. Study 2, a conceptual replication in the German Pairfam panel study spanning 14 years (N = 16,006), provided converging evidence for the scar pathway, but not for the vulnerability pathway in the expected direction. Together, these findings highlight loneliness as a consistent predictor of subsequent changes in self-esteem, while the reverse pathway appears less consistent and more context-dependent.
 
-Permalink: https://instapsych.yetanotherchris.dev/#/p/loneliness-consistently-erodes-later-self-esteem-while-low-self-esteem-r
+Permalink: https://instapsych.yetanotherchris.dev/#/p/loneliness-consistently-erodes-later-self-esteem-while-the-reverse-link
 

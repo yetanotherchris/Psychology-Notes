@@ -9,7 +9,7 @@
 
 ## Quick
 
-Young children's preference for room shapes or landmarks when finding their way connects to the size of two right-side brain areas.
+Young children's preference for geometric cues or landmarks when finding their way connects to the size of two right-side brain areas.
 
 - Structural brain scans tested 122 young children
 - Larger right parahippocampal volume backed shape-based wayfinding
@@ -17,7 +17,7 @@ Young children's preference for room shapes or landmarks when finding their way 
 
 ## Findings
 
-Brain scans of 122 children aged four to nearly eight years revealed that different spatial navigation strategies map onto specific right-hemisphere structures. Larger right parahippocampal gyrus volume tracked with relying on room shape, whereas smaller right retrosplenial cortex volume and older age tracked with using landmarks.
+Brain scans of 122 children aged four to nearly eight years revealed that different spatial navigation strategies map onto specific right-hemisphere structures. Larger right parahippocampal gyrus volume tracked with relying on geometric cues, whereas smaller right retrosplenial cortex volume and older age tracked with using landmarks.
 
 - A sample of 122 typically developing children aged 48 to 95 months completed a structural MRI scan and a spatial reorientation task.
 - Analyses tested whether hippocampal, parahippocampal, and retrosplenial volumes predicted geometric versus landmark strategies while controlling for age, sex, parent education, head size, and scanner motion.

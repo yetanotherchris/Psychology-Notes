@@ -10,15 +10,15 @@
 
 ## Quick
 
-Being socially excluded in a game made 15-to-17-year-olds feel more suspicious, especially if they had faced bullying or discrimination before. Harsh past treatment fed negative views of self and others and narrowed social learning.
+Being socially excluded in a game made 15-to-17-year-olds feel more suspicious, especially after bullying or discrimination. Negative self and other views linked past mistreatment to paranoia, alongside a slower social-learning rate.
 
 - Experiment randomly assigned 502 UK teens to inclusion or exclusion
-- Past mistreatment made exclusion trigger sharper paranoia and slower learning
+- Exclusion raised paranoia more after past mistreatment
 - Negative self and other views bridged early mistreatment and paranoia
 
 ## Findings
 
-In an experiment with 502 UK teenagers aged 15 to 17, being socially excluded in an experimental game (Cyberball) triggered greater paranoia—especially among teens with histories of bullying or discrimination. Prior mistreatment fueled paranoia through negative views of oneself and others and also slowed how flexibly teens updated social learning.
+In an experiment with 502 UK teenagers aged 15 to 17, being socially excluded in an experimental game (Cyberball) triggered greater paranoia, especially among teens with histories of bullying or discrimination. Negative views of oneself and others helped explain the path from prior mistreatment to paranoia, while a restricted social-learning rate also intensified the paranoia that followed exclusion.
 
 - This preregistered experiment included 502 UK adolescents aged 15 to 17 who reported prior social adversity such as bullying and discrimination.
 - Participants were randomly assigned to social inclusion or exclusion in Cyberball and then completed the Intentions Game to gauge social learning and cognitive flexibility.

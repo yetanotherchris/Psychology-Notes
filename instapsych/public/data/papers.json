@@ -326,7 +326,7 @@
       "quickSummary": "IQ scores have gone up in some thinking skills and down in others, and most past studies never checked if the tests measured the same thing over time.",
       "quickPoints": [
         "Data covered over 2.5 million people from 1909 to 2024",
-        "Specific skills shifted from -4.3 to +9.3 IQ points",
+        "Specific skills shifted from -4.3 to +9.3 IQ points per decade",
         "About 94% of estimates skipped formal measurement invariance checks"
       ],
       "openAccess": {
@@ -10508,7 +10508,7 @@
       "citationSource": "openalex",
       "abstract": "How does individuals’ subjective evaluation of their social world (i.e., loneliness) relate to their evaluation of their inner world (i.e., self-esteem)? Existing longitudinal evidence has yielded mixed conclusions regarding both the direction and magnitude of the association, because prior studies have often conflated stable between-person differences with within-person changes and relied on fixed but heterogeneous measurement intervals. Using continuous-time modeling, we examined how within-person dynamics between loneliness and self-esteem unfold across time in two large-scale panel studies. In Study 1, a nationally representative Dutch panel study spanning 17 years (Longitudinal Internet Studies for the Social Sciences; N = 19,841), loneliness and self-esteem showed reciprocal associations after accounting for stable between-person differences. However, the loneliness-to-self-esteem scar pathway was stronger than the self-esteem-to-loneliness vulnerability pathway. This pattern generalized across global, emotional, and social loneliness. Study 2, a conceptual replication in the German Pairfam panel study spanning 14 years (N = 16,006), provided converging evidence for the scar pathway, but not for the vulnerability pathway in the expected direction. Together, these findings highlight loneliness as a consistent predictor of subsequent changes in self-esteem, while the reverse pathway appears less consistent and more context-dependent.",
       "abstractSource": "openalex",
-      "headline": "Loneliness consistently erodes later self-esteem, while low self-esteem rarely drives future loneliness",
+      "headline": "Loneliness consistently erodes later self-esteem, while the reverse link is less consistent",
       "plainSummary": "Tracking 19,841 Dutch residents over 17 years and 16,006 German residents over 14 years showed that feeling lonely steadily predicts lower self-esteem later on. By contrast, lower self-esteem did not reliably predict future loneliness across both countries.",
       "bullets": [
         "Continuous-time modeling separated stable differences between people from changes within the same person over time.",
@@ -10576,7 +10576,7 @@
       "summary": "Tracking 19,841 Dutch residents over 17 years and 16,006 German residents over 14 years showed that feeling lonely steadily predicts lower self-esteem later on. By contrast, lower self-esteem did not reliably predict future loneliness across both countries.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "loneliness-consistently-erodes-later-self-esteem-while-low-self-esteem-r"
+      "slug": "loneliness-consistently-erodes-later-self-esteem-while-the-reverse-link"
     },
     {
       "id": "W4413941568",
@@ -15720,7 +15720,7 @@
       "citationSource": "openalex",
       "abstract": "Language plays a central role in the development of executive functions (EFs). This forum article discusses how language, as a structured environmental stimulus, can shape EF systems and impact EF outcomes. This has implications for developmental and clinical conditions in which language and EFs are jointly affected, and for congenitally deaf children and adults, who often experience reduced access to natural language during development.",
       "abstractSource": "openalex",
-      "headline": "Structured language exposure helps train and shape developing executive function skills",
+      "headline": "Forum article argues structured language exposure helps train executive function skills",
       "plainSummary": "A review article argues that everyday exposure to structured language acts like training for executive functions, helping build skills such as planning and self-control. This perspective sheds light on clinical and developmental conditions where language and thinking skills falter together, as well as outcomes for deaf children with limited early language access.",
       "bullets": [
         "This forum article examines how structured language in a person's environment shapes executive function systems during development.",
@@ -15734,7 +15734,7 @@
         "development",
         "clinical"
       ],
-      "quickSummary": "Learning structured language helps build brain skills for self-control and planning, especially when early language access is limited.",
+      "quickSummary": "A forum piece argues structured language can train planning and self-control, with implications for clinical groups and for deaf people with limited early language access.",
       "quickPoints": [
         "Structured language input helps build executive control skills",
         "Language and executive problems often overlap in clinical conditions",
@@ -15788,7 +15788,7 @@
       "summary": "A review article argues that everyday exposure to structured language acts like training for executive functions, helping build skills such as planning and self-control. This perspective sheds light on clinical and developmental conditions where language and thinking skills falter together, as well as outcomes for deaf children with limited early language access.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "structured-language-exposure-helps-train-and-shape-developing-executive"
+      "slug": "forum-article-argues-structured-language-exposure-helps-train-executive"
     },
     {
       "id": "W7214043478",
@@ -30711,7 +30711,7 @@
       "abstract": "Adolescent social adversity (discrimination, bullying) enhances paranoia—the perception others want to harm or upset you. In this preregistered study (AsPredicted No. 154322), we tested the impact of prior social adversity and current social exclusion on paranoia, self/other beliefs, and latent social-learning processes in UK mid-adolescents (15–17 years, N = 502). In an experimental design, participants completed baseline social-adversity measures before random allocation to a social inclusion/exclusion manipulation (Cyberball), after which the Intentions Game assessed cognitive flexibility. We tested (a) whether adversity and exclusion interact to increase paranoia (b) via (mediated) negative self/other beliefs and (c) if this was moderated by cognitive flexibility. Social exclusion increased paranoia, which was intensified by prior social adversity and restricted learning rate in the Intentions Game. Negative self- and other beliefs mediated the link from social adversity to paranoia, but cognitive flexibility did not moderate. Three distinct discrimination-to-paranoia routes emerged. Findings highlight possible explanatory and intervention targets for reducing adolescent paranoia.",
       "abstractSource": "openalex",
       "headline": "Past bullying and discrimination amplify teens' paranoia during social exclusion via negative beliefs",
-      "plainSummary": "In an experiment with 502 UK teenagers aged 15 to 17, being socially excluded in an experimental game (Cyberball) triggered greater paranoia—especially among teens with histories of bullying or discrimination. Prior mistreatment fueled paranoia through negative views of oneself and others and also slowed how flexibly teens updated social learning.",
+      "plainSummary": "In an experiment with 502 UK teenagers aged 15 to 17, being socially excluded in an experimental game (Cyberball) triggered greater paranoia, especially among teens with histories of bullying or discrimination. Negative views of oneself and others helped explain the path from prior mistreatment to paranoia, while a restricted social-learning rate also intensified the paranoia that followed exclusion.",
       "bullets": [
         "This preregistered experiment included 502 UK adolescents aged 15 to 17 who reported prior social adversity such as bullying and discrimination.",
         "Participants were randomly assigned to social inclusion or exclusion in Cyberball and then completed the Intentions Game to gauge social learning and cognitive flexibility.",
@@ -30726,10 +30726,10 @@
         "learning",
         "mental-health"
       ],
-      "quickSummary": "Being socially excluded in a game made 15-to-17-year-olds feel more suspicious, especially if they had faced bullying or discrimination before. Harsh past treatment fed negative views of self and others and narrowed social learning.",
+      "quickSummary": "Being socially excluded in a game made 15-to-17-year-olds feel more suspicious, especially after bullying or discrimination. Negative self and other views linked past mistreatment to paranoia, alongside a slower social-learning rate.",
       "quickPoints": [
         "Experiment randomly assigned 502 UK teens to inclusion or exclusion",
-        "Past mistreatment made exclusion trigger sharper paranoia and slower learning",
+        "Exclusion raised paranoia more after past mistreatment",
         "Negative self and other views bridged early mistreatment and paranoia"
       ],
       "openAccess": {
@@ -30781,7 +30781,7 @@
           "evidence": ""
         }
       },
-      "summary": "In an experiment with 502 UK teenagers aged 15 to 17, being socially excluded in an experimental game (Cyberball) triggered greater paranoia—especially among teens with histories of bullying or discrimination. Prior mistreatment fueled paranoia through negative views of oneself and others and also slowed how flexibly teens updated social learning.",
+      "summary": "In an experiment with 502 UK teenagers aged 15 to 17, being socially excluded in an experimental game (Cyberball) triggered greater paranoia, especially among teens with histories of bullying or discrimination. Negative views of oneself and others helped explain the path from prior mistreatment to paranoia, while a restricted social-learning rate also intensified the paranoia that followed exclusion.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "past-bullying-and-discrimination-amplify-teens-paranoia-during-social-ex"
@@ -31181,12 +31181,12 @@
       "abstract": "Comparisons with social, expectation-based, counterfactual, and temporal standards may play a significant role in the maintenance of social anxiety disorder (SAD). The general comparative-processing model outlines the comparison process, encompassing comparison frequency, discrepancy, and affective/behavioral impact. For instance, an individual may frequently compare their performance to their colleagues’, perceive themselves as less competent, and consequently experience negative emotions that lead to avoidance. Two studies examined these processes across different time frames. In a 10-day ecological momentary assessment with 133 individuals with probable SAD, daily stressors and all comparison components (frequency, discrepancy, impact) were positively linked to social anxiety both between and within individuals. Additionally, comparison affective and behavioral impact were significant within-person mediators. In Study 2, which had 376 participants and included four assessments over 1 year, stable between-person effects and less consistent within-person effects were found. These findings advance our understanding of comparative thinking in SAD and may inform related therapeutic interventions.",
       "abstractSource": "openalex",
       "headline": "Frequent, distressing mental comparisons drive day-to-day spikes in social anxiety",
-      "plainSummary": "Measuring oneself against other people, personal expectations, past performance, or 'what-if' scenarios went hand in hand with higher social anxiety in both short-term and year-long studies. In daily life, how emotionally upsetting and avoidance-inducing those comparisons felt helped explain why everyday stress heightened social anxiety.",
+      "plainSummary": "Measuring oneself against other people, personal expectations, past performance, or 'what-if' scenarios went hand in hand with higher social anxiety in both short-term and year-long studies. In daily life, how emotionally upsetting and avoidance-inducing those comparisons felt acted as a within-person mediator of daily links with social anxiety.",
       "bullets": [
         "Two studies tested the general comparative-processing model—tracking how often people make comparisons, how big a gap they see, and how strongly those comparisons affect feelings and behavior.",
         "In Study 1, 133 people with probable social anxiety disorder completed 10 days of daily momentary check-ins.",
         "Daily stressors and all three comparison features tracked higher social anxiety both across people and within the same person over time, with emotional and behavioral impact mediating daily links.",
-        "In Study 2, 376 participants assessed four times across one year showed steady differences between people, though within-person day-to-day patterns were less consistent over longer spans.",
+        "In Study 2, 376 participants assessed four times across one year showed steady differences between people, though within-person changes across waves were less consistent over longer spans.",
         "Targeting how people react to self-comparisons could help improve therapy for social anxiety disorder."
       ],
       "tags": [
@@ -31196,10 +31196,10 @@
         "clinical",
         "therapy"
       ],
-      "quickSummary": "Comparing yourself to others, ideals, or the past goes along with worse social anxiety. Day to day, the emotional sting of those comparisons helps turn everyday stress into anxious feelings.",
+      "quickSummary": "Comparing yourself to others, ideals, or the past goes along with worse social anxiety. Day to day, how upsetting and avoidance-inducing those comparisons felt helped explain daily links with anxious feelings.",
       "quickPoints": [
         "Daily tracking of 133 people linked comparisons to social anxiety",
-        "Emotional and behavioral fallout mediated daily stress and anxiety links",
+        "Comparison impact mediated daily social anxiety links",
         "A four-wave, 376-person yearlong study showed stable between-person patterns"
       ],
       "openAccess": {
@@ -31248,7 +31248,7 @@
           "evidence": ""
         }
       },
-      "summary": "Measuring oneself against other people, personal expectations, past performance, or 'what-if' scenarios went hand in hand with higher social anxiety in both short-term and year-long studies. In daily life, how emotionally upsetting and avoidance-inducing those comparisons felt helped explain why everyday stress heightened social anxiety.",
+      "summary": "Measuring oneself against other people, personal expectations, past performance, or 'what-if' scenarios went hand in hand with higher social anxiety in both short-term and year-long studies. In daily life, how emotionally upsetting and avoidance-inducing those comparisons felt acted as a within-person mediator of daily links with social anxiety.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "frequent-distressing-mental-comparisons-drive-day-to-day-spikes-in-socia"
@@ -38014,7 +38014,7 @@
       "citationSource": "openalex",
       "abstract": "While the population and acceptance of LGBTQ people are growing, there are persistent mental health disparities for LGBTQ individuals, especially for emerging adults. Social support is critical for the promotion of well-being. Yet, who receives support and the nature of the support provided can vary based on social identity, including sexual orientation and gender identity. In this study, we demonstrate the benefit of using egocentric social network analysis to advance research about emotional support for sexual minorities. Using a sample of 1,215 undergraduate students (253 sexual minorities) from a large Midwestern university, we show that sexual minorities reported a greater proportion of LGBTQ people yet lower proportion of family members in their social networks. Sexual minorities reported that they were less likely to receive support but were more likely to be nominated by both heterosexuals and sexual minorities as support providers. Finally, sexual minority participants were more likely to rely on friends than parents for emotional support, whereas the opposite was true for heterosexual students. These (and other) findings show how egocentric social network analysis allows for testing hypotheses that capture the interconnected context of relationships. We discuss how findings advance the literature along with limitations and implications. Overall, we show that egocentric social network analysis is a valuable tool to understand social networks as a critical context for development and well-being.",
       "abstractSource": "openalex",
-      "headline": "Sexual minority college students give more emotional support than they receive and lean on friends over parents",
+      "headline": "Sexual minority college students are more often named as support providers yet receive less support, leaning on friends over parents",
       "plainSummary": "Among 1,215 undergraduates, sexual minority students had more LGBTQ peers and fewer family members in their close circles than heterosexual students. They were more often named as people others turn to for support, yet reported receiving less support themselves and relying on friends over parents.",
       "bullets": [
         "Using egocentric social network mapping, the study surveyed 1,215 undergraduates at a large Midwestern university, including 253 sexual minority students.",
@@ -38033,7 +38033,7 @@
       "quickSummary": "LGBTQ college students often act as helpers for peers, yet get less backing themselves and turn to friends before parents.",
       "quickPoints": [
         "Survey mapped social networks of 1,215 Midwestern college students",
-        "Sexual minority students gave more support yet received less",
+        "Sexual minority students were named as providers more often",
         "Friends outranked parents for emotional support among sexual minorities"
       ],
       "openAccess": {
@@ -38084,7 +38084,7 @@
       "summary": "Among 1,215 undergraduates, sexual minority students had more LGBTQ peers and fewer family members in their close circles than heterosexual students. They were more often named as people others turn to for support, yet reported receiving less support themselves and relying on friends over parents.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "sexual-minority-college-students-give-more-emotional-support-than-they-r"
+      "slug": "sexual-minority-college-students-are-more-often-named-as-support-provide"
     },
     {
       "id": "W7236650255",
@@ -38661,8 +38661,8 @@
       "citationSource": "openalex",
       "abstract": "Memorializes George Stephen Howard (1948-2025), emeritus professor of psychology at the University of Notre Dame. He began his academic career at the University of Houston in 1975 and joined the University of Notre Dame in 1981, where he remained for 34 years. Across his various roles, he returned to a central question: how psychology could become a more rigorous, humanistic, and useful science. At Notre Dame, George twice served as department chair, directed the Laboratory for Social Science Research, and supervised more than 70 master’s theses and doctoral dissertations. George was elected fellow of six American Psychological Association divisions and served as president of Divisions 24 and 32. He received an American Psychological Association Presidential Citation from his first doctoral student for lifetime achievement in philosophy, methodology, and the environment.",
       "abstractSource": "openalex",
-      "headline": "Tribute honors George Stephen Howard's 34-year career blending scientific rigor with humanism",
-      "plainSummary": "This memorial tribute celebrates George Stephen Howard (1948–2025), a longtime University of Notre Dame psychologist who explored how psychology could be both rigorous and deeply human. Over four decades, he mentored more than 70 graduate students and led major national psychology divisions.",
+      "headline": "Tribute honors George Stephen Howard's four-decade career blending scientific rigor with humanism",
+      "plainSummary": "This memorial tribute celebrates George Stephen Howard (1948–2025), a longtime University of Notre Dame psychologist who explored how psychology could be both rigorous and deeply human. Over four decades, he oversaw more than 70 graduate theses and dissertations and led major national psychology divisions.",
       "bullets": [
         "George Stephen Howard (1948–2025) began teaching at the University of Houston in 1975 before spending 34 years at the University of Notre Dame starting in 1981.",
         "His work centered on making psychology a more rigorous, humanistic, and practical science.",
@@ -38725,10 +38725,10 @@
           "evidence": ""
         }
       },
-      "summary": "This memorial tribute celebrates George Stephen Howard (1948–2025), a longtime University of Notre Dame psychologist who explored how psychology could be both rigorous and deeply human. Over four decades, he mentored more than 70 graduate students and led major national psychology divisions.",
+      "summary": "This memorial tribute celebrates George Stephen Howard (1948–2025), a longtime University of Notre Dame psychologist who explored how psychology could be both rigorous and deeply human. Over four decades, he oversaw more than 70 graduate theses and dissertations and led major national psychology divisions.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "tribute-honors-george-stephen-howard-s-34-year-career-blending-scientifi"
+      "slug": "tribute-honors-george-stephen-howard-s-four-decade-career-blending-scien"
     },
     {
       "id": "W4408907513",
@@ -46180,8 +46180,8 @@
       "citationSource": "openalex",
       "abstract": "Single-case experimental designs involve short, serially dependent time series that complicate statistical inference. This Monte Carlo simulation evaluated six methods (nonoverlap of all pairs, Tau-U, Hedges's g, piecewise regression, randomization tests, and Bayesian generalized linear models) for Type I error, power, and interval coverage, each assessed for the methods that admit it, across series lengths (N = 15, 30, 60), autocorrelation (ρ = 0,.3,.6), baseline trend, and effect structure within an AB design. The two regression-based methods showed Type I error rates reaching.27-.37 at ρ =.6 and coverage as low as.62. The Type I error rate for nonoverlap of all pairs was inflated with autocorrelation and reached 1.00 under a baseline trend. Coverage for Hedges's g fell from.95 to.69 under a flat baseline and collapsed to.00 under a trending baseline. Because these methods did not control Type I error, their nominally higher power is not commensurable with that of a valid test: At a common calibrated Type I error rate, the randomization test was at least as powerful as either regression method in every equal-allocation level-change condition at N ≥ 30. The apparent validity-sensitivity trade-off is therefore largely an artifact of comparing tests that operate at different actual significance levels, compounded by applying a randomization test to a design containing no randomization. Randomizing the intervention start point restored the test to the largest significance level its discrete reference distribution admits. Type I error control is treated as a prerequisite, and design-level randomization is recommended as the principal remedy.",
       "abstractSource": "openalex",
-      "headline": "Popular single-case statistics trigger high false-positive rates unless intervention timing is randomized",
-      "plainSummary": "Short single-person time-series studies often suffer from linked measurements over time that skew common statistical tests. Simulations of six analysis methods found that regression, nonoverlap, and Hedges's g frequently produce false alarms or poor accuracy, whereas randomizing when treatment starts keeps errors controlled and matches their power.",
+      "headline": "Popular single-case statistics inflate false positives, while randomized start timing enables valid tests",
+      "plainSummary": "Short single-person time-series studies often suffer from linked measurements over time that skew common statistical tests. Simulations of six analysis methods found that regression, nonoverlap, and Hedges's g frequently produce false alarms or poor accuracy, whereas a randomization test with a randomized start point keeps error rates valid and stays competitive on power.",
       "bullets": [
         "Monte Carlo simulations tested six single-case analysis tools across series lengths of 15, 30, and 60, varying autocorrelation, baseline trends, and effect shapes.",
         "Regression-based models reached false-positive rates of 0.27 to 0.37 at high autocorrelation (0.6) with interval coverage dropping to 0.62.",
@@ -46193,7 +46193,7 @@
         "methods",
         "clinical"
       ],
-      "quickSummary": "Many standard tests for single-person studies give false alarms when data points depend on prior ones, unless treatment start is randomized.",
+      "quickSummary": "Many standard tests for single-person studies give false alarms when data points depend on prior ones; randomizing treatment start enables a valid randomization test instead.",
       "quickPoints": [
         "Tested six methods across simulated short series",
         "Regression and overlap stats inflate false alarms",
@@ -46244,10 +46244,10 @@
           "evidence": ""
         }
       },
-      "summary": "Short single-person time-series studies often suffer from linked measurements over time that skew common statistical tests. Simulations of six analysis methods found that regression, nonoverlap, and Hedges's g frequently produce false alarms or poor accuracy, whereas randomizing when treatment starts keeps errors controlled and matches their power.",
+      "summary": "Short single-person time-series studies often suffer from linked measurements over time that skew common statistical tests. Simulations of six analysis methods found that regression, nonoverlap, and Hedges's g frequently produce false alarms or poor accuracy, whereas a randomization test with a randomized start point keeps error rates valid and stays competitive on power.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "popular-single-case-statistics-trigger-high-false-positive-rates-unless"
+      "slug": "popular-single-case-statistics-inflate-false-positives-while-randomized"
     },
     {
       "id": "W7134196148",
@@ -53502,7 +53502,7 @@
       "citationSource": "openalex",
       "abstract": "Ironic language is challenging for many people to understand, and particularly for children. Comprehending irony is considered a major milestone in children's development, as it requires inferring the intentions of the person who is being ironic. However, the theories of irony comprehension generally do not address developmental changes, and there are limited data on children's processing of verbal irony. In the present pre-registered study, we examined, for the first time, how children process and comprehend written irony in comparison to adults. Seventy participants took part in the study (35 10-year-old children and 35 adults). In the experiment, participants read ironic and literal sentences embedded in story contexts while their eye movements were recorded. They also responded to a text memory question and an inference question after each story, and children's levels of reading skills were measured. Results showed that for both children and adults comprehending written irony was more difficult than for literal texts (the \"irony effect\") and was more challenging for children than for adults. Moreover, although children showed longer overall reading times than adults, processing of ironic stories was largely similar between children and adults. One group difference was that for children, more accurate irony comprehension was qualified by faster reading times whereas for adults more accurate irony comprehension involved slower reading times. Interestingly, both age groups were able to adapt to task context and improve their irony processing across trials. These results provide new insights about the costs of irony and development of the ability to overcome them.",
       "abstractSource": "openalex",
-      "headline": "Ten-year-olds read written irony much like adults, though slower reading helps adults more",
+      "headline": "Ten-year-olds read written irony much like adults, though faster reading links to accuracy in kids and slower in adults",
       "plainSummary": "In a preregistered eye-tracking study of 35 ten-year-olds and 35 adults, ironic lines in stories proved harder to grasp than literal ones for both ages, especially for children. Overall reading patterns looked fairly similar across ages, except children got irony right more often when they read faster, whereas adults did better when they slowed down.",
       "bullets": [
         "Thirty-five 10-year-old children and 35 adults read stories containing ironic or literal sentences during eye-tracking and answered memory and inference questions.",
@@ -53574,7 +53574,7 @@
       "summary": "In a preregistered eye-tracking study of 35 ten-year-olds and 35 adults, ironic lines in stories proved harder to grasp than literal ones for both ages, especially for children. Overall reading patterns looked fairly similar across ages, except children got irony right more often when they read faster, whereas adults did better when they slowed down.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "ten-year-olds-read-written-irony-much-like-adults-though-slower-reading"
+      "slug": "ten-year-olds-read-written-irony-much-like-adults-though-faster-reading"
     },
     {
       "id": "W4379054621",
@@ -56146,7 +56146,7 @@
       "quickSummary": "Adults often leave feelings alone when they seem fair or hard to change, and intense distress leaves many unsure what to do.",
       "quickPoints": [
         "Three UK and Australian surveys mapped fourteen reasons",
-        "Feeling justified, hopeless, or forgetful topped daily reasons",
+        "Feeling valid, stuck under stress, or not thinking to regulate topped reasons",
         "Higher distress linked to not knowing how to cope"
       ],
       "openAccess": {
@@ -58329,7 +58329,7 @@
       "abstract": "Large‐scale spatial abilities help individuals use locations, objects, and environmental cues to encode and update their position relative to their surroundings. Spatial reorientation, an early‐developing, large‐scale spatial ability, helps individuals re‐establish direction after losing one's sense of direction. Reorienting strategies are guided by two types of cues, geometric properties and landmarks, with notable individual differences in reorientation strategies emerging during early childhood. The present study aims to extend findings from adults, suggesting that the hippocampus, parahippocampal gyrus, and retrosplenial cortex support large‐scale spatial abilities, to a typically developing child population. A total of 122 typically developing children (48 to 95 months) participated in a structural MRI and an age‐appropriate spatial reorientation task. Ordinal regression models with probit links were used to examine whether individual differences in hippocampal, parahippocampal, or retrosplenial volumes predicted the use of geometric and landmark strategi es during the spatial reorientation task, while controlling for child age, child sex, parent education, child intracranial volume, and movement in the scanner. Results suggest that children with greater right parahippocampal gyrus volume were significantly more likely to use a geometric strategy. Conversely, lower right retrosplenial cortex volumes were associated with landmark strategy scores after controlling for covariates. However, older children were significantly more likely to use the available landmark cue to reorient. These findings provide an initial step toward integrating developmental and neurobiological accounts of large‐scale spatial abilities and highlight the need for further research in early childhood samples.",
       "abstractSource": "crossref",
       "headline": "Children's spatial navigation strategies align with distinct right-brain region volumes",
-      "plainSummary": "Brain scans of 122 children aged four to nearly eight years revealed that different spatial navigation strategies map onto specific right-hemisphere structures. Larger right parahippocampal gyrus volume tracked with relying on room shape, whereas smaller right retrosplenial cortex volume and older age tracked with using landmarks.",
+      "plainSummary": "Brain scans of 122 children aged four to nearly eight years revealed that different spatial navigation strategies map onto specific right-hemisphere structures. Larger right parahippocampal gyrus volume tracked with relying on geometric cues, whereas smaller right retrosplenial cortex volume and older age tracked with using landmarks.",
       "bullets": [
         "A sample of 122 typically developing children aged 48 to 95 months completed a structural MRI scan and a spatial reorientation task.",
         "Analyses tested whether hippocampal, parahippocampal, and retrosplenial volumes predicted geometric versus landmark strategies while controlling for age, sex, parent education, head size, and scanner motion.",
@@ -58342,7 +58342,7 @@
         "cognition",
         "perception"
       ],
-      "quickSummary": "Young children's preference for room shapes or landmarks when finding their way connects to the size of two right-side brain areas.",
+      "quickSummary": "Young children's preference for geometric cues or landmarks when finding their way connects to the size of two right-side brain areas.",
       "quickPoints": [
         "Structural brain scans tested 122 young children",
         "Larger right parahippocampal volume backed shape-based wayfinding",
@@ -58393,7 +58393,7 @@
           "evidence": ""
         }
       },
-      "summary": "Brain scans of 122 children aged four to nearly eight years revealed that different spatial navigation strategies map onto specific right-hemisphere structures. Larger right parahippocampal gyrus volume tracked with relying on room shape, whereas smaller right retrosplenial cortex volume and older age tracked with using landmarks.",
+      "summary": "Brain scans of 122 children aged four to nearly eight years revealed that different spatial navigation strategies map onto specific right-hemisphere structures. Larger right parahippocampal gyrus volume tracked with relying on geometric cues, whereas smaller right retrosplenial cortex volume and older age tracked with using landmarks.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "children-s-spatial-navigation-strategies-align-with-distinct-right-brain"
@@ -58695,7 +58695,7 @@
         "learning",
         "cognition"
       ],
-      "quickSummary": "A year-long look at fourth graders found that doing better in science sharpens spatial thinking, which later lifts science grades.",
+      "quickSummary": "An eight-month study of fourth graders found that doing better in science sharpens spatial thinking, which later lifts science grades.",
       "quickPoints": [
         "Fourth graders in Hong Kong completed three checkups",
         "Science gains predicted stronger spatial skills four months later",
@@ -59155,7 +59155,7 @@
       "abstract": "Peer interactions take on increasing importance for youth in middle childhood and adolescence. Autistic youth face particular challenges interacting with non‐autistic peers; thus, it is critical to understand factors that predict interaction enjoyment for autistic and non‐autistic youth. One candidate predictor is interpersonal motion synchrony. Experimentally induced motion synchrony leads to interpersonal liking and closeness, but these outcomes from experimental synchrony may not generalize to synchrony that naturally occurs in interpersonal interactions. Computer vision approaches allow for non‐invasive quantification of synchrony in developmental populations, and thus provide an opportunity to investigate the role of naturalistic motion synchrony in peer interactions between autistic and non‐autistic youth. Autistic and non‐autistic youth were paired into three dyad types (autistic with autistic, autistic with non‐autistic, and non‐autistic with non‐autistic) and completed a brief video‐recorded “getting‐to‐know‐you” interaction. Head position was extracted frame‐by‐frame from video recordings using OpenPose. Cross‐wavelet coherence was computed to quantify head motion synchrony. We found significant head motion synchrony in interacting (compared to time‐scrambled) dyads, but levels of synchrony did not differ by dyad type. Across dyad types, we found evidence that head motion synchrony negatively predicts youth‐reported enjoyment and positively predicts youth‐reported discomfort in the interaction. Unlike prior findings of relations between synchrony and positive outcomes, here, synchrony predicted negative conversational outcomes. Thus, these findings add nuance to our understanding of the role of synchrony in naturalistic interactions. They also demonstrate the application of non‐invasively quantifying synchrony in minimally structured peer interactions including autistic youth using computer vision.",
       "abstractSource": "crossref",
       "headline": "Natural head-movement synchrony predicts less enjoyment in autistic and non-autistic youth chats",
-      "plainSummary": "Using computer vision to track video chats between autistic and non-autistic youth, investigators found real head-movement synchrony across every pairing type, with no gap between mixed and matched pairs. Surprisingly, stronger head synchrony went along with less enjoyment and greater discomfort for the young people talking.",
+      "plainSummary": "Using computer vision to track video-recorded conversations between autistic and non-autistic youth, investigators found real head-movement synchrony across every pairing type, with no gap between mixed and matched pairs. Surprisingly, stronger head synchrony went along with less enjoyment and greater discomfort for the young people talking.",
       "bullets": [
         "Autistic and non-autistic youth were paired into autistic-only, mixed, and non-autistic-only pairs for a short videotaped getting-to-know-you conversation.",
         "Head positions were tracked frame by frame with OpenPose and analyzed using cross-wavelet coherence to measure natural movement synchrony.",
@@ -59219,7 +59219,7 @@
           "evidence": ""
         }
       },
-      "summary": "Using computer vision to track video chats between autistic and non-autistic youth, investigators found real head-movement synchrony across every pairing type, with no gap between mixed and matched pairs. Surprisingly, stronger head synchrony went along with less enjoyment and greater discomfort for the young people talking.",
+      "summary": "Using computer vision to track video-recorded conversations between autistic and non-autistic youth, investigators found real head-movement synchrony across every pairing type, with no gap between mixed and matched pairs. Surprisingly, stronger head synchrony went along with less enjoyment and greater discomfort for the young people talking.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "natural-head-movement-synchrony-predicts-less-enjoyment-in-autistic-and"
@@ -59528,10 +59528,10 @@
         "cognition",
         "mental-health"
       ],
-      "quickSummary": "Teenagers got better at ignoring angry faces as they grew older, unless they had faced threatening adversity.",
+      "quickSummary": "Teenagers got better at ignoring angry faces as they grew older, though those exposed to more threatening adversity improved less.",
       "quickPoints": [
         "902 teens tested twice between ages 12 and 16",
-        "Threat exposure slowed progress in curbing angry reactions",
+        "Threat exposure slowed gains in ignoring angry faces",
         "Deprivation did not blunt emotional control gains"
       ],
       "openAccess": {
@@ -63166,7 +63166,7 @@
         "identity",
         "cognition"
       ],
-      "quickSummary": "Little kids often see the most extreme stereotype as the standard boy or girl, and this fades with age unless shaped by more conservative family views.",
+      "quickSummary": "Little kids often see extreme stereotypes as the standard boy or girl; this fades with age, while kids with more conservative parents hold more extreme gender views.",
       "quickPoints": [
         "257 kids ages 3 to 10 and adults judged category examples",
         "Younger kids picked extreme gender stereotypes more than older groups",
@@ -65520,7 +65520,7 @@
       "abstract": "Adolescent smartphone use in school and how it shapes learning and development have attracted substantial attention. Yet, objective data on digital behavior during school hours are limited. This study uses high-intensity smartphone observations from 139 13-17-year-olds (Mage = 15.52; 47.2% female) in the United States over six months between 2021 and 2022 to examine patterns across face-to-face, online, and blended instructional contexts. Use duration was significantly longer during online instruction (Median = 133.50 mins) and shorter during face-to-face (Median = 70.74 mins), compared to non-school days (Median = 92.38 mins). Use was often off-task, with social media being the most used. Two case studies highlight idiosyncrasies in use. Findings highlight the contextual, personalized nature of smartphone use during school hours and inform educational policy.",
       "abstractSource": "openalex",
       "headline": "Teens spend nearly twice as long on phones during online school as in-person classes",
-      "plainSummary": "Six months of objective phone tracking among 139 U.S. teens showed that school-hour phone time varied sharply by class format. Teens spent a median of 133.5 minutes on phones during online classes, compared with 70.7 minutes during in-person classes and 92.4 minutes on non-school days, mostly off-task on social media.",
+      "plainSummary": "Six months of objective phone tracking among 139 U.S. teens showed that school-hour phone time varied sharply by class format. Teens spent a median of 133.5 minutes on phones during online classes, compared with 70.7 minutes during in-person classes and 92.4 minutes on non-school days, often off-task with social media the most used category.",
       "bullets": [
         "Researchers tracked smartphone activity objectively over six months in 2021–2022 among 139 U.S. teens aged 13 to 17 (mean age 15.52, 47.2% female).",
         "Median phone use during school hours was highest during online classes (133.50 minutes), lowest during face-to-face classes (70.74 minutes), and in between on non-school days (92.38 minutes).",
@@ -65534,11 +65534,11 @@
         "social",
         "cognition"
       ],
-      "quickSummary": "Tracked phone data from 139 teens showed much heavier phone use during online classes than in-person school. Most of that time went to off-task social media.",
+      "quickSummary": "Tracked phone data from 139 teens showed much heavier phone use during online classes than in-person school. Much of that use was off-task, with social media the top category.",
       "quickPoints": [
         "Online classes had 133.5 median minutes of use",
         "In-person classes cut median use to 70.7 minutes",
-        "Off-task social media drove most school-hour use"
+        "Off-task use was common, led by social media"
       ],
       "openAccess": {
         "isOa": true,
@@ -65585,7 +65585,7 @@
           "evidence": ""
         }
       },
-      "summary": "Six months of objective phone tracking among 139 U.S. teens showed that school-hour phone time varied sharply by class format. Teens spent a median of 133.5 minutes on phones during online classes, compared with 70.7 minutes during in-person classes and 92.4 minutes on non-school days, mostly off-task on social media.",
+      "summary": "Six months of objective phone tracking among 139 U.S. teens showed that school-hour phone time varied sharply by class format. Teens spent a median of 133.5 minutes on phones during online classes, compared with 70.7 minutes during in-person classes and 92.4 minutes on non-school days, often off-task with social media the most used category.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "teens-spend-nearly-twice-as-long-on-phones-during-online-school-as-in-pe"
@@ -68665,7 +68665,7 @@
       "citationSource": "openalex",
       "abstract": "The use of large language models (LLMs) such as ChatGPT (GPT-4/GPT-5) for mental health is growing rapidly, including their use to assess and help people with mood disorders, such as depression. However, we have a limited understanding of the schema of mental disorders in these language models, that is, how they internally associate and interpret the symptoms. In this work, we used contemporary measurement theory to decode how GPT-4 and GPT-5 interrelate depressive symptoms, providing an explanation of how large language models behave in clinical applications. First, we evaluated whether these models can reliably detect depressive constructs, finding that GPT-4 (a) demonstrated strong convergent validity with standard instruments and expert judgments (r =.70-.81). We mapped the model's internal schema of depression, showing that it (b) organized symptoms into an interconnected network (symptom correlations r =.23-.78) that largely aligned with the established clinical literature. However, it (c) underemphasized the relationship between suicidality and other symptoms while overemphasizing the importance of psychomotor symptoms. Finally, the associations (d) suggested novel hypotheses for symptom mechanisms, for instance, indicating that sleep and fatigue are broadly influenced by other depressive symptoms, whereas worthlessness/guilt is selectively associated with depressed mood. GPT-5 showed slightly lower convergence with self-report, which our analysis attributed to changes in the relationships among symptoms. These insights provide a generalizable, empirical foundation for understanding language models' mental health assessments across models and disorders.",
       "abstractSource": "openalex",
-      "headline": "GPT-4 and GPT-5 track depression well overall, yet distort suicide and movement links",
+      "headline": "GPT-4 tracks depression well overall but distorts suicide and movement links, while GPT-5 shifts slightly",
       "plainSummary": "A measurement analysis tested how GPT-4 and GPT-5 connect depression symptoms when assessing mental health. GPT-4 matched standard questionnaires and clinical experts closely overall, but it downplayed links involving suicidality and gave extra weight to slowed or agitated movement.",
       "bullets": [
         "GPT-4's depression ratings showed strong agreement with standard depression scales and expert clinical judgments (r = .70–.81).",
@@ -68735,7 +68735,7 @@
       "summary": "A measurement analysis tested how GPT-4 and GPT-5 connect depression symptoms when assessing mental health. GPT-4 matched standard questionnaires and clinical experts closely overall, but it downplayed links involving suicidality and gave extra weight to slowed or agitated movement.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "gpt-4-and-gpt-5-track-depression-well-overall-yet-distort-suicide-and-mo"
+      "slug": "gpt-4-tracks-depression-well-overall-but-distorts-suicide-and-movement-l"
     },
     {
       "id": "W4409558963",
@@ -73656,7 +73656,7 @@
       ],
       "quickSummary": "Reviewing 99 studies showed catatonia crops up in dozens of genetic syndromes, though no single gene or symptom pattern stands out.",
       "quickPoints": [
-        "Ninety-nine studies linked 8,600 cases to 47 genetic syndromes",
+        "99 studies of 8,600 people reported 47 genetic syndromes",
         "Stupor and mutism led symptoms; candidate genes lacked replication",
         "Genetically tied catatonia showed no unique symptoms or treatment response"
       ],
@@ -79698,7 +79698,7 @@
       "citationSource": "openalex",
       "abstract": "The job demands-resources model suggests that job demands (e.g., workload) and resources (e.g., autonomy) relate to employee well-being through both main and interactive effects. Although the predictive validity of main effects is well established, the validity of the proposed interaction effects, buffering and boosting, remains unclear. Prior research has examined only selected combinations of job characteristics, leaving open the possibility that unexplored interactions may still be informative. In this study, we conducted a comprehensive analysis of 24 job characteristics and all possible nonlinear and higher order interactions among them using machine learning methods in a large, quota-representative sample of the German working population (N = 100,000) stratified by industry, gender, age, and employment status. We compared the out-of-sample predictive performance of models capturing main effects (linear mixed-effects models) with models capable of modeling complex interactions (boosting algorithms). The inclusion of interaction effects did not improve predictive accuracy beyond models based solely on main effects. These findings challenge the validity of buffer and boost effects as global mechanisms across jobs and organizations, as interactions among job characteristics did not meaningfully contribute to predicting either burnout or work engagement. Instead, job characteristics appear to exert only additive effects.",
       "abstractSource": "openalex",
-      "headline": "Job perks rarely buffer heavy workloads; job features affect worker burnout and engagement additively",
+      "headline": "Job resources rarely buffer heavy workloads; job features affect worker burnout and engagement additively",
       "plainSummary": "Testing 24 workplace features across 100,000 German workers showed that complex interactions—like autonomy cushioning high workload—did not predict burnout or engagement any better than simple additive scores. Each job demand or resource appears to help or harm employee well-being largely on its own.",
       "bullets": [
         "A quota-representative sample of 100,000 German workers (stratified by industry, gender, age, and employment status) rated 24 job demands and resources.",
@@ -79712,7 +79712,7 @@
         "methods",
         "motivation"
       ],
-      "quickSummary": "Across 100,000 German workers, job demands and perks affected burnout and engagement separately rather than buffering each other.",
+      "quickSummary": "Across 100,000 German workers, job demands and resources affected burnout and engagement separately rather than buffering each other.",
       "quickPoints": [
         "Machine learning tested 24 job traits across 100,000 German workers",
         "Complex interactions predicted burnout no better than simple main effects",
@@ -79766,7 +79766,7 @@
       "summary": "Testing 24 workplace features across 100,000 German workers showed that complex interactions—like autonomy cushioning high workload—did not predict burnout or engagement any better than simple additive scores. Each job demand or resource appears to help or harm employee well-being largely on its own.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "job-perks-rarely-buffer-heavy-workloads-job-features-affect-worker-burno"
+      "slug": "job-resources-rarely-buffer-heavy-workloads-job-features-affect-worker-b"
     },
     {
       "id": "W7167868566",
@@ -87465,10 +87465,10 @@
         "development",
         "clinical"
       ],
-      "quickSummary": "Online parent classes help families of kids with neurodisabilities thrive, and adding a coach makes the gains stick.",
+      "quickSummary": "Among families who completed most modules, online parent classes improved family well-being, with coaching yielding steadier gains.",
       "quickPoints": [
-        "Randomized 454 families over a 10-month trial",
-        "Up to 28% saw meaningful clinical family gains",
+        "Analyzed 248 adherent families from 454 randomized",
+        "10 to 28 percent of adherent families saw reliable gains",
         "Coaching strengthened and extended communication improvements"
       ],
       "openAccess": {
@@ -92449,7 +92449,7 @@
       "citationSource": "openalex",
       "abstract": "OBJECTIVE: This study investigates the effectiveness of Cognitive Behavioral Therapy (CBT) for adolescents with ADHD, while focusing on gender differences and comorbid internalizing symptoms. METHOD: A quantitative secondary data analysis was performed on 200 adolescents aged 12 to 18 years who participated in randomized control trials in either the Netherlands or Norway. RESULTS: Overall, CBT significantly reduced ADHD symptoms from pretest to posttest on parent measures; however, treatment response varied based on gender, internalizing symptoms, and treatment formats. Girls with elevated depression showed significantly smaller reductions in ADHD symptoms compared to boys with similar depressive profiles (p =.02), even after controlling for baseline ADHD severity. Effect size analyses revealed that girls benefited from both CBT delivery formats, but symptom improvement was nearly twice as large in individual CBT (d = 0.90, large effect) compared to group CBT (d = 0.49, moderate effect). CONCLUSION: These findings suggest that depression may impact treatment response among girls, and that individual CBT may offer enhanced benefits for adolescent girls with ADHD.",
       "abstractSource": "openalex",
-      "headline": "Teen girls with ADHD and depression improved less in CBT overall, yet gained nearly twice as much one-on-one",
+      "headline": "Depressed teen girls with ADHD improved less in CBT than depressed boys, while girls gained nearly twice as much one-on-one",
       "plainSummary": "Looking across randomized trials of 200 adolescents aged 12 to 18 in Norway and the Netherlands, cognitive behavioral therapy lowered parent-rated ADHD symptoms overall. However, depressed girls improved less than equally depressed boys, and girls saw almost double the symptom relief from one-on-one therapy compared with group sessions.",
       "bullets": [
         "Researchers re-analyzed data from 200 adolescents (ages 12–18) enrolled in CBT randomized trials in the Netherlands and Norway.",
@@ -92463,7 +92463,7 @@
         "depression",
         "clinical"
       ],
-      "quickSummary": "CBT helped teens with ADHD, but depressed girls improved less and did almost twice as well in solo sessions.",
+      "quickSummary": "CBT helped teens with ADHD, though depressed girls improved less than depressed boys; overall, girls gained almost twice as much in solo sessions.",
       "quickPoints": [
         "Trial data covered 200 European teens aged 12 to 18",
         "Depression dampened ADHD CBT gains more for girls",
@@ -92517,7 +92517,7 @@
       "summary": "Looking across randomized trials of 200 adolescents aged 12 to 18 in Norway and the Netherlands, cognitive behavioral therapy lowered parent-rated ADHD symptoms overall. However, depressed girls improved less than equally depressed boys, and girls saw almost double the symptom relief from one-on-one therapy compared with group sessions.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "teen-girls-with-adhd-and-depression-improved-less-in-cbt-overall-yet-gai"
+      "slug": "depressed-teen-girls-with-adhd-improved-less-in-cbt-than-depressed-boys"
     },
     {
       "id": "W7124685367",
@@ -98669,7 +98669,7 @@
         "clinical",
         "psychiatry"
       ],
-      "quickSummary": "Young people at risk for psychosis who later developed it showed slightly weaker brain responses to unusual tones years earlier, especially if they were not taking medication.",
+      "quickSummary": "Young people at risk for psychosis who later developed it showed slightly weaker brain responses to unusual tones at baseline, especially if they were not taking medication.",
       "quickPoints": [
         "Weaker brain responses to odd tones preceded psychosis onset",
         "Combined pitch and duration tone changes stood out in unmedicated youth",
@@ -101751,7 +101751,7 @@
         "The individual-patient meta-analysis pooled 36 clinical trials covering 4,046 adults diagnosed with both PTSD and alcohol or drug use disorders.",
         "Against treatment as usual, pairing trauma-focused therapy with substance-use medication achieved the largest end-of-treatment improvements in PTSD (d = -0.92) and alcohol severity (d = -1.10).",
         "Standalone addiction medications and both integrated and nonintegrated trauma-focused therapies also delivered large benefits compared with usual care.",
-        "Improvements in PTSD and drinking appeared across almost all tested treatments and persisted at 12-month follow-up."
+        "Reductions in PTSD and drinking appeared across almost all tested treatments, with combined behavioral and alcohol-medication care yielding early and sustained gains."
       ],
       "tags": [
         "therapy",
@@ -101760,11 +101760,11 @@
         "stress",
         "mental-health"
       ],
-      "quickSummary": "Data from 36 trials show that mixing trauma therapy with substance-use medicine cuts PTSD and drinking most. Most active therapies still helped over a year.",
+      "quickSummary": "Data from 36 trials show that mixing trauma therapy with substance-use medicine cuts PTSD and drinking most. Nearly all treatments reduced PTSD symptoms and drinking.",
       "quickPoints": [
         "Meta-analysis combined 4,046 patients across 36 clinical trials",
         "Trauma therapy plus addiction medicine gave largest symptom drops",
-        "Nearly all active treatments beat usual care over time"
+        "Nearly all treatments reduced PTSD symptoms and alcohol use"
       ],
       "openAccess": {
         "isOa": true,
@@ -102234,7 +102234,7 @@
       "abstract": "OBJECTIVE: Relational distress in romantic relationships is robustly associated with poorer mental health. This study investigated whether smile synchrony acts as a diagnostic indicator of relationship quality, a dynamic process during treatment, or a predictor of clinical outcomes during Emotion-Focused Couple Therapy. METHOD: Participants included 50 distressed romantic couples who completed 11-14 weekly therapy sessions. Relationship satisfaction was assessed pre-treatment and session-by-session. Couples engaged in 6-minute recorded interactions at baseline and before each therapy session. Moment-to-moment smile intensity was extracted using FaceReader. Smile synchrony was quantified using a maximum cross-correlation index. Data were analyzed using Generalized Least Squares and Bayesian two-level Dynamic Structural Equation Modeling. RESULTS: Results revealed robust concurrent associations: higher synchrony was associated with better relationship quality at baseline, at each session, and at the end of treatment, even after controlling for individual smiling. However, synchrony showed no prognostic power; it did not predict subsequent session or post-treatment quality after controlling for autoregressive stability. CONCLUSIONS: These findings suggest that smile synchrony functions as a diagnostic and concurrent marker of emotional connection rather than a longitudinal predictor of change. Clinically, automated synchrony tracking could serve as a non-invasive tool to monitor emotional connection in therapy.",
       "abstractSource": "openalex",
       "headline": "Couples who smile together feel closer right then, but shared smiles do not predict later gains",
-      "plainSummary": "Across 50 distressed couples in weekly therapy, partners whose smiles synced up during six-minute video chats reported stronger relationship quality at that same point in time, even after accounting for how much each person smiled alone. However, matched smiling during one session did not predict whether the relationship improved by the next session or after treatment ended.",
+      "plainSummary": "Across 50 distressed couples in weekly therapy, partners whose smiles synced up during six-minute recorded conversations reported stronger relationship quality at that same point in time, even after accounting for how much each person smiled alone. However, matched smiling during one session did not predict whether the relationship improved by the next session or after treatment ended.",
       "bullets": [
         "Fifty distressed couples completed 11 to 14 weekly sessions of Emotion-Focused Couple Therapy and recorded six-minute conversations before each session.",
         "Automated facial coding measured moment-to-moment smile intensity and calculated maximum cross-correlation synchrony between partners.",
@@ -102299,7 +102299,7 @@
           "evidence": ""
         }
       },
-      "summary": "Across 50 distressed couples in weekly therapy, partners whose smiles synced up during six-minute video chats reported stronger relationship quality at that same point in time, even after accounting for how much each person smiled alone. However, matched smiling during one session did not predict whether the relationship improved by the next session or after treatment ended.",
+      "summary": "Across 50 distressed couples in weekly therapy, partners whose smiles synced up during six-minute recorded conversations reported stronger relationship quality at that same point in time, even after accounting for how much each person smiled alone. However, matched smiling during one session did not predict whether the relationship improved by the next session or after treatment ended.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "couples-who-smile-together-feel-closer-right-then-but-shared-smiles-do-n"
@@ -105538,7 +105538,7 @@
       "abstract": "Objective: Immediate therapist self-disclosure (Im-TSD) can be a powerful intervention. When engaged in judiciously, it can provide clients with a unique opportunity to explore their interpersonal relationship in real time. Relational theories suggest that for Im-TSD to be effective, both client and therapist must have temporally congruent perceptions of its occurrence. The present study examined (a) whether clients and therapists are temporally congruent in their session-by-session ratings of Im-TSD; and (b) whether this congruence is associated with therapy outcomes. Method: After each session, clients (n = 102) and therapists (n = 60) at a university-based clinic indicated whether Im-TSD was present during the session. Before each session, clients self-reported their functioning. They rated session quality after each session. Results: Therapists' ratings of their Im-TSD tended to be temporally congruent with their clients' Im-TSD ratings. Greater temporal congruvdence was associated with greater improvement over time in clients' experience of the session as helpful, but not with changes in clients' functioning. Conclusion: The findings highlight the importance of establishing a stronger temporal congruence of Im-TSD ratings between therapists and clients to further improve clients' experiences in treatment. The findings' implications are discussed as well as situations in which temporal congruence may not be beneficial.",
       "abstractSource": "openalex",
       "headline": "When clients and therapists agree a personal moment happened, clients rate sessions as more helpful over time",
-      "plainSummary": "When therapists shared real-time reactions about the therapy relationship, clients and clinicians generally agreed on which sessions included those disclosures. Pairs who stayed more in sync on when those moments occurred saw larger gains in how helpful clients felt sessions were, though overall symptom functioning did not change.",
+      "plainSummary": "When therapists shared real-time reactions about the therapy relationship, clients and clinicians generally agreed on which sessions included those disclosures. Pairs who stayed more in sync on when those moments occurred saw larger gains in how helpful clients felt sessions were, though congruence was not linked to changes in clients' overall functioning.",
       "bullets": [
         "At a university clinic, 102 clients and 60 therapists reported after every session whether immediate therapist self-disclosure had taken place.",
         "Clients also rated their general functioning before each session and the session's quality afterward.",
@@ -105551,7 +105551,7 @@
         "clinical",
         "perception"
       ],
-      "quickSummary": "Therapists and clients usually agree on when the therapist opened up in the moment. Better agreement makes sessions feel more helpful over time, even if daily functioning stays the same.",
+      "quickSummary": "Better agreement tracks with sessions feeling more helpful over time, though it was not linked to changes in daily functioning.",
       "quickPoints": [
         "102 clients and 60 therapists tracked in-session disclosures",
         "Both parties generally agreed on when disclosures occurred",
@@ -105602,7 +105602,7 @@
           "evidence": ""
         }
       },
-      "summary": "When therapists shared real-time reactions about the therapy relationship, clients and clinicians generally agreed on which sessions included those disclosures. Pairs who stayed more in sync on when those moments occurred saw larger gains in how helpful clients felt sessions were, though overall symptom functioning did not change.",
+      "summary": "When therapists shared real-time reactions about the therapy relationship, clients and clinicians generally agreed on which sessions included those disclosures. Pairs who stayed more in sync on when those moments occurred saw larger gains in how helpful clients felt sessions were, though congruence was not linked to changes in clients' overall functioning.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "when-clients-and-therapists-agree-a-personal-moment-happened-clients-rat"

@@ -1,4 +1,4 @@
-# Structured language exposure helps train and shape developing executive function skills
+# Forum article argues structured language exposure helps train executive function skills
 
 - **Date:** 14 Sep 2026
 - **Journal:** Trends in Cognitive Sciences
@@ -10,7 +10,7 @@
 
 ## Quick
 
-Learning structured language helps build brain skills for self-control and planning, especially when early language access is limited.
+A forum piece argues structured language can train planning and self-control, with implications for clinical groups and for deaf people with limited early language access.
 
 - Structured language input helps build executive control skills
 - Language and executive problems often overlap in clinical conditions
@@ -39,5 +39,5 @@ A review article argues that everyday exposure to structured language acts like 
 
 Language plays a central role in the development of executive functions (EFs). This forum article discusses how language, as a structured environmental stimulus, can shape EF systems and impact EF outcomes. This has implications for developmental and clinical conditions in which language and EFs are jointly affected, and for congenitally deaf children and adults, who often experience reduced access to natural language during development.
 
-Permalink: https://instapsych.yetanotherchris.dev/#/p/structured-language-exposure-helps-train-and-shape-developing-executive
+Permalink: https://instapsych.yetanotherchris.dev/#/p/forum-article-argues-structured-language-exposure-helps-train-executive
 

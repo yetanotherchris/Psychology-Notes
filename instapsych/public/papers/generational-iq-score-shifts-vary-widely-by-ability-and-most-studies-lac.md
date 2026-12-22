@@ -12,7 +12,7 @@
 IQ scores have gone up in some thinking skills and down in others, and most past studies never checked if the tests measured the same thing over time.
 
 - Data covered over 2.5 million people from 1909 to 2024
-- Specific skills shifted from -4.3 to +9.3 IQ points
+- Specific skills shifted from -4.3 to +9.3 IQ points per decade
 - About 94% of estimates skipped formal measurement invariance checks
 
 ## Findings

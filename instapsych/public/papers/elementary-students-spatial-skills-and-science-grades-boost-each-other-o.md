@@ -9,7 +9,7 @@
 
 ## Quick
 
-A year-long look at fourth graders found that doing better in science sharpens spatial thinking, which later lifts science grades.
+An eight-month study of fourth graders found that doing better in science sharpens spatial thinking, which later lifts science grades.
 
 - Fourth graders in Hong Kong completed three checkups
 - Science gains predicted stronger spatial skills four months later

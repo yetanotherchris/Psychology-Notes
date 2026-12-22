@@ -10,7 +10,7 @@
 
 ## Quick
 
-Young people at risk for psychosis who later developed it showed slightly weaker brain responses to unusual tones years earlier, especially if they were not taking medication.
+Young people at risk for psychosis who later developed it showed slightly weaker brain responses to unusual tones at baseline, especially if they were not taking medication.
 
 - Weaker brain responses to odd tones preceded psychosis onset
 - Combined pitch and duration tone changes stood out in unmedicated youth

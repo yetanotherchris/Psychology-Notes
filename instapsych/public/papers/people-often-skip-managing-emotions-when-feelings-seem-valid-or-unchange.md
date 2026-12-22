@@ -13,7 +13,7 @@
 Adults often leave feelings alone when they seem fair or hard to change, and intense distress leaves many unsure what to do.
 
 - Three UK and Australian surveys mapped fourteen reasons
-- Feeling justified, hopeless, or forgetful topped daily reasons
+- Feeling valid, stuck under stress, or not thinking to regulate topped reasons
 - Higher distress linked to not knowing how to cope
 
 ## Findings

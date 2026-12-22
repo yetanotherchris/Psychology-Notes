@@ -12,7 +12,7 @@
 
 Reviewing 99 studies showed catatonia crops up in dozens of genetic syndromes, though no single gene or symptom pattern stands out.
 
-- Ninety-nine studies linked 8,600 cases to 47 genetic syndromes
+- 99 studies of 8,600 people reported 47 genetic syndromes
 - Stupor and mutism led symptoms; candidate genes lacked replication
 - Genetically tied catatonia showed no unique symptoms or treatment response
 

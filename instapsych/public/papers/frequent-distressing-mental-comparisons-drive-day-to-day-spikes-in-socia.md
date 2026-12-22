@@ -10,20 +10,20 @@
 
 ## Quick
 
-Comparing yourself to others, ideals, or the past goes along with worse social anxiety. Day to day, the emotional sting of those comparisons helps turn everyday stress into anxious feelings.
+Comparing yourself to others, ideals, or the past goes along with worse social anxiety. Day to day, how upsetting and avoidance-inducing those comparisons felt helped explain daily links with anxious feelings.
 
 - Daily tracking of 133 people linked comparisons to social anxiety
-- Emotional and behavioral fallout mediated daily stress and anxiety links
+- Comparison impact mediated daily social anxiety links
 - A four-wave, 376-person yearlong study showed stable between-person patterns
 
 ## Findings
 
-Measuring oneself against other people, personal expectations, past performance, or 'what-if' scenarios went hand in hand with higher social anxiety in both short-term and year-long studies. In daily life, how emotionally upsetting and avoidance-inducing those comparisons felt helped explain why everyday stress heightened social anxiety.
+Measuring oneself against other people, personal expectations, past performance, or 'what-if' scenarios went hand in hand with higher social anxiety in both short-term and year-long studies. In daily life, how emotionally upsetting and avoidance-inducing those comparisons felt acted as a within-person mediator of daily links with social anxiety.
 
 - Two studies tested the general comparative-processing model—tracking how often people make comparisons, how big a gap they see, and how strongly those comparisons affect feelings and behavior.
 - In Study 1, 133 people with probable social anxiety disorder completed 10 days of daily momentary check-ins.
 - Daily stressors and all three comparison features tracked higher social anxiety both across people and within the same person over time, with emotional and behavioral impact mediating daily links.
-- In Study 2, 376 participants assessed four times across one year showed steady differences between people, though within-person day-to-day patterns were less consistent over longer spans.
+- In Study 2, 376 participants assessed four times across one year showed steady differences between people, though within-person changes across waves were less consistent over longer spans.
 - Targeting how people react to self-comparisons could help improve therapy for social anxiety disorder.
 
 ## Study details

@@ -10,7 +10,7 @@
 
 ## Quick
 
-Little kids often see the most extreme stereotype as the standard boy or girl, and this fades with age unless shaped by more conservative family views.
+Little kids often see extreme stereotypes as the standard boy or girl; this fades with age, while kids with more conservative parents hold more extreme gender views.
 
 - 257 kids ages 3 to 10 and adults judged category examples
 - Younger kids picked extreme gender stereotypes more than older groups
