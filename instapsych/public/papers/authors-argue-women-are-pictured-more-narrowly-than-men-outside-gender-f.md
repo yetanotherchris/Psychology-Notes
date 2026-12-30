@@ -1,4 +1,4 @@
-# Outside gender-category framing, women are pictured more narrowly than men
+# Authors argue women are pictured more narrowly than men outside gender framing
 
 - **Date:** 20 Mar 2026
 - **Journal:** Trends in Cognitive Sciences
@@ -10,19 +10,19 @@
 
 ## Quick
 
-When gender labels are not front and center, people picture women more narrowly and men more broadly.
+A theoretical review argues that without explicit gender labels, people picture women more narrowly and men more broadly.
 
 - Gender-category framing makes the sexes look opposite
-- Everyday settings make women stand out more
+- Everyday settings make women stand out as a gender category
 - Men then receive a wider range of traits
 
 ## Findings
 
 People are said to describe men and women as balanced opposites when gender categories are made salient. In more everyday settings, women stand out as a category, and men are given a wider range of traits, including warmth.
 
-- Common methods often evoke a gender-category frame that makes men and women look like symmetrical opposites.
-- Without that frame, women stand out as a gender category more than men do.
-- In those settings, women are represented more narrowly and men more broadly.
+- The authors argue that common methods evoke a gender-category frame that makes men and women look like symmetrical opposites.
+- They propose that without that frame, women stand out as a gender category more than men do.
+- In those naturalistic settings, they argue, women are represented more narrowly and men more broadly.
 - Men may even be granted traits traditionally linked to women, such as warmth.
 
 ## Study details
@@ -39,5 +39,5 @@ People are said to describe men and women as balanced opposites when gender cate
 
 People seem to represent men and women in a conceptually balanced manner: for example, seeing women as warm (not agentic) and men as agentic (not warm). Emerging evidence, however, suggests people might represent them as imbalanced: women as one thing and men as many things. We argue that people describe men and women as balanced, symmetrical opposites when thinking of them in terms of their gender category-a gender framing often evoked by common methods. However, in the absence of this framing (e.g., in naturalistic contexts), women stand out as a gender category more than men, creating conceptual imbalance. In these contexts, people represent women more narrowly while affording men a wider array of attributes-even attributes traditionally linked to women (e.g., warmth).
 
-Permalink: https://instapsych.yetanotherchris.dev/#/p/outside-gender-category-framing-women-are-pictured-more-narrowly-than-me
+Permalink: https://instapsych.yetanotherchris.dev/#/p/authors-argue-women-are-pictured-more-narrowly-than-men-outside-gender-f
 

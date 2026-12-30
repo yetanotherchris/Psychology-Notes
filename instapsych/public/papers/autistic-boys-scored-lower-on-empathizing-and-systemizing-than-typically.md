@@ -17,10 +17,10 @@ Autistic boys scored lower on empathizing and systemizing, and empathizing track
 
 ## Findings
 
-160 autistic boys and 99 typically developing boys were compared on parent-rated empathizing and systemizing. Autistic boys scored lower on both, and empathizing and the empathizing-systemizing difference, not systemizing alone, tracked autistic traits.
+160 autistic boys and 99 typically developing boys were compared on parent-rated empathizing and systemizing. Autistic boys scored lower on both, though the systemizing gap for those without intellectual disability disappeared after adjusting for intelligence, and empathizing and the empathizing-systemizing difference tracked autistic traits.
 
 - The sample included 73 autistic boys with intellectual disability, 87 without, and 99 typically developing boys.
-- Both autistic groups scored lower than typically developing boys on empathizing and systemizing.
+- Both autistic groups scored lower than typically developing boys on empathizing and systemizing, though the systemizing gap for boys without intellectual disability disappeared after adjusting for intelligence.
 - Empathizing did not differ between the two autistic groups.
 - Empathizing and the empathizing-systemizing difference, but not systemizing, associated with autistic traits.
 

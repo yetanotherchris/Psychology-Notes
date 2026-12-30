@@ -1,4 +1,4 @@
-# Demographic reminders raised threat feelings but not later political views
+# Demographic reminders raised White Americans' racial-status threat, not later political views
 
 - **Date:** 18 Dec 2026
 - **Journal:** Psychological Science
@@ -10,10 +10,10 @@
 
 ## Quick
 
-A reminder about demographic change raised threat feelings, but it did not move later political views.
+A demographic-change reminder raised White Americans' racial-status threat, but did not shift later political views.
 
 - 966 adults joined two replication studies
-- Threat rose after the demographic reminder
+- White adults reported more racial-status threat
 - Later political views stayed unchanged
 
 ## Findings
@@ -39,5 +39,5 @@ Two large online replications found that White American adults felt more racial-
 
 Several published studies report evidence that reminding White Americans of impending demographic changes increases perceived racial-status threat, along with downstream sociopolitical outcomes such as increased political conservatism, racial prejudice, and perceived anti-White discrimination. To confirm these findings, we first conducted two well-powered replications of this paradigm with 966 American adults drawn from Amazon Mechanical Turk (MTurk) samples. We successfully replicated the finding that Whites in a demographic-shift reminder condition report greater racial-status threat than those in a control condition. However, we failed to find evidence of an effect of demographic-shift reminders on any measured downstream sociopolitical outcomes. We followed these replication attempts with p -curve analyses of relevant published studies. Together, our findings suggest that empirical evidence is weak for effects of demographic-shift reminders on downstream sociopolitical attitudes or beliefs. We emphasize the need for stronger evidence for these claims and for future research to explore potential moderating characteristics or conditions.
 
-Permalink: https://instapsych.yetanotherchris.dev/#/p/demographic-reminders-raised-threat-feelings-but-not-later-political-vie
+Permalink: https://instapsych.yetanotherchris.dev/#/p/demographic-reminders-raised-white-americans-racial-status-threat-not-la
 

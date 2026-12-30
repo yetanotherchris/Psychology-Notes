@@ -10,11 +10,11 @@
 
 ## Quick
 
-Sudden jumps in therapy symptoms were uncommon, and week-to-week variability was the best predictor.
+Sudden jumps in therapy symptoms were uncommon; week-to-week variability best predicted them, though that may be a detection artifact.
 
 - 574 outpatients had weekly symptom scores
 - Sudden gains and losses were uncommon
-- Symptom variability best predicted those events
+- Symptom variability predicted them, though confounded with detection
 
 ## Findings
 
@@ -23,7 +23,7 @@ Among 574 outpatients, sudden gains and losses occurred in a minority of cases o
 - 574 patients with sessions between 2021 and 2025 were included.
 - On the PHQ-9, sudden gains occurred in 11.5% and sudden losses in 7.7% of patients.
 - On the GAD-7, sudden gains occurred in 10.6% and sudden losses in 6.4%.
-- Intraindividual variability significantly enhanced prediction of any sudden event.
+- Intraindividual variability significantly enhanced prediction of any sudden event, though the authors note it is confounded with how sudden events are detected.
 
 ## Study details
 

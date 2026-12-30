@@ -1,4 +1,4 @@
-# Suicide-prevention trials used implementation strategies that publications often left out
+# Survey compares implementation strategies used in brief suicide-prevention trials with published reports
 
 - **Date:** 15 Jun 2022
 - **Journal:** JAMA Psychiatry
@@ -39,5 +39,5 @@ This survey study compares the implementation strategies researchers used in bri
 
 This survey study investigates the implementation strategies researchers used to support brief suicide prevention interventions in their efficacy and effectiveness studies and compares the results with implementation strategies reported in their study publications.
 
-Permalink: https://instapsych.yetanotherchris.dev/#/p/suicide-prevention-trials-used-implementation-strategies-that-publicatio
+Permalink: https://instapsych.yetanotherchris.dev/#/p/survey-compares-implementation-strategies-used-in-brief-suicide-preventi
 

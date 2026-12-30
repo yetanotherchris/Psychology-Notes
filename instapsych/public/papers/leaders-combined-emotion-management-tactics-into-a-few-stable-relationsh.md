@@ -13,11 +13,11 @@ Leaders did not use emotion tactics one at a time; they formed recognizable patt
 
 - Four studies mapped leader emotion tactics
 - A few stable relationship profiles appeared
-- Profiles tracked later employee responses
+- Profiles tracked distinct employee responses
 
 ## Findings
 
-Across four studies, leaders' interpersonal emotion-management strategies clustered into profiles such as adaptive, moderate, inactive, and pragmatic. The profiles differed by leader motives and by subordinates' later citizenship or avoidance.
+Across four studies, leaders' interpersonal emotion-management strategies clustered into profiles such as adaptive, moderate, inactive, and pragmatic. The profiles differed by leader motives and by subordinates' citizenship or avoidance.
 
 - The person-centered analyses covered four studies.
 - Five dyadic profiles were identified, with four appearing in every study.

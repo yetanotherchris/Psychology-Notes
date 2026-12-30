@@ -14,7 +14,7 @@ By 7 months, infant responses to a still face already sorted into attachment pat
 
 - 229 infants were assessed at 7 and 14 months
 - Still-face categories resembled later attachment groups
-- Maternal sensitivity tracked later security
+- Maternal sensitivity tracked 7-month still-face security
 
 ## Findings
 

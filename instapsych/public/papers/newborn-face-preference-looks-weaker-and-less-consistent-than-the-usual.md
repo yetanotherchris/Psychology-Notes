@@ -13,12 +13,12 @@
 A full review found newborn face preference to be mixed, not a settled sign of an innate detector.
 
 - 22 newborn experiments were reviewed
-- Preference appeared for one facelike stimulus only
+- Face-naive newborns preferred only one facelike stimulus
 - Support for an innate detector looked limited
 
 ## Findings
 
-A systematic review of newborn face-preference experiments found robust preference for one facelike stimulus but not another. The authors say the evidence gives limited support for a general inborn face detector.
+A systematic review of newborn face-preference experiments found that face-naive newborns up to 1 hour old preferred one facelike stimulus but not another, while most studies of 2-to-7-day-old newborns reported moderate-to-large preferences. The authors say the evidence gives limited support for a general inborn face detector.
 
 - The review covered 15 publications reporting 22 experiments.
 - Five experiments tested face-naive newborns within 1 hour after birth.

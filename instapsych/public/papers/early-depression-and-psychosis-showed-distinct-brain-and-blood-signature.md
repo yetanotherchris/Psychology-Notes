@@ -12,7 +12,7 @@
 
 Early depression and early psychosis had different immune and brain-volume patterns.
 
-- 678 people with early illness or risk were studied
+- 678 patients, at-risk youths, and healthy controls were studied
 - Depression and psychosis had distinct signatures
 - Childhood trauma forecast both signatures
 

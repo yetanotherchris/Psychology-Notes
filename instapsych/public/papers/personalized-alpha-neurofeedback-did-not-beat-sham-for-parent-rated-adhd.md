@@ -14,7 +14,7 @@ A tailored brain-training protocol changed EEG patterns but did not beat sham fo
 
 - 48 children received real or sham neurofeedback
 - Both groups improved on parent ADHD ratings
-- Only EEG learning clearly favored neurofeedback
+- EEG learning and some motor-speed tests favored neurofeedback
 
 ## Findings
 

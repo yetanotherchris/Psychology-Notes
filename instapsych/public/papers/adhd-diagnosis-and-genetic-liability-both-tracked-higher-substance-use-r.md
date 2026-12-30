@@ -18,12 +18,12 @@ ADHD, including its genetic liability, went along with more substance-use proble
 
 ## Findings
 
-In a cohort enriched for substance use disorders, people with ADHD had higher odds of every substance disorder examined and earlier onset. ADHD polygenic scores still related to several substance disorders after substance-specific genetic risk was controlled.
+In a cohort enriched for substance use disorders, people with ADHD had higher odds of every substance disorder examined and earlier onset. Among participants of European-like ancestry, ADHD polygenic scores still related to several substance disorders after substance-specific genetic risk was controlled.
 
 - The Yale-Penn cohort comprises about 14,000 people ascertained for substance use disorders or as controls.
 - Polygenic scores were computed for 10,275 participants with genetic data.
 - ADHD was associated with higher odds of every DSM-5 substance disorder analyzed.
-- ADHD polygenic scores remained associated with multiple substance disorders after substance-specific scores were controlled.
+- Among participants of European-like ancestry, ADHD polygenic scores remained associated with multiple substance disorders after substance-specific scores were controlled.
 
 ## Study details
 

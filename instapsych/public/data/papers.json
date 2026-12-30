@@ -3643,7 +3643,7 @@
       "citationSource": "openalex",
       "abstract": "Several published studies report evidence that reminding White Americans of impending demographic changes increases perceived racial-status threat, along with downstream sociopolitical outcomes such as increased political conservatism, racial prejudice, and perceived anti-White discrimination. To confirm these findings, we first conducted two well-powered replications of this paradigm with 966 American adults drawn from Amazon Mechanical Turk (MTurk) samples. We successfully replicated the finding that Whites in a demographic-shift reminder condition report greater racial-status threat than those in a control condition. However, we failed to find evidence of an effect of demographic-shift reminders on any measured downstream sociopolitical outcomes. We followed these replication attempts with p -curve analyses of relevant published studies. Together, our findings suggest that empirical evidence is weak for effects of demographic-shift reminders on downstream sociopolitical attitudes or beliefs. We emphasize the need for stronger evidence for these claims and for future research to explore potential moderating characteristics or conditions.",
       "abstractSource": "crossref",
-      "headline": "Demographic reminders raised threat feelings but not later political views",
+      "headline": "Demographic reminders raised White Americans' racial-status threat, not later political views",
       "plainSummary": "Two large online replications found that White American adults felt more racial-status threat after a reminder about demographic change. The same reminder did not shift the political attitudes or beliefs the earlier studies had linked to that threat.",
       "bullets": [
         "Two replication studies included 966 American adults recruited online.",
@@ -3656,10 +3656,10 @@
         "social",
         "identity"
       ],
-      "quickSummary": "A reminder about demographic change raised threat feelings, but it did not move later political views.",
+      "quickSummary": "A demographic-change reminder raised White Americans' racial-status threat, but did not shift later political views.",
       "quickPoints": [
         "966 adults joined two replication studies",
-        "Threat rose after the demographic reminder",
+        "White adults reported more racial-status threat",
         "Later political views stayed unchanged"
       ],
       "openAccess": {
@@ -3710,7 +3710,7 @@
       "summary": "Two large online replications found that White American adults felt more racial-status threat after a reminder about demographic change. The same reminder did not shift the political attitudes or beliefs the earlier studies had linked to that threat.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "demographic-reminders-raised-threat-feelings-but-not-later-political-vie"
+      "slug": "demographic-reminders-raised-white-americans-racial-status-threat-not-la"
     },
     {
       "id": "W7249685306",
@@ -7009,7 +7009,7 @@
       "citationSource": "openalex",
       "abstract": "Across development, people tend to demonstrate a preference for contexts in which they have the opportunity to make choices. However, it is not clear how children, adolescents, and adults learn to calibrate this preference based on the costs and benefits of agentic choice. Here, in both a primary, in-person, reinforcement-learning experiment (N = 92; age range = 10-25 years) and a preregistered online replication study (N = 150; age range = 8-25 years), we found that participants overvalued agentic choice but also calibrated their agency decisions to the reward structure of the environment, increasingly selecting agentic choice when choice had greater instrumental value. Regression analyses and computational modeling of participant choices revealed that participants' bias toward agentic choice-reflecting its intrinsic value-remained consistent across age, whereas sensitivity to the instrumental value of agentic choice increased from childhood to early adulthood.",
       "abstractSource": "openalex",
-      "headline": "People of all ages liked having choices, and older youths used choice more wisely",
+      "headline": "Kids through young adults liked having choices, and older youths used choice more wisely",
       "plainSummary": "In a lab study and a later online replication, participants from middle childhood to early adulthood preferred chances to choose. The extra pull of choice stayed steady with age, while sensitivity to whether choice actually paid off grew into early adulthood.",
       "bullets": [
         "A lab reinforcement-learning experiment included 92 people ages 10 to 25.",
@@ -7080,7 +7080,7 @@
       "summary": "In a lab study and a later online replication, participants from middle childhood to early adulthood preferred chances to choose. The extra pull of choice stayed steady with age, while sensitivity to whether choice actually paid off grew into early adulthood.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "people-of-all-ages-liked-having-choices-and-older-youths-used-choice-mor"
+      "slug": "kids-through-young-adults-liked-having-choices-and-older-youths-used-cho"
     },
     {
       "id": "W4399624512",
@@ -13368,7 +13368,7 @@
       "quickPoints": [
         "Four samples tracked contact over years",
         "Contact levels stayed relatively stable",
-        "No class showed rising contact and warmer views"
+        "No class shifted from negative to positive views"
       ],
       "openAccess": {
         "isOa": true,
@@ -18033,12 +18033,12 @@
       "citationSource": "openalex",
       "abstract": "People seem to represent men and women in a conceptually balanced manner: for example, seeing women as warm (not agentic) and men as agentic (not warm). Emerging evidence, however, suggests people might represent them as imbalanced: women as one thing and men as many things. We argue that people describe men and women as balanced, symmetrical opposites when thinking of them in terms of their gender category-a gender framing often evoked by common methods. However, in the absence of this framing (e.g., in naturalistic contexts), women stand out as a gender category more than men, creating conceptual imbalance. In these contexts, people represent women more narrowly while affording men a wider array of attributes-even attributes traditionally linked to women (e.g., warmth).",
       "abstractSource": "openalex",
-      "headline": "Outside gender-category framing, women are pictured more narrowly than men",
+      "headline": "Authors argue women are pictured more narrowly than men outside gender framing",
       "plainSummary": "People are said to describe men and women as balanced opposites when gender categories are made salient. In more everyday settings, women stand out as a category, and men are given a wider range of traits, including warmth.",
       "bullets": [
-        "Common methods often evoke a gender-category frame that makes men and women look like symmetrical opposites.",
-        "Without that frame, women stand out as a gender category more than men do.",
-        "In those settings, women are represented more narrowly and men more broadly.",
+        "The authors argue that common methods evoke a gender-category frame that makes men and women look like symmetrical opposites.",
+        "They propose that without that frame, women stand out as a gender category more than men do.",
+        "In those naturalistic settings, they argue, women are represented more narrowly and men more broadly.",
         "Men may even be granted traits traditionally linked to women, such as warmth."
       ],
       "tags": [
@@ -18046,10 +18046,10 @@
         "identity",
         "social"
       ],
-      "quickSummary": "When gender labels are not front and center, people picture women more narrowly and men more broadly.",
+      "quickSummary": "A theoretical review argues that without explicit gender labels, people picture women more narrowly and men more broadly.",
       "quickPoints": [
         "Gender-category framing makes the sexes look opposite",
-        "Everyday settings make women stand out more",
+        "Everyday settings make women stand out as a gender category",
         "Men then receive a wider range of traits"
       ],
       "openAccess": {
@@ -18100,7 +18100,7 @@
       "summary": "People are said to describe men and women as balanced opposites when gender categories are made salient. In more everyday settings, women stand out as a category, and men are given a wider range of traits, including warmth.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "outside-gender-category-framing-women-are-pictured-more-narrowly-than-me"
+      "slug": "authors-argue-women-are-pictured-more-narrowly-than-men-outside-gender-f"
     },
     {
       "id": "W7135011924",
@@ -28906,7 +28906,7 @@
       "citationSource": "openalex",
       "abstract": "Comparing information structures in between deep neural networks (DNNs) and the human brain has become a key method for exploring their similarities and differences. Recent research has shown better alignment of vision-language DNN models, such as CLIP, with the activity of the human ventral occipitotemporal cortex (VOTC) than earlier vision models, supporting the idea that language modulates human visual perception. However, interpreting the results from such comparisons is inherently limited due to the \"black box\" nature of DNNs. To address this, we combined model–brain fitness analyses with human brain lesion data to examine how disrupting the communication pathway between the visual and language systems causally affects the ability of vision–language DNNs to explain the activity of the VOTC. Across four diverse datasets, CLIP consistently outperformed both label-supervised (ResNet) and unsupervised (MoCo) models in predicting VOTC activity. This advantage was left-lateralized, aligning with the human language network. Analyses of the data of 33 stroke patients revealed that reduced white matter integrity between the VOTC and the language region in the left angular gyrus was correlated with decreased CLIP performance and increased MoCo performance, indicating a dynamic influence of language processing on the activity of the VOTC. These findings support the integration of language modulation in neurocognitive models of human vision, reinforcing concepts from vision–language DNN models. The sensitivity of model–brain similarity to specific brain lesions demonstrates that leveraging manipulation of the human brain is a promising framework for evaluating and developing brain-like computer models.",
       "abstractSource": "openalex",
-      "headline": "Language pathways helped vision models match brain activity after stroke",
+      "headline": "Stroke damage to language pathways weakened a vision-language model's brain fit",
       "plainSummary": "A vision-language model matched ventral visual cortex activity better than vision-only models, and that edge was left-lateralized. In 33 stroke patients, weaker links between visual and language regions went with worse CLIP fit and better MoCo fit.",
       "bullets": [
         "CLIP outperformed ResNet and MoCo in predicting ventral occipitotemporal activity across four datasets.",
@@ -28973,7 +28973,7 @@
       "summary": "A vision-language model matched ventral visual cortex activity better than vision-only models, and that edge was left-lateralized. In 33 stroke patients, weaker links between visual and language regions went with worse CLIP fit and better MoCo fit.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "language-pathways-helped-vision-models-match-brain-activity-after-stroke"
+      "slug": "stroke-damage-to-language-pathways-weakened-a-vision-language-model-s-br"
     },
     {
       "id": "W4417112936",
@@ -31213,26 +31213,26 @@
       "year": 2023,
       "citedByCount": 628,
       "citationSource": "openalex",
-      "abstract": "Background We aimed to assess the associations between social isolation (SI) and the risk of mortality from all causes, cardiovascular disease, and cancer. Methods This was a systematic review and meta-analysis of prospective cohort studies. We searched electronic databases, including PubMed, Web of Science, and Embase, from inception until October 2021, as well as the references of retrieved articles. Prospective studies reporting risk estimates for the association between SI and mortality from all causes, cardiovascular diseases, and cancer in adults aged 18 or older were included in the analyses. Data were screened and extracted independently by two investigators. The fully adjusted effect sizes in the original studies were analyzed, and summary analyses were performed using a fixed-effects or random-effects model, according to the heterogeneity among studies. Subgroup analyses, meta-regression, and sensitivity analyses were performed to evaluate the heterogeneity and robustness of the findings. Simple linear regression was used to analyze the changing trends in social network index grade and risk of mortality. The risk of publication bias was tested using funnel plots and Egger’s and Begg’s tests (each significant at P < 0.05). The trim-and-fill method was used to adjust for the influence of potentially unpublished studies on pooled effect estimates when statistical tests indicated publication bias. The study protocol was registered with PROSPERO (reg. NO CRD42022299959) Results A total of 50 prospective cohort studies with 1,951,661 individuals were included for analysis. The duration of follow-up among included studies ranged from 6 months to 24.4 years. In pooled analyses, SI was significantly associated with an increased risk of mortality from all causes (pooled effect size, 1.22; 95% confidence interval [CI], 1.16 to 1.29; I2 = 77.6%), cardiovascular disease (1.35; 95% CI 1.25 to 1.45, I2 = 65.5%), and cancer (1.23; 95% CI 1.18 to 1.27, I2 = 44.2%) in the general population. Linear regression showed that social network index grade was significantly correlated with the risk of all-cause mortality (P < 0.001). Additionally, the pooled effect estimate for all-cause mortality in patients with breast cancer was 1.51 (95% CI 1.34 to 1.70), and that for cancer-specific mortality was 1.33 (95% CI 1.02 to 1.75). There was a 28% increased risk of all-cause mortality in socially isolated patients with cardiovascular disease (95% CI 1.10 to 1.48). There was no evidence of a positive association between SI and cancer-specific mortality in patients with colorectal cancer (1.07, 95% CI 0.96 to 1.20). Conclusions SI was associated with at least a 20% increased risk of all-cause mortality, cardiovascular disease mortality, and cancer mortality. We highlight that social isolation contributes to chronic disease and mortality, with efforts to improve social isolation likely to have benefits in well-being and survival.",
+      "abstract": "The associations between social isolation, loneliness and the risk of mortality from all causes, cardiovascular disease (CVD) and cancer are controversial. We systematically reviewed prospective studies on the association between social isolation, loneliness and mortality outcomes in adults aged 18 years or older, as well as studies on these relationships in individuals with CVD or cancer, and conducted a meta-analysis. The study protocol was registered with PROSPERO (reg. no. CRD42022299959). A total of 90 prospective cohort studies including 2,205,199 individuals were included. Here we show that, in the general population, both social isolation and loneliness were significantly associated with an increased risk of all-cause mortality (pooled effect size for social isolation, 1.32; 95% confidence interval (CI), 1.26 to 1.39; P < 0.001; pooled effect size for loneliness, 1.14; 95% CI, 1.08 to 1.20; P < 0.001) and cancer mortality (pooled effect size for social isolation, 1.24; 95% CI, 1.19 to 1.28; P < 0.001; pooled effect size for loneliness, 1.09; 95% CI, 1.01 to 1.17; P = 0.030). Social isolation also increased the risk of CVD mortality (1.34; 95% CI, 1.25 to 1.44; P < 0.001). There was an increased risk of all-cause mortality in socially isolated individuals with CVD (1.28; 95% CI, 1.10 to 1.48; P = 0.001) or breast cancer (1.51; 95% CI, 1.34 to 1.70; P < 0.001), and individuals with breast cancer had a higher cancer-specific mortality owing to social isolation (1.33; 95% CI, 1.02 to 1.75; P = 0.038). Greater focus on social isolation and loneliness may help improve people's well-being and mortality risk.",
       "abstractSource": "openalex",
-      "headline": "Social isolation was tied to higher death rates from several causes",
-      "plainSummary": "A meta-analysis of 50 cohort studies with 1,951,661 people found that social isolation went with higher all-cause, cardiovascular, and cancer mortality. The authors conclude that isolation contributes to chronic disease and survival risk.",
+      "headline": "Social isolation and loneliness both tracked higher death rates across 90 cohort studies",
+      "plainSummary": "A systematic review and meta-analysis of 90 prospective cohort studies covering 2,205,199 adults found that both social isolation and loneliness went with higher all-cause and cancer mortality in the general population. Social isolation also tracked higher cardiovascular mortality and higher death rates among people with cardiovascular disease or breast cancer.",
       "bullets": [
-        "50 prospective cohort studies with 1,951,661 individuals were included.",
-        "Isolation was associated with higher all-cause mortality, with a pooled effect size of 1.22.",
-        "Cardiovascular mortality had a pooled effect of 1.35, and cancer mortality 1.23.",
-        "Follow-up in the included studies ranged from 6 months to 24.4 years."
+        "The PROSPERO-registered meta-analysis pooled 90 prospective cohort studies including 2,205,199 adults.",
+        "In the general population, all-cause mortality was higher with social isolation (pooled effect size 1.32) and loneliness (1.14).",
+        "Cancer mortality was also higher with social isolation (1.24) and loneliness (1.09), while cardiovascular mortality rose with isolation (1.34).",
+        "Among patients with cardiovascular disease or breast cancer, social isolation was tied to higher all-cause mortality (1.28 and 1.51) and higher breast-cancer-specific mortality (1.33)."
       ],
       "tags": [
         "loneliness",
         "health",
         "social"
       ],
-      "quickSummary": "People who were socially isolated had higher later death rates in a large set of cohort studies.",
+      "quickSummary": "Across more than two million adults, feeling lonely or being socially cut off both tracked higher mortality, with isolation showing the broader link.",
       "quickPoints": [
-        "50 cohort studies covered 1,951,661 people",
-        "Isolation tracked higher all-cause mortality",
-        "Heart and cancer deaths were also higher"
+        "90 cohort studies tracked 2,205,199 adults",
+        "Both isolation and loneliness tracked overall and cancer deaths",
+        "Isolation also tracked heart-disease and breast-cancer mortality"
       ],
       "openAccess": {
         "isOa": true,
@@ -31244,7 +31244,7 @@
         "openData": null,
         "openMaterials": null,
         "preregistered": {
-          "evidence": "The study protocol was registered with PROSPERO (reg.",
+          "evidence": "The study protocol was registered with PROSPERO (reg. no. CRD42022299959).",
           "url": null,
           "source": "abstract"
         }
@@ -31254,15 +31254,15 @@
           "value": "review-meta-analysis",
           "label": "Review",
           "source": "abstract",
-          "evidence": "systematic review"
+          "evidence": "meta-analysis"
         },
         "participants": {
-          "n": 1951661,
-          "k": 50,
+          "n": 2205199,
+          "k": 90,
           "sampleUnit": null,
-          "label": "k=50 · N=1,951,661",
+          "label": "k=90 · N=2,205,199",
           "source": "abstract",
-          "evidence": "50 prospective cohort studies | 1,951,661 individuals"
+          "evidence": "90 prospective cohort studies | 2,205,199 individuals"
         },
         "design": {
           "value": "meta-analysis",
@@ -31275,18 +31275,18 @@
           "value": null,
           "label": "N/A",
           "source": "abstract",
-          "evidence": "systematic review"
+          "evidence": "meta-analysis"
         },
         "significance": {
-          "label": "P<0.05",
+          "label": "P<0.001",
           "source": "abstract",
-          "evidence": "each significant at P < 0.05). The trim-and-"
+          "evidence": "(CI), 1.26 to 1.39; P < 0.001; pooled effect"
         }
       },
-      "summary": "A meta-analysis of 50 cohort studies with 1,951,661 people found that social isolation went with higher all-cause, cardiovascular, and cancer mortality. The authors conclude that isolation contributes to chronic disease and survival risk.",
+      "summary": "A systematic review and meta-analysis of 90 prospective cohort studies covering 2,205,199 adults found that both social isolation and loneliness went with higher all-cause and cancer mortality in the general population. Social isolation also tracked higher cardiovascular mortality and higher death rates among people with cardiovascular disease or breast cancer.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "social-isolation-was-tied-to-higher-death-rates-from-several-causes"
+      "slug": "social-isolation-and-loneliness-both-tracked-higher-death-rates-across-9"
     },
     {
       "id": "W4377225348",
@@ -34507,7 +34507,7 @@
       "citationSource": "openalex",
       "abstract": "Adolescent social adversity (discrimination, bullying) enhances paranoia—the perception others want to harm or upset you. In this preregistered study (AsPredicted No. 154322), we tested the impact of prior social adversity and current social exclusion on paranoia, self/other beliefs, and latent social-learning processes in UK mid-adolescents (15–17 years, N = 502). In an experimental design, participants completed baseline social-adversity measures before random allocation to a social inclusion/exclusion manipulation (Cyberball), after which the Intentions Game assessed cognitive flexibility. We tested (a) whether adversity and exclusion interact to increase paranoia (b) via (mediated) negative self/other beliefs and (c) if this was moderated by cognitive flexibility. Social exclusion increased paranoia, which was intensified by prior social adversity and restricted learning rate in the Intentions Game. Negative self- and other beliefs mediated the link from social adversity to paranoia, but cognitive flexibility did not moderate. Three distinct discrimination-to-paranoia routes emerged. Findings highlight possible explanatory and intervention targets for reducing adolescent paranoia.",
       "abstractSource": "openalex",
-      "headline": "Past bullying and discrimination amplify teens' paranoia during social exclusion via negative beliefs",
+      "headline": "Past bullying and discrimination amplify teens' paranoia during social exclusion",
       "plainSummary": "In an experiment with 502 UK teenagers aged 15 to 17, being socially excluded in an experimental game (Cyberball) triggered greater paranoia, especially among teens with histories of bullying or discrimination. Negative views of oneself and others helped explain the path from prior mistreatment to paranoia, while a restricted social-learning rate also intensified the paranoia that followed exclusion.",
       "bullets": [
         "This preregistered experiment included 502 UK adolescents aged 15 to 17 who reported prior social adversity such as bullying and discrimination.",
@@ -47320,7 +47320,7 @@
       "abstract": "Reports of newborn face preference are widely cited as evidence for an innate face detector, yet the literature on this topic has not been systematically reviewed. We report a systematic review and meta-analysis of experimental studies comparing newborns’ attention to facelike versus nonfacelike stimuli. We reviewed 15 publications reporting 22 experiments, of which five tested face-naive newborns (≤ 1 hr postnatal). Robust preference was observed for one facelike stimulus, but not another. Seventeen experiments tested face-experienced newborns (2–7 days postnatal), mostly reporting moderate-to-large face-preference effects. Moderate heterogeneity was observed in the 11 experiments amenable to meta-analysis. Interpretations supporting innate face-detector models rested on discounting the potential role of postnatal learning, a flawed reinterpretation of a foundational result, or both. Resultant misattributions of this result in the secondary literature have in aggregate created a dominant narrative of a robust, consistent evidence base. This overstates the evidence. Although our results do not prove the negative, the evidence reviewed here provides limited, inconsistent support for a general inborn face preference or a dedicated innate face-detection module. We highlight the need for more precise theoretical models, rigorous tests, and cautious interpretations, and for re-evaluation of how newborn face-preference results have been interpreted.",
       "abstractSource": "crossref",
       "headline": "Newborn face preference looks weaker and less consistent than the usual story",
-      "plainSummary": "A systematic review of newborn face-preference experiments found robust preference for one facelike stimulus but not another. The authors say the evidence gives limited support for a general inborn face detector.",
+      "plainSummary": "A systematic review of newborn face-preference experiments found that face-naive newborns up to 1 hour old preferred one facelike stimulus but not another, while most studies of 2-to-7-day-old newborns reported moderate-to-large preferences. The authors say the evidence gives limited support for a general inborn face detector.",
       "bullets": [
         "The review covered 15 publications reporting 22 experiments.",
         "Five experiments tested face-naive newborns within 1 hour after birth.",
@@ -47335,7 +47335,7 @@
       "quickSummary": "A full review found newborn face preference to be mixed, not a settled sign of an innate detector.",
       "quickPoints": [
         "22 newborn experiments were reviewed",
-        "Preference appeared for one facelike stimulus only",
+        "Face-naive newborns preferred only one facelike stimulus",
         "Support for an innate detector looked limited"
       ],
       "openAccess": {
@@ -47383,7 +47383,7 @@
           "evidence": "systematic review"
         }
       },
-      "summary": "A systematic review of newborn face-preference experiments found robust preference for one facelike stimulus but not another. The authors say the evidence gives limited support for a general inborn face detector.",
+      "summary": "A systematic review of newborn face-preference experiments found that face-naive newborns up to 1 hour old preferred one facelike stimulus but not another, while most studies of 2-to-7-day-old newborns reported moderate-to-large preferences. The authors say the evidence gives limited support for a general inborn face detector.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "newborn-face-preference-looks-weaker-and-less-consistent-than-the-usual"
@@ -60656,7 +60656,7 @@
       "headline": "A noisy-channel model reproduced N400 and P600 patterns from eight language studies",
       "plainSummary": "The model treats an early heuristic interpretation as probabilistic selection through a noisy channel. It simulated N400-only, P600-only, and combined effects from eight experiments, including the semantic P600.",
       "bullets": [
-        "The model adds a heuristic interpretation stage to existing psycholinguistic accounts.",
+        "The model builds on existing psycholinguistic accounts that posit a heuristic interpretation stage.",
         "That stage is formulated as probabilistic selection via a noisy channel.",
         "The model simulated ERP patterns from eight psycholinguistic experiments.",
         "It covered N400-only, P600-only, and biphasic effects."
@@ -69482,7 +69482,7 @@
       "year": 2025,
       "citedByCount": 3,
       "citationSource": "openalex",
-      "abstract": "Adaptive behaviour refers to the everyday skills that individuals are expected to have to function independently, based on their age and societal norms. Currently, we know little about the role of genetic and environmental factors in parent-rated adaptive behaviours in early infancy. The aim of this study was to investigate the aetiological factors that influence individual variability in different adaptive behaviour domains at 5 months, and the degree of genetic and environmental influences that are unique and shared across these domains. We analysed data from the Vineland Adaptive Behaviour Scale (VABS-II) motor domain and combined domain of socialization and communication (social-communication) using a multivariate twin modelling approach. Participants were a community sample of monozygotic and dizygotic twins assessed at 5 months of age (n = 594). The results show high shared environmental influence on both motor (0.67) and social-communication (0.78) domains with 45% shared variance. Both had low, but significant heritability estimates (0.21 and 0.12, respectively) but did not share genetic variance. No statistically significant associations were found between polygenic scores for autism, ADHD, schizophrenia, depression, and bipolar disorder, and either of the adaptive behaviours measured here. Our results highlight the importance of shared environmental factors in the development of social-communication and motor skills in infancy, whether it is through social interaction with caregivers, or the stimuli and opportunities presented at home. SUMMARY: During development structural arm length representation is underestimated, while the functional arm length representation is overestimated. Underestimation of structural arm length is driven by an underestimation of hand length, as forearm length is accurate. Structural hand length is underestimated, supporting that underestimation of hand length is a characteristic of human body representation. The opposite pattern of results between structural and functional arm representation suggests the existence of multiple independent representations of the body.",
+      "abstract": "Adaptive behaviour refers to the everyday skills that individuals are expected to have to function independently, based on their age and societal norms. Currently, we know little about the role of genetic and environmental factors in parent-rated adaptive behaviours in early infancy. The aim of this study was to investigate the aetiological factors that influence individual variability in different adaptive behaviour domains at 5 months, and the degree of genetic and environmental influences that are unique and shared across these domains. We analysed data from the Vineland Adaptive Behaviour Scale (VABS-II) motor domain and combined domain of socialization and communication (social-communication) using a multivariate twin modelling approach. Participants were a community sample of monozygotic and dizygotic twins assessed at 5 months of age (n = 594). The results show high shared environmental influence on both motor (0.67) and social-communication (0.78) domains with 45% shared variance. Both had low, but significant heritability estimates (0.21 and 0.12, respectively) but did not share genetic variance. No statistically significant associations were found between polygenic scores for autism, ADHD, schizophrenia, depression, and bipolar disorder, and either of the adaptive behaviours measured here. Our results highlight the importance of shared environmental factors in the development of social-communication and motor skills in infancy, whether it is through social interaction with caregivers, or the stimuli and opportunities presented at home.",
       "abstractSource": "openalex",
       "headline": "Shared home environment explained much of infant adaptive skill differences",
       "plainSummary": "Twin modeling at 5 months found high shared-environment influence on motor and social-communication skills. Heritability was low, and polygenic scores for several psychiatric conditions were not associated with the skills.",
@@ -81539,12 +81539,12 @@
       "abstract": "BACKGROUND: Attention-deficit/hyperactivity disorder (ADHD) and substance use disorders (SUDs) commonly co-occur and have overlapping genetic liabilities. Less is known regarding the phenomenology and genetics of ADHD in a cohort enriched for SUDs and the extent to which ADHD genetic liability contributes to SUD risk when controlling for substance specific genetic risk. METHODS: We used data from the Yale-Penn cohort, which comprises ~14,000 individuals ascertained for SUDs and/or as controls. Psychiatric and substance use phenotypes were ascertained from the semi-structured assessment for drug dependence and alcohol survey for all participants. Polygenic scores (PGSs) were developed for ADHD and multiple substance-related traits using summary statistics from large genome-wide association studies on participants with genetic data (N = 10,275). RESULTS: Participants who met DSM-IV Criteria for ADHD had significantly increased odds for every DSM-5 SUD analyzed, greater polysubstance use, and younger age of onset of substance use. Among participants of European-like ancestry, ADHD PGS was associated with multiple SUDs, even after controlling for substance-specific PGS. Of the substance-related PGS, only the smoking initiation PGS was associated with ADHD diagnosis and criterion count and only among individuals of European-like ancestry. CONCLUSIONS: In this sample, ADHD was associated with increased risk for SUDs and earlier onset of substance use. Additionally, genetic liability to ADHD was independently associated with multiple SUDs and SUD criteria counts. PGS for substance-related traits tended to be less significantly associated with ADHD. Further studies in large, diverse populations are needed to enhance our understanding of these associations.",
       "abstractSource": "openalex",
       "headline": "ADHD diagnosis and genetic liability both tracked higher substance-use risk",
-      "plainSummary": "In a cohort enriched for substance use disorders, people with ADHD had higher odds of every substance disorder examined and earlier onset. ADHD polygenic scores still related to several substance disorders after substance-specific genetic risk was controlled.",
+      "plainSummary": "In a cohort enriched for substance use disorders, people with ADHD had higher odds of every substance disorder examined and earlier onset. Among participants of European-like ancestry, ADHD polygenic scores still related to several substance disorders after substance-specific genetic risk was controlled.",
       "bullets": [
         "The Yale-Penn cohort comprises about 14,000 people ascertained for substance use disorders or as controls.",
         "Polygenic scores were computed for 10,275 participants with genetic data.",
         "ADHD was associated with higher odds of every DSM-5 substance disorder analyzed.",
-        "ADHD polygenic scores remained associated with multiple substance disorders after substance-specific scores were controlled."
+        "Among participants of European-like ancestry, ADHD polygenic scores remained associated with multiple substance disorders after substance-specific scores were controlled."
       ],
       "tags": [
         "adhd",
@@ -81602,7 +81602,7 @@
           "evidence": ""
         }
       },
-      "summary": "In a cohort enriched for substance use disorders, people with ADHD had higher odds of every substance disorder examined and earlier onset. ADHD polygenic scores still related to several substance disorders after substance-specific genetic risk was controlled.",
+      "summary": "In a cohort enriched for substance use disorders, people with ADHD had higher odds of every substance disorder examined and earlier onset. Among participants of European-like ancestry, ADHD polygenic scores still related to several substance disorders after substance-specific genetic risk was controlled.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "adhd-diagnosis-and-genetic-liability-both-tracked-higher-substance-use-r"
@@ -82729,7 +82729,7 @@
       "citationSource": "openalex",
       "abstract": "BACKGROUND: Cognitive neuropsychological models propose that antidepressants exert their therapeutic effects by modifying negative emotional processing biases early in treatment. However, evidence from large, long-term clinical samples is limited. METHODS: We conducted a mechanistic analysis within the Antidepressants to Prevent Relapse in Depression randomized controlled trial, which compared maintenance antidepressant treatment with placebo substitution in adults with recurrent depression who were currently well (N = 478). Participants completed a computerized facial emotion recognition task at baseline, 12 weeks, and 52 weeks, in which faces morphed from happy to sad. The primary outcome was the number of faces classified as happy (0-45). Linear and longitudinal mixed-effects models were used to compare treatment groups and examine associations with depressive (PHQ-9) and anxiety (GAD-7) symptoms. RESULTS: Of the 462 participants completing at least one task, there was no evidence that discontinuing antidepressants altered performance compared with maintenance at 12 weeks (adjusted mean difference = 0.23, 95% CI -0.5 to 1.0, p = 0.5) or 52 weeks (0.29, -0.5 to 1.2, p = 0.5). Depressive symptoms were negatively associated with happy face classifications both cross sectionally (β = -0.20 per PHQ-9 point, p = 0.02) and longitudinally (β = -0.09, p = 0.05). Anxiety symptoms were positively associated with happy classifications (β = 0.11, p = 0.047). CONCLUSIONS: Maintenance antidepressant treatment did not sustain positive emotional processing biases as indexed by facial emotion recognition, despite robust associations between such biases and depressive symptoms. These findings challenge the generalizability of laboratory evidence on emotional bias modification to long-term clinical treatment and highlight the need for further mechanistic research on antidepressant action.",
       "abstractSource": "openalex",
-      "headline": "Stopping antidepressants did not change how well people classified happy and sad faces",
+      "headline": "Stopping antidepressants did not change how people classified happy and sad faces",
       "plainSummary": "In a relapse-prevention trial with 478 adults, switching from maintenance antidepressants to placebo did not change facial emotion recognition at 12 or 52 weeks. Depressive symptoms still tracked fewer happy classifications.",
       "bullets": [
         "478 adults with recurrent depression who were currently well entered the mechanistic analysis.",
@@ -82797,7 +82797,7 @@
       "summary": "In a relapse-prevention trial with 478 adults, switching from maintenance antidepressants to placebo did not change facial emotion recognition at 12 or 52 weeks. Depressive symptoms still tracked fewer happy classifications.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "stopping-antidepressants-did-not-change-how-well-people-classified-happy"
+      "slug": "stopping-antidepressants-did-not-change-how-people-classified-happy-and"
     },
     {
       "id": "W7156622253",
@@ -84058,7 +84058,7 @@
       "bullets": [
         "Cross-sectional analyses included 299 patients, and longitudinal analyses included 238.",
         "Lower self-esteem was related to higher symptoms, stigma, trauma, bullying, and side effects.",
-        "A decrease in psychotic symptoms, stigma, and negative medication reactions predicted later self-esteem gains.",
+        "A decrease in psychotic symptoms, stigma, and negative medication reactions predicted an increase in self-esteem over 6 months.",
         "An increase in social support also predicted an increase in self-esteem."
       ],
       "tags": [
@@ -84070,7 +84070,7 @@
       "quickPoints": [
         "Patients were studied after symptom remission",
         "Lower self-esteem tracked more symptoms and stigma",
-        "Falling symptoms and stigma predicted later gains"
+        "Falling symptoms and stigma tracked self-esteem gains"
       ],
       "openAccess": {
         "isOa": true,
@@ -92066,7 +92066,7 @@
       "abstract": "Research on interpersonal emotion regulation has illuminated how leaders can use four interpersonal emotion management (IEM) strategies-situation modification, cognitive change, attentional deployment, and modulating the emotional response-to help regulate subordinates' emotions and manage their work outcomes. However, this literature remains theoretically incomplete, because it has largely examined these strategies in isolation, overlooking the extent to which they coexist and interact in shaping subordinates' attributions and behaviors. To address this limitation, we adopt a person-centered approach to examine how leaders combine IEM strategies in distinct dyadic patterns (i.e., profiles) within leader-subordinate relationships. Drawing on the social role framework of interpersonal affect regulation and attribution theory, we further investigate the antecedents and outcomes of these patterns. Across four studies, we identify five stable dyadic IEM patterns-adaptive, moderate, inactive, pragmatic, and moderate-pragmatic-with the first four patterns emerging consistently across all four studies, and all five patterns emerging in three of the studies. We find these patterns are distinguished by dyadic-level leader IEM motives (i.e., coaching, compassion, and instrumentality motives) and are associated with distinct subordinate behavioral responses, such as organizational citizenship behavior and interaction avoidance toward the leader. Given the widely acknowledged prevalence and significance of emotions in the workplace, these findings have vital implications for theory and practice on IEM within organizations.",
       "abstractSource": "openalex",
       "headline": "Leaders combined emotion-management tactics into a few stable relationship profiles",
-      "plainSummary": "Across four studies, leaders' interpersonal emotion-management strategies clustered into profiles such as adaptive, moderate, inactive, and pragmatic. The profiles differed by leader motives and by subordinates' later citizenship or avoidance.",
+      "plainSummary": "Across four studies, leaders' interpersonal emotion-management strategies clustered into profiles such as adaptive, moderate, inactive, and pragmatic. The profiles differed by leader motives and by subordinates' citizenship or avoidance.",
       "bullets": [
         "The person-centered analyses covered four studies.",
         "Five dyadic profiles were identified, with four appearing in every study.",
@@ -92082,7 +92082,7 @@
       "quickPoints": [
         "Four studies mapped leader emotion tactics",
         "A few stable relationship profiles appeared",
-        "Profiles tracked later employee responses"
+        "Profiles tracked distinct employee responses"
       ],
       "openAccess": {
         "isOa": false,
@@ -92129,7 +92129,7 @@
           "evidence": ""
         }
       },
-      "summary": "Across four studies, leaders' interpersonal emotion-management strategies clustered into profiles such as adaptive, moderate, inactive, and pragmatic. The profiles differed by leader motives and by subordinates' later citizenship or avoidance.",
+      "summary": "Across four studies, leaders' interpersonal emotion-management strategies clustered into profiles such as adaptive, moderate, inactive, and pragmatic. The profiles differed by leader motives and by subordinates' citizenship or avoidance.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "leaders-combined-emotion-management-tactics-into-a-few-stable-relationsh"
@@ -94347,7 +94347,7 @@
       "quickPoints": [
         "229 infants were assessed at 7 and 14 months",
         "Still-face categories resembled later attachment groups",
-        "Maternal sensitivity tracked later security"
+        "Maternal sensitivity tracked 7-month still-face security"
       ],
       "openAccess": {
         "isOa": true,
@@ -95756,7 +95756,7 @@
       "quickPoints": [
         "48 children received real or sham neurofeedback",
         "Both groups improved on parent ADHD ratings",
-        "Only EEG learning clearly favored neurofeedback"
+        "EEG learning and some motor-speed tests favored neurofeedback"
       ],
       "openAccess": {
         "isOa": true,
@@ -96102,7 +96102,7 @@
       "citationSource": "openalex",
       "abstract": "BACKGROUND: Adolescent emergency department visits for suicide ideation or attempts are increasing, particularly among youth of color. Many adolescents do not disclose their suicidal thoughts to anyone prior to presentation, and it is unclear why. The present study examined adolescents' reasons for not disclosing their suicide ideation or attempts prior to presenting for clinical care. METHODS: Adolescents, ages 12-19 years, who presented to emergency departments in New York City with recent suicide ideation or a suicide attempt were interviewed about the circumstances surrounding their recent ideation or attempt. Those who reported not disclosing their suicide ideation to others (N = 70; 79% Hispanic/Latine; 77% female) - 23 of whom presented with suicide ideation, 47 with a suicide attempt - were asked about their reasons for not disclosing their ideation in a semi-structured interview. RESULTS: Through thematic analysis, we found eight reasons that adolescents gave for not disclosing their suicide ideation. Four reasons were related to others' reactions, including perceived unavailability of support, negative impacts of their disclosure on others, anticipating others' negative judgments, and fear of punitive consequences (e.g., institutionalized responses). Four reasons were related to internal factors, including their wish to die, desire for privacy and nondisclosure, anticipating their own emotional distress, and believing their suicide ideation did not warrant disclosure. CONCLUSIONS: These findings highlight the importance of addressing both interpersonal and intrapersonal barriers to suicide-related disclosure among adolescents. Enhancing provider communication strategies and developing culturally responsive screening tools and interventions may help identify at-risk adolescents who might otherwise remain undetected.",
       "abstractSource": "openalex",
-      "headline": "Teens often hid suicidal thoughts because they feared others' reactions",
+      "headline": "Teens hid suicidal thoughts over both others' reactions and internal reasons",
       "plainSummary": "70 adolescents who had not disclosed suicidal thoughts before emergency care described eight reasons for staying silent. Four involved expected reactions from others, and four involved internal motives such as privacy or a wish to die.",
       "bullets": [
         "70 adolescents ages 12 to 19 were interviewed after presenting with suicidal ideation or an attempt.",
@@ -96115,10 +96115,10 @@
         "development",
         "clinical"
       ],
-      "quickSummary": "Many teens kept suicidal thoughts private because they feared how others would respond.",
+      "quickSummary": "Interviewed teens gave both fears of others' reactions and internal motives for keeping suicidal thoughts private.",
       "quickPoints": [
         "70 adolescents explained why they stayed silent",
-        "Fear of others' reactions was a common reason",
+        "Four themes involved expected reactions from others",
         "Privacy and a wish to die also came up"
       ],
       "openAccess": {
@@ -96169,7 +96169,7 @@
       "summary": "70 adolescents who had not disclosed suicidal thoughts before emergency care described eight reasons for staying silent. Four involved expected reactions from others, and four involved internal motives such as privacy or a wish to die.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "teens-often-hid-suicidal-thoughts-because-they-feared-others-reactions"
+      "slug": "teens-hid-suicidal-thoughts-over-both-others-reactions-and-internal-reas"
     },
     {
       "id": "W7128007284",
@@ -98229,7 +98229,7 @@
       "citationSource": "openalex",
       "abstract": "BACKGROUND: The impact of the COVID-19 pandemic on the mental health of children and young people (CYP) has been widely reported. Primary care electronic health records were utilised to examine trends in the diagnosing, recording and treating of these common mental disorders by ethnicity and social deprivation in Greater Manchester, England. METHODS: Time-series analyses conducted using Greater Manchester Care Record (GMCR) data examined all diagnosed episodes of anxiety disorders and depression and prescribing of anxiolytics and antidepressants among patients aged 6-24 years. The 41-month observation period was split into three epochs: Pre-pandemic (1/2019-2/2020); Pandemic Phase 1 (3/2020-6/2021); Pandemic Phase 2 (7/2021-5/2022). Rate ratios for all CYP specific to sex, age, ethnicity, and neighbourhood-level Indices of Multiple Deprivation (IMD) quintile were modelled using negative binomial regression. RESULTS: Depression and anxiety disorder rates were highest in females, CYP aged 19-24, and White and 'Other' ethnic groups. During Pandemic Phase 1, rates for these diagnoses fell in all demographic subgroups and then rose to similar levels as those recorded pre-pandemic. In Pandemic Phase 2, rates in Black and Mixed-ethnicity females rose to a significantly greater degree (by 54% and 62%, respectively) than those in White females. Prescribing rates increased throughout the study period, with significantly greater rises observed in non-White females and males. The temporal trends were mostly homogeneous across deprivation quintiles. CONCLUSION: The observed fluctuations in frequency of recorded common mental illness diagnoses likely reflect service accessibility and patients' differential propensities to consult as well as changing levels of distress and psychopathology in the population. However, psychotropic medication prescribing increased throughout the observation period, possibly indicating a sustained decline in mental health among CYP, and also clinicians' responses to problems presented. The comparatively greater increases in frequencies of diagnosis recording and medication prescribing among ethnic minority groups warrants further investigation.",
       "abstractSource": "openalex",
-      "headline": "Recorded teen anxiety and depression dipped early in the pandemic, then prescribing kept rising",
+      "headline": "Recorded youth anxiety and depression dipped early in the pandemic while prescribing rose throughout",
       "plainSummary": "Primary-care records from Greater Manchester showed that diagnosed anxiety and depression fell in the first pandemic phase and later returned toward earlier levels. Prescribing rose throughout, with larger increases in some ethnic minority groups.",
       "bullets": [
         "The time-series analysis covered patients ages 6 to 24 over 41 months.",
@@ -98297,7 +98297,7 @@
       "summary": "Primary-care records from Greater Manchester showed that diagnosed anxiety and depression fell in the first pandemic phase and later returned toward earlier levels. Prescribing rose throughout, with larger increases in some ethnic minority groups.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "recorded-teen-anxiety-and-depression-dipped-early-in-the-pandemic-then-p"
+      "slug": "recorded-youth-anxiety-and-depression-dipped-early-in-the-pandemic-while"
     },
     {
       "id": "W4399586212",
@@ -98604,7 +98604,7 @@
       "citationSource": "openalex",
       "abstract": "BACKGROUND: Self-regulation in early childhood develops within a social context. Variations in such development can be attributed to inter-individual behavioral differences, which can be captured both as facets of temperament and across a normal:abnormal dimensional spectrum. With increasing emphasis on irritability as a robust early-life transdiagnostic indicator of broad psychopathological risk, linkage to neural mechanisms is imperative. Currently, there is inconsistency in the identification of neural circuits that underlie irritability in children, especially in social contexts. This study aimed to address this gap by utilizing a functional magnetic resonance imaging (fMRI) paradigm to investigate pediatric anger/frustration using social stimuli. METHODS: Seventy-three children (M = 6 years, SD = 0.565) were recruited from a larger longitudinal study on irritability development. Caregivers completed questionnaires assessing irritable temperament and clinical symptoms of irritability. Children participated in a frustration task during fMRI scanning that was designed to induce frustration through loss of a desired prize to an animated character. Data were analyzed using both general linear modeling (GLM) and independent components analysis (ICA) and examined from the temperament and clinical perspectives. RESULTS: ICA results uncovered an overarching network structure above and beyond what was revealed by traditional GLM analyses. Results showed that greater temperamental irritability was associated with significantly diminished spatial extent of activation and low-frequency power in a network comprised of the posterior superior temporal sulcus (pSTS) and the precuneus (p <.05, FDR-corrected). However, greater severity along the spectrum of clinical expression of irritability was associated with significantly increased extent and intensity of spatial activation as well as low- and high-frequency neural signal power in the right caudate (p <.05, FDR-corrected). CONCLUSIONS: Our findings point to specific neural circuitry underlying pediatric irritability in the context of frustration using social stimuli. Results suggest that a deliberate focus on the construction of network-based neurodevelopmental profiles and social interaction along the normal:abnormal irritability spectrum is warranted to further identify comprehensive transdiagnostic substrates of the irritability.",
       "abstractSource": "openalex",
-      "headline": "Irritability in young children mapped onto different brain networks by temperament and clinic ratings",
+      "headline": "Irritability in young children mapped onto different brain networks for temperament and clinical symptoms",
       "plainSummary": "Children completed a frustration task during fMRI. Higher temperamental irritability went with weaker engagement of a posterior temporal and precuneus network, while more severe clinical irritability went with stronger caudate responses.",
       "bullets": [
         "Children around 6 years old completed a frustration task during fMRI.",
@@ -98672,7 +98672,7 @@
       "summary": "Children completed a frustration task during fMRI. Higher temperamental irritability went with weaker engagement of a posterior temporal and precuneus network, while more severe clinical irritability went with stronger caudate responses.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "irritability-in-young-children-mapped-onto-different-brain-networks-by-t"
+      "slug": "irritability-in-young-children-mapped-onto-different-brain-networks-for"
     },
     {
       "id": "W4389788945",
@@ -105185,10 +105185,10 @@
       "abstract": "Empathizing, systemizing, and empathizing-systemizing difference can be linked to autistic traits in the general adult population and those with autism spectrum disorder (ASD), but these profiles and associations remain unclear in children with ASD, with and without intellectual disability (ASD + ID; ASD-noID). We recruited three groups including 160 boys with ASD (73 ASD + ID; 87 ASD-noID) and 99 typically developing (TD) boys (6-12 years). We measured empathizing, systemizing, and empathizing-systemizing difference using the parent-reported child Empathy and Systemizing Quotient (EQ-C/SQ-C). We measured autistic traits using the Social Responsiveness Scale (SRS). Among the three groups, children with ASD + ID and ASD-noID scored lower on the EQ-C and SQ-C than TD children (all p < 0.001). There was no difference in the EQ-C between children with ASD + ID and ASD-noID (16.59 ± 5.53 vs. 16.23 ± 5.85, p = 0.973), and the difference in the SQ-C attenuated to null when adjusting for intelligence between children with ASD-noID and TD children (18.89 ± 7.80 vs. 24.15 ± 6.73, p = 0.089). Children with ASD + ID scored higher on empathizing-systemizing difference than TD children but lower than children with ASD-noID (all p < 0.05). Negative associations between EQ-C and all autistic traits, null associations between SQ-C and all autistic traits, and positive associations between empathizing-systemizing difference and all autistic traits were found in all groups. We observed differences in empathizing, systemizing, and empathizing-systemizing difference and the consistency of their associations with autistic traits among the three groups. Our findings provide implication that behavioral interventions of ASD should consider the balance of empathizing and systemizing. LAY SUMMARY: We examined the profiles of empathizing, systemizing, and empathizing-systemizing difference in children with autism spectrum disorder, with and without intellectual disability (ASD + ID; ASD-noID), and typically developing (TD) children aged 6-12 years. We observed differences in these profiles and the consistency of their associations with autistic traits among the three groups. Empathizing and empathizing-systemizing difference, rather than systemizing, were associated with autistic traits within the three groups. Our findings provide implication that behavioral interventions of ASD should consider these imbalance profiles.",
       "abstractSource": "openalex",
       "headline": "Autistic boys scored lower on empathizing and systemizing than typically developing boys",
-      "plainSummary": "160 autistic boys and 99 typically developing boys were compared on parent-rated empathizing and systemizing. Autistic boys scored lower on both, and empathizing and the empathizing-systemizing difference, not systemizing alone, tracked autistic traits.",
+      "plainSummary": "160 autistic boys and 99 typically developing boys were compared on parent-rated empathizing and systemizing. Autistic boys scored lower on both, though the systemizing gap for those without intellectual disability disappeared after adjusting for intelligence, and empathizing and the empathizing-systemizing difference tracked autistic traits.",
       "bullets": [
         "The sample included 73 autistic boys with intellectual disability, 87 without, and 99 typically developing boys.",
-        "Both autistic groups scored lower than typically developing boys on empathizing and systemizing.",
+        "Both autistic groups scored lower than typically developing boys on empathizing and systemizing, though the systemizing gap for boys without intellectual disability disappeared after adjusting for intelligence.",
         "Empathizing did not differ between the two autistic groups.",
         "Empathizing and the empathizing-systemizing difference, but not systemizing, associated with autistic traits."
       ],
@@ -105248,7 +105248,7 @@
           "evidence": "an TD children (all p < 0.001). There was no"
         }
       },
-      "summary": "160 autistic boys and 99 typically developing boys were compared on parent-rated empathizing and systemizing. Autistic boys scored lower on both, and empathizing and the empathizing-systemizing difference, not systemizing alone, tracked autistic traits.",
+      "summary": "160 autistic boys and 99 typically developing boys were compared on parent-rated empathizing and systemizing. Autistic boys scored lower on both, though the systemizing gap for those without intellectual disability disappeared after adjusting for intelligence, and empathizing and the empathizing-systemizing difference tracked autistic traits.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "autistic-boys-scored-lower-on-empathizing-and-systemizing-than-typically"
@@ -107018,7 +107018,7 @@
       "citationSource": "openalex",
       "abstract": "OBJECTIVE: The objective of this analysis was to describe the effects of methylphenidate-mediated symptom improvement on functional impairments in adults with ADHD. METHODS: This is an exploratory study of self-reported functional impairment on the Weiss Functional Impairment Rating Scale (WFIRS-S) in 351 ADHD adults treated in a forced dose, double blind (DB), randomized, parallel clinical trial of a 16-hr methylphenidate stimulant (PRC-063) for 4 weeks followed by open-label (OL; N = 147) for 6 months. RESULTS: During the 4-week DB period, there was a statistically significant response to medication versus placebo in the WFIRS-S domain of \"work.\" Forty percent of DB subjects, assigned a random dose of medication, showed functional improvement as defined by the Minimal Clinical Important Differences (MCID) of the WFIRS. At the end of DB, one third of subjects had scores below symptomatic and functional impairment thresholds and two thirds by the end of OL. Although the OL period was uncontrolled, when all subjects had been dose optimized with sufficient time for functional impairment to manifest, all WFIRS functional domains showed clinically-relevant improvements from baseline to end of the 6-month OL (p <.0001). There was a fair-to-moderate correlation between change in symptoms and change in function, but ADHD symptoms were about twice as sensitive to change. The strongest predictor of improvement in function was greater improvement in ADHD symptoms. Younger age predicted greater functional impairment. CONCLUSION: This study of the relationship between change in symptoms and functional outcome illustrates that improvement in symptoms may be associated with an almost cotemporaneous improvement in function, that increases over time. Identification of subjects who are symptom responders with residual functional impairment suggests the need for additional intervention to target residual functional difficulty. Further research needs to replicate this methodology using an individually dose optimized design to demonstrate full potential for change and to confirm the domains of functioning in adults with ADHD that are most responsive to stimulant treatment. CLINICAL TRIAL REGISTRATION: https://clinicaltrials.gov/study/NCT02139124.",
       "abstractSource": "openalex",
-      "headline": "Stimulant-related ADHD symptom gains lined up with later functional improvement",
+      "headline": "Stimulant-related ADHD symptom gains lined up with functional improvement",
       "plainSummary": "In a methylphenidate trial, work functioning improved versus placebo during the 4-week double-blind phase. Over 6 months of open-label treatment, all functional domains improved, and symptom change was the strongest predictor of functional change.",
       "bullets": [
         "351 adults entered the double-blind phase, and 147 continued in open-label treatment.",
@@ -107035,7 +107035,7 @@
       "quickPoints": [
         "Adults received methylphenidate in a clinical trial",
         "Job functioning beat placebo early on",
-        "Symptom gains predicted later functional gains"
+        "Symptom gains predicted functional gains"
       ],
       "openAccess": {
         "isOa": true,
@@ -107089,7 +107089,7 @@
       "summary": "In a methylphenidate trial, work functioning improved versus placebo during the 4-week double-blind phase. Over 6 months of open-label treatment, all functional domains improved, and symptom change was the strongest predictor of functional change.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "stimulant-related-adhd-symptom-gains-lined-up-with-later-functional-impr"
+      "slug": "stimulant-related-adhd-symptom-gains-lined-up-with-functional-improvemen"
     },
     {
       "id": "W7158260918",
@@ -111365,10 +111365,10 @@
       "citationSource": "openalex",
       "abstract": "Bulimia nervosa (BN) ranks second among eating disorders in both prevalence and disease burden, but its neurobiology is poorly understood. Progress has been limited by neuroimaging studies with inconsistent findings across small samples. To identify reliable structural brain correlates of BN diagnosis and severity across multiple cohorts worldwide. This case-control study used 3-dimensional T1-weighted magnetic resonance imaging (MRI) and clinical data. Prospective meta-analyses assessed group differences in cortical thickness (CT), surface area (SA), and subcortical volumes (SV) and associations with symptom severity. Data were analyzed between February 1, 2022, and October 1, 2025. Thirteen international sites (17 cohorts) participating in the Enhancing Neuroimaging Genetics through Meta-Analysis (ENIGMA) Eating Disorders Working Group were included, yielding a total of 369 participants with BN and 417 healthy control individuals. Regional CT, SA, and SV extracted from T1-weighted MRI scans (uniformly preprocessed using ENIGMA-standardized pipelines and quality control procedures); binge eating severity; and compensatory behavior severity. Participants were all female with a mean (range) age of 23.6 (12.0-53.6) years. Relative to control individuals, the BN group had lower nucleus accumbens volume (Cohen d, −0.20; 95% CI, −0.34 to −0.06) and lower cortical SA of the superior temporal (d, −0.26; 95% CI, −0.41 to −0.12) and transverse temporal cortices (d, −0.24; 95% CI, −0.38 to −0.10). We did not observe significant group differences in CT. Most differences remained significant when controlling for cohort-level variation in body mass index, illness duration, depressive symptoms, psychotropic medication use, and purging as a compensatory behavior. Binge-eating frequency was associated with lower SA of the superior temporal cortex, insula, pars orbitalis, and medial orbitofrontal, rostral middle frontal, and isthmus and posterior cingulate gyri (r value range, −0.20 to −0.14) but not CT or SV. No anatomical characteristics were associated with total compensatory behaviors. This case-control study found that localized brain structural alterations, mostly in SA, were associated with BN and BN symptoms. These findings provide evidence implicating reward, cognitive control, interoceptive, and social cognition circuits in the pathophysiology of BN, advancing neurobiological models of a disorder with a poorly characterized brain basis.",
       "abstractSource": "crossref",
-      "headline": "Bulimia nervosa was linked to smaller nucleus accumbens volume and thinner temporal surface area",
-      "plainSummary": "A coordinated analysis of 369 people with bulimia and 417 controls found lower nucleus accumbens volume and lower surface area in superior and transverse temporal cortex. Cortical thickness did not differ, and binge frequency tracked several surface-area reductions.",
+      "headline": "Bulimia nervosa was linked to smaller nucleus accumbens volume and temporal surface area",
+      "plainSummary": "A coordinated analysis of 369 females with bulimia and 417 female controls found lower nucleus accumbens volume and lower surface area in superior and transverse temporal cortex. Cortical thickness did not differ, and binge frequency tracked several surface-area reductions.",
       "bullets": [
-        "Thirteen sites contributed 369 participants with bulimia and 417 healthy controls.",
+        "Thirteen sites contributed 369 female participants with bulimia and 417 healthy female controls.",
         "The bulimia group had lower nucleus accumbens volume.",
         "Surface area was lower in superior temporal and transverse temporal cortices.",
         "No significant group differences were observed in cortical thickness."
@@ -111380,7 +111380,7 @@
       ],
       "quickSummary": "Bulimia was tied to a smaller reward-related brain region and reduced temporal surface area.",
       "quickPoints": [
-        "369 people with bulimia were compared with controls",
+        "369 females with bulimia were compared with female controls",
         "Nucleus accumbens volume was lower",
         "Temporal surface area was also lower"
       ],
@@ -111429,10 +111429,10 @@
           "evidence": "meta-analyses"
         }
       },
-      "summary": "A coordinated analysis of 369 people with bulimia and 417 controls found lower nucleus accumbens volume and lower surface area in superior and transverse temporal cortex. Cortical thickness did not differ, and binge frequency tracked several surface-area reductions.",
+      "summary": "A coordinated analysis of 369 females with bulimia and 417 female controls found lower nucleus accumbens volume and lower surface area in superior and transverse temporal cortex. Cortical thickness did not differ, and binge frequency tracked several surface-area reductions.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "bulimia-nervosa-was-linked-to-smaller-nucleus-accumbens-volume-and-thinn"
+      "slug": "bulimia-nervosa-was-linked-to-smaller-nucleus-accumbens-volume-and-tempo"
     },
     {
       "id": "W7212017691",
@@ -113599,7 +113599,7 @@
       ],
       "quickSummary": "Early depression and early psychosis had different immune and brain-volume patterns.",
       "quickPoints": [
-        "678 people with early illness or risk were studied",
+        "678 patients, at-risk youths, and healthy controls were studied",
         "Depression and psychosis had distinct signatures",
         "Childhood trauma forecast both signatures"
       ],
@@ -116047,7 +116047,7 @@
       "citationSource": "openalex",
       "abstract": "This survey study investigates the implementation strategies researchers used to support brief suicide prevention interventions in their efficacy and effectiveness studies and compares the results with implementation strategies reported in their study publications.",
       "abstractSource": "openalex",
-      "headline": "Suicide-prevention trials used implementation strategies that publications often left out",
+      "headline": "Survey compares implementation strategies used in brief suicide-prevention trials with published reports",
       "plainSummary": "This survey study compares the implementation strategies researchers used in brief suicide-prevention trials with the strategies reported in the resulting papers. The abstract does not give sample size or numerical results.",
       "bullets": [
         "The study is described as a survey of researchers.",
@@ -116114,7 +116114,7 @@
       "summary": "This survey study compares the implementation strategies researchers used in brief suicide-prevention trials with the strategies reported in the resulting papers. The abstract does not give sample size or numerical results.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "suicide-prevention-trials-used-implementation-strategies-that-publicatio"
+      "slug": "survey-compares-implementation-strategies-used-in-brief-suicide-preventi"
     },
     {
       "id": "W4282913277",
@@ -120214,7 +120214,7 @@
         "574 patients with sessions between 2021 and 2025 were included.",
         "On the PHQ-9, sudden gains occurred in 11.5% and sudden losses in 7.7% of patients.",
         "On the GAD-7, sudden gains occurred in 10.6% and sudden losses in 6.4%.",
-        "Intraindividual variability significantly enhanced prediction of any sudden event."
+        "Intraindividual variability significantly enhanced prediction of any sudden event, though the authors note it is confounded with how sudden events are detected."
       ],
       "tags": [
         "therapy",
@@ -120222,11 +120222,11 @@
         "anxiety",
         "methods"
       ],
-      "quickSummary": "Sudden jumps in therapy symptoms were uncommon, and week-to-week variability was the best predictor.",
+      "quickSummary": "Sudden jumps in therapy symptoms were uncommon; week-to-week variability best predicted them, though that may be a detection artifact.",
       "quickPoints": [
         "574 outpatients had weekly symptom scores",
         "Sudden gains and losses were uncommon",
-        "Symptom variability best predicted those events"
+        "Symptom variability predicted them, though confounded with detection"
       ],
       "openAccess": {
         "isOa": true,
@@ -123764,7 +123764,7 @@
       "citationSource": "openalex",
       "abstract": "OBJECTIVE: Group cognitive behaviour therapy (CBT) for social anxiety disorder (SAD) is effective, but little data exist on generic relational components of the therapeutic process, such as group cohesion and therapy alliance, and central CBT-specific components such as homework engagement, beliefs, and perceived consequences. The aim of this study was to investigate the relationships between homework, group cohesion, and working alliance during group CBT for social anxiety disorder. METHOD: Participants (N = 105) with SAD engaged in 12 sessions of group CBT. Measures of homework, working alliance, and group cohesion were completed at multiple points throughout treatment. Random-intercept cross-lagged panel models were used to evaluate the prospective relationships between measures. RESULTS: Prospective relationships between the homework outcomes did not vary throughout the treatment period, with the only significant relationships seen between the random intercepts (\"trait\" levels). Homework beliefs were a significant negative predictor of future group cohesion, but only in mid- to late-treatment. Homework consequences and working alliance were significantly and positively predictive of each other throughout therapy. CONCLUSION: Early homework engagement is associated with higher engagement throughout therapy. Working alliance and homework engagement are important to bolster early in group CBT.Trial registration: Australian New Zealand Clinical Trials Registry identifier: ACTRN12616000579493..",
       "abstractSource": "openalex",
-      "headline": "Working alliance and homework follow-through predicted each other during group CBT",
+      "headline": "Working alliance and perceived homework consequences predicted each other during group CBT",
       "plainSummary": "105 people with social anxiety completed 12 sessions of group CBT. Homework consequences and working alliance predicted each other throughout treatment, while early homework engagement tracked later engagement.",
       "bullets": [
         "105 participants with social anxiety disorder completed 12 group CBT sessions.",
@@ -123777,7 +123777,7 @@
         "anxiety",
         "relationships"
       ],
-      "quickSummary": "In group CBT for social anxiety, alliance and homework follow-through reinforced each other over time.",
+      "quickSummary": "In group CBT for social anxiety, working alliance and perceived homework consequences reinforced each other over time.",
       "quickPoints": [
         "105 people completed 12 group CBT sessions",
         "Alliance and homework outcomes predicted each other",
@@ -123835,7 +123835,7 @@
       "summary": "105 people with social anxiety completed 12 sessions of group CBT. Homework consequences and working alliance predicted each other throughout treatment, while early homework engagement tracked later engagement.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "working-alliance-and-homework-follow-through-predicted-each-other-during"
+      "slug": "working-alliance-and-perceived-homework-consequences-predicted-each-othe"
     },
     {
       "id": "W4389668739",

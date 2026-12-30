@@ -14,7 +14,7 @@ Self-esteem after a first psychotic episode moved with symptoms, stigma, medicat
 
 - Patients were studied after symptom remission
 - Lower self-esteem tracked more symptoms and stigma
-- Falling symptoms and stigma predicted later gains
+- Falling symptoms and stigma tracked self-esteem gains
 
 ## Findings
 
@@ -22,7 +22,7 @@ In remitted first-episode patients, lower self-esteem went with more symptoms, s
 
 - Cross-sectional analyses included 299 patients, and longitudinal analyses included 238.
 - Lower self-esteem was related to higher symptoms, stigma, trauma, bullying, and side effects.
-- A decrease in psychotic symptoms, stigma, and negative medication reactions predicted later self-esteem gains.
+- A decrease in psychotic symptoms, stigma, and negative medication reactions predicted an increase in self-esteem over 6 months.
 - An increase in social support also predicted an increase in self-esteem.
 
 ## Study details

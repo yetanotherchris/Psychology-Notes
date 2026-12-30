@@ -20,7 +20,7 @@ Treating early sentence guesses as noisy inference reproduced several classic br
 
 The model treats an early heuristic interpretation as probabilistic selection through a noisy channel. It simulated N400-only, P600-only, and combined effects from eight experiments, including the semantic P600.
 
-- The model adds a heuristic interpretation stage to existing psycholinguistic accounts.
+- The model builds on existing psycholinguistic accounts that posit a heuristic interpretation stage.
 - That stage is formulated as probabilistic selection via a noisy channel.
 - The model simulated ERP patterns from eight psycholinguistic experiments.
 - It covered N400-only, P600-only, and biphasic effects.

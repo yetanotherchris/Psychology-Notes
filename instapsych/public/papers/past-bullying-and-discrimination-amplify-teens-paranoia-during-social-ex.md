@@ -1,4 +1,4 @@
-# Past bullying and discrimination amplify teens' paranoia during social exclusion via negative beliefs
+# Past bullying and discrimination amplify teens' paranoia during social exclusion
 
 - **Date:** 24 Apr 2026
 - **Journal:** Clinical Psychological Science

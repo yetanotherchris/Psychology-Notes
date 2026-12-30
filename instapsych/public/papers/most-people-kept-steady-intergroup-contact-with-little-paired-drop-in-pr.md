@@ -14,7 +14,7 @@ Long-term data showed steady contact levels, not a common pattern of more contac
 
 - Four samples tracked contact over years
 - Contact levels stayed relatively stable
-- No class showed rising contact and warmer views
+- No class shifted from negative to positive views
 
 ## Findings
 
