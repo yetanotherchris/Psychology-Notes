@@ -14,7 +14,7 @@ A 4-minute eye-tracking test in Qatar reliably distinguished autistic children f
 
 - Tested 236 children aged 1–16 in Qatar
 - High diagnostic accuracy (AUC 0.878) and reliability
-- Outperformed the 10-minute test in accuracy and validity
+- Outperformed the 10-minute test in accuracy and feasibility
 
 ## Findings
 

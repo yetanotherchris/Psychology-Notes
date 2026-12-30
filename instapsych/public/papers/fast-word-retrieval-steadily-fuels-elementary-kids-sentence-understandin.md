@@ -18,7 +18,7 @@ From Grades 1 to 4, fast word retrieval steadily helped sentence understanding, 
 
 ## Findings
 
-Following 1,120 German elementary students from Grade 1 to Grade 4 revealed an asymmetric two-way link in spoken language comprehension. Efficiently retrieving word meanings consistently supported later sentence comprehension across the primary years, whereas sentence comprehension only predicted faster later word retrieval from Grade 1 onward.
+Following 1,120 German elementary students from Grade 1 to Grade 4 revealed an asymmetric two-way link in spoken language comprehension. Efficiently retrieving word meanings consistently supported later sentence comprehension across the primary years, whereas in the reverse direction, only Grade 1 sentence comprehension predicted later word retrieval.
 
 - Tracked 1,120 German elementary students (average age 6.8 at start, including 254 second-language learners) across five time points from Grades 1 to 4.
 - Measured spoken word-meaning retrieval with a semantic categorization task and sentence comprehension with a sentence verification task.

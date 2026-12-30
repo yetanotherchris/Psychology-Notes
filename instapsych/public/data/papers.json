@@ -27121,7 +27121,7 @@
         "bias",
         "culture"
       ],
-      "quickSummary": "Foreign news outlets report heavily on earthquakes and volcanoes but pay far less attention to floods and droughts, especially when countries have weaker social ties.",
+      "quickSummary": "Foreign news outlets report heavily on earthquakes and volcanoes but pay far less attention to floods and droughts, while closer social ties amplify coverage of high-fatality disasters.",
       "quickPoints": [
         "135 million news articles from 123 countries analyzed",
         "Earthquakes draw bigger spikes than floods or droughts",
@@ -30097,7 +30097,7 @@
       "citationSource": "openalex",
       "abstract": "Socioeconomic status (SES) impacts health and life-course outcomes. This genome-wide association study (GWAS) of sociologically informed occupational status measures (ISEI, SIOPS, CAMSIS) using the UK Biobank (N = 273,157) identified 106 independent single-nucleotide polymorphisms of which 8 are novel to the study of SES. Genetic correlations with educational attainment (rg = 0.96-0.97) and income (rg = 0.81-0.91) point to a common genetic factor for SES. We observed a 54-57% reduction in within-family predictions compared with population-based predictions, attributed to indirect parental effects (22-27% attenuation) and assortative mating (21-27%) following our calculations. Using polygenic scores from population predictions of 5-10% (incremental R2 = 0.023-0.097 across different approaches and occupational status measures), we showed that (1) cognitive and non-cognitive traits, including scholastic and occupational motivation and aspiration, link polygenic scores to occupational status and (2) 62% of the intergenerational transmission of occupational status cannot be ascribed to genetic inheritance of common variants but other factors such as family environments. Finally, links between genetics, occupation, career trajectory and health are interrelated with parental occupational status.",
       "abstractSource": "openalex",
-      "headline": "Most intergenerational transmission of job status stems from family environment, not common genes",
+      "headline": "Most intergenerational transmission of job status stems from factors beyond common genes, such as family environment",
       "plainSummary": "A genome-wide study of 273,157 UK Biobank participants found 106 genetic variants tied to occupational status that strongly overlap with genetic factors for education and income. Yet polygenic predictions dropped by more than half within families, and 62% of how job status passes from parents to children could not be attributed to inherited common variants, pointing heavily to family environments and assortative mating.",
       "bullets": [
         "Analyzed 273,157 UK Biobank participants across three occupational status measures, identifying 106 independent variants including 8 novel ones",
@@ -30112,7 +30112,7 @@
         "motivation",
         "health"
       ],
-      "quickSummary": "Genes linked to education and income also relate to job status, but family environment accounts for most of what passes between generations.",
+      "quickSummary": "Genes linked to education and income also relate to job status, but other factors such as family environments account for most of what passes between generations.",
       "quickPoints": [
         "273,157 UK Biobank participants analyzed",
         "Within-family genetic prediction drops over 50%",
@@ -30166,7 +30166,7 @@
       "summary": "A genome-wide study of 273,157 UK Biobank participants found 106 genetic variants tied to occupational status that strongly overlap with genetic factors for education and income. Yet polygenic predictions dropped by more than half within families, and 62% of how job status passes from parents to children could not be attributed to inherited common variants, pointing heavily to family environments and assortative mating.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "most-intergenerational-transmission-of-job-status-stems-from-family-envi"
+      "slug": "most-intergenerational-transmission-of-job-status-stems-from-factors-bey"
     },
     {
       "id": "W4405509513",
@@ -48751,7 +48751,7 @@
         "development",
         "neuroscience"
       ],
-      "quickSummary": "A systematic review found 15 cases where socioeconomic background altered how brain activity related to children's cognitive performance.",
+      "quickSummary": "A systematic review found 15 cases where socioeconomic background altered how brain structure and function linked to children's cognitive performance.",
       "quickPoints": [
         "Systematic review of brain-cognition links",
         "15 cases of socioeconomic moderation",
@@ -51571,7 +51571,7 @@
       "citationSource": "openalex",
       "abstract": "The standardized mean difference (SMD) is a workhorse effect-size index across psychology, education, and the behavioral sciences, but its denominator embeds estimand-level commitments-about reliability, sample heterogeneity, and the reference scale on which the effect is interpreted-that are rarely made explicit. We treat the choice of SMD denominator as an estimand-level choice (Lundberg et al., 2021) and develop the latent true-score and target-population-anchored geometric SMD (LTG-SMD): an SMD in which the denominator is the geometric mean of group-specific true-score standard deviations in an explicitly chosen target reference population. An algebraic decomposition relates LTG-SMD to Hedges's g through two transparent factors-a reliability factor and a study-to-target factor-that show exactly when conventional SMDs converge with LTG-SMD and when they diverge. We develop plug-in estimation with both analytic delta-method confidence intervals and bias-corrected nonparametric bootstrap intervals, evaluate finite-sample properties across 1,152 simulation conditions, and illustrate the framework in three empirical settings spanning a high-reliability educational trial with a holdout reference, a moderate-reliability brief personality scale with an external reference, and a 23-site Many Labs 2 replication using a cross-site reference. The framework has direct implications for meta-analysis and multisite research: Anchoring effects to a common target reference separates one important source of denominator-driven heterogeneity from substantive heterogeneity, though it does not address all sources of measurement or design heterogeneity. LTG-SMD is offered as a complementary estimand, not a universal replacement for conventional SMDs.",
       "abstractSource": "openalex",
-      "headline": "Anchoring effect sizes to a target population separates real variation from measurement noise",
+      "headline": "Anchoring effect sizes to a target population helps separate substantive variation from denominator-driven heterogeneity",
       "plainSummary": "Standardized mean differences silently bake in assumptions about measurement reliability and sample spread through their denominator. To make those choices explicit, this methodological work introduces LTG-SMD, a complementary effect-size index anchored to true-score variation in a chosen target population, and evaluates it across 1,152 simulations and three empirical datasets.",
       "bullets": [
         "Conventional standardized mean differences depend on denominator choices that embed assumptions about reliability, sample heterogeneity, and reference scales.",
@@ -51638,7 +51638,7 @@
       "summary": "Standardized mean differences silently bake in assumptions about measurement reliability and sample spread through their denominator. To make those choices explicit, this methodological work introduces LTG-SMD, a complementary effect-size index anchored to true-score variation in a chosen target population, and evaluates it across 1,152 simulations and three empirical datasets.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "anchoring-effect-sizes-to-a-target-population-separates-real-variation-f"
+      "slug": "anchoring-effect-sizes-to-a-target-population-helps-separate-substantive"
     },
     {
       "id": "W7160535494",
@@ -54932,7 +54932,7 @@
       "citationSource": "openalex",
       "abstract": "Efficient retrieval requires locating the appropriate information in memory, yet how this internal search is directed remains largely unknown. We hypothesized that non-spatial memory search recruits the same attentional-orienting mechanisms used to explore the external physical space, but deployed internally. If this is the case, we reasoned, then we might observe a spontaneous orienting of gaze toward distinct portions of the visual space, when people retrieve different concepts from memory. Across three eye-tracking experiments performed in complete darkness, participants repeatedly recalled words while looking at an empty environment. Despite the absence of visual targets, and even when the memorized words had been learned exclusively through audition, participants spontaneously directed their gaze toward different portions of visual space when retrieving concepts belonging to two different word lists. This spatial partitioning i) allowed decoding of the attended set simply from gaze coordinates, ii) emerged at the moment when retrieval switched between the two groupings, and iii) reflected both episodic and semantic organization, with the former exerting the stronger influence. Moreover, individuals showing stronger partitioning retrieved more words overall, and retrieval errors (such as intruders from the opposite list) were accompanied by gaze shifts toward the region associated with the competing set. These findings suggest that internal memory search might recruit a spatial orienting mechanism analogous to that used during external visual search, potentially revealing eye movements as an overt behavioral signature of attentional movements through internal memory spaces.",
       "abstractSource": "openalex",
-      "headline": "People unconsciously move their eyes to different dark regions when searching separate word lists in memory",
+      "headline": "People spontaneously move their eyes to different dark regions when searching separate word lists in memory",
       "plainSummary": "Even in total darkness after hearing words spoken aloud, people spontaneously aimed their gaze toward distinct parts of empty space when recalling items from two different memorized lists. Across three eye-tracking experiments, stronger spatial gaze separation went along with remembering more words, and list-intrusion errors coincided with gaze shifts toward the competing list's region.",
       "bullets": [
         "Three eye-tracking experiments tested participants recalling memorized words in complete darkness with no visual targets, including words learned purely by ear.",
@@ -54947,7 +54947,7 @@
       ],
       "quickSummary": "In three dark-room eye-tracking experiments, people spontaneously looked at different empty regions when recalling different word lists.",
       "quickPoints": [
-        "Tested in darkness with spoken words",
+        "Tested in darkness with no visual targets",
         "Gaze location decoded the recalled list",
         "Stronger gaze splitting linked to higher recall"
       ],
@@ -54999,7 +54999,7 @@
       "summary": "Even in total darkness after hearing words spoken aloud, people spontaneously aimed their gaze toward distinct parts of empty space when recalling items from two different memorized lists. Across three eye-tracking experiments, stronger spatial gaze separation went along with remembering more words, and list-intrusion errors coincided with gaze shifts toward the competing list's region.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "people-unconsciously-move-their-eyes-to-different-dark-regions-when-sear"
+      "slug": "people-spontaneously-move-their-eyes-to-different-dark-regions-when-sear"
     },
     {
       "id": "W4411210113",
@@ -65945,7 +65945,7 @@
       "abstract": "Developmental theories propose that physiological synchrony is a key process through which co‐regulatory experiences support children's emerging capacity for independent emotion regulation. Caregivers’ emotion regulation abilities are also theorized to influence their capacity to engage in synchronous interactions, thereby shaping co‐regulatory experiences. Despite these propositions, few studies have empirically examined these developmental processes. The current study examined associations between parent–child respiratory sinus arrhythmia (RSA) synchrony during dyadic problem solving and children's physiological (i.e, RSA reactivity) and behavioral regulation during a subsequent independent challenge. The study also examined whether parents’ emotion regulation difficulties predicted RSA synchrony and whether synchrony statistically accounted for associations between parents’ emotion regulation difficulties and children's regulatory outcomes. Participants included 57 preschoolers (M _age = 4.26 years; 49% male) and their parents (50 mothers, 7 fathers). Families were predominantly White (68%), with 62% reporting a master's degree or higher. Greater parent‐driven RSA synchrony during dyadic interactions was associated with reduced reliance on distraction and help‐seeking strategies during the independent problem‐solving task but was not associated with children's physiological regulation. Parents reporting greater difficulties maintaining goal‐directed behavior and less emotional awareness exhibited lower levels of parent‐driven synchrony, and synchrony emerged as an indirect pathway linking these parent characteristics to children's behavioral regulation. Findings provide preliminary support for physiological synchrony as a developmental mechanism linking parent emotion regulation to children's independent emotion regulation during early childhood.",
       "abstractSource": "crossref",
       "headline": "Parent-child heart-rate alignment during joint tasks links to preschoolers' independent coping",
-      "plainSummary": "When parents and preschoolers synced physiologically during a shared puzzle, children later relied less on distraction and asking for help when tackling a tough task alone, though their own physiological regulation did not change. Parents who struggled with goal focus or emotional awareness showed weaker alignment with their children, indirectly tying parent regulation to child coping.",
+      "plainSummary": "When parents and preschoolers synced physiologically during joint problem solving, children later relied less on distraction and asking for help when tackling a tough task alone, though synchrony was not linked to children's own physiological regulation. Parents who struggled with goal focus or emotional awareness showed weaker alignment with their children, indirectly tying parent regulation to child coping.",
       "bullets": [
         "57 preschoolers (average age 4.3) and their parents (50 mothers, 7 fathers) completed a joint problem-solving task followed by an independent child challenge.",
         "Stronger parent-driven heart-rate variability (RSA) synchrony predicted less child reliance on distraction and help-seeking when working alone.",
@@ -65957,7 +65957,7 @@
         "emotion",
         "relationships"
       ],
-      "quickSummary": "Closer parent-child physiological sync during joint play predicted more independent coping in preschoolers, though not their physical stress response.",
+      "quickSummary": "Closer parent-child physiological sync during joint problem solving predicted more independent coping in preschoolers, though not their physical stress response.",
       "quickPoints": [
         "57 preschoolers and parents solved tasks together",
         "Parent-led sync tied to less help-seeking later",
@@ -66008,7 +66008,7 @@
           "evidence": ""
         }
       },
-      "summary": "When parents and preschoolers synced physiologically during a shared puzzle, children later relied less on distraction and asking for help when tackling a tough task alone, though their own physiological regulation did not change. Parents who struggled with goal focus or emotional awareness showed weaker alignment with their children, indirectly tying parent regulation to child coping.",
+      "summary": "When parents and preschoolers synced physiologically during joint problem solving, children later relied less on distraction and asking for help when tackling a tough task alone, though synchrony was not linked to children's own physiological regulation. Parents who struggled with goal focus or emotional awareness showed weaker alignment with their children, indirectly tying parent regulation to child coping.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "parent-child-heart-rate-alignment-during-joint-tasks-links-to-preschoole"
@@ -73841,7 +73841,7 @@
       "citationSource": "openalex",
       "abstract": "This study leverages a randomized clinical trial to test whether intervention-related changes in cognitive and socioemotional parenting behaviors during mother-child reminiscing support children's self-regulation (emotion regulation [ER] and executive function [EF]) in middle childhood among families with and without maltreatment exposure. At baseline (T1), 248 children (36-86 months; 50.4% male; 39.7% Black, 25.9% White, 34.5% Latinx/other) and their mothers were enrolled. Half of maltreated families were randomized to Reminiscing and Emotion Training (RET) to enhance maternal reminiscing. Dyads were assessed postintervention and longitudinally 5 years later. RET had a significant indirect effect on child ER at the 5-year follow-up through postintervention maternal elaboration (ß = 0.10, SE = 0.04, p =.008). Findings highlight the importance of maternal reminiscing for child self-regulation.",
       "abstractSource": "openalex",
-      "headline": "Coaching mothers to reminisce richly improved children's emotion regulation five years later",
+      "headline": "Coaching mothers in maltreatment-exposed families to reminisce richly improved children's emotion regulation five years later",
       "plainSummary": "In a randomized trial of 248 families with and without child maltreatment exposure, teaching mothers in maltreated families to reminisce in more detailed, emotionally supportive ways boosted how elaboratively they talked with their kids. That post-intervention boost in maternal elaboration indirectly predicted stronger child emotion regulation five years later in middle childhood.",
       "bullets": [
         "Randomized clinical trial enrolled 248 children (36–86 months at baseline) and their mothers, including families with and without maltreatment exposure.",
@@ -73855,9 +73855,9 @@
         "relationships",
         "therapy"
       ],
-      "quickSummary": "A randomized trial found that training mothers in richer reminiscing indirectly improved children's emotion regulation five years later.",
+      "quickSummary": "In a trial involving families with child maltreatment exposure, training mothers in richer reminiscing indirectly improved children's emotion regulation five years later.",
       "quickPoints": [
-        "248 families followed over five years",
+        "248 families with and without maltreatment followed 5 years",
         "Reminiscing training boosted maternal elaboration after treatment",
         "Higher elaboration predicted better child emotion regulation"
       ],
@@ -73909,7 +73909,7 @@
       "summary": "In a randomized trial of 248 families with and without child maltreatment exposure, teaching mothers in maltreated families to reminisce in more detailed, emotionally supportive ways boosted how elaboratively they talked with their kids. That post-intervention boost in maternal elaboration indirectly predicted stronger child emotion regulation five years later in middle childhood.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "coaching-mothers-to-reminisce-richly-improved-children-s-emotion-regulat"
+      "slug": "coaching-mothers-in-maltreatment-exposed-families-to-reminisce-richly-im"
     },
     {
       "id": "W7196988492",
@@ -74568,7 +74568,7 @@
       "abstract": "This study examined the co-development of efficiency in word- and sentence-level semantic processing during spoken language comprehension throughout elementary school. A longitudinal study with five time points between Grades 1-4 included 1,120 German elementary school children (MageT1 = 6.82, 513 girls, 254 L2 children). Word meaning retrieval efficiency was measured with a semantic categorization task, sentence comprehension efficiency was measured with a sentence verification task. An extended cross-lagged panel model revealed consistent but delayed word-to-sentence-effects, whereas only Grade 1 sentence comprehension predicted later retrieval of word meanings. These findings suggest a reciprocal, but asymmetric developmental relation, as efficient retrieval of word meanings increasingly supports efficient sentence comprehension, while only earlier efficient sentence comprehension facilitates subsequent retrieval of word meanings during elementary school.",
       "abstractSource": "openalex",
       "headline": "Fast word retrieval steadily fuels elementary kids' sentence understanding, while early sentence skill boosts word retrieval",
-      "plainSummary": "Following 1,120 German elementary students from Grade 1 to Grade 4 revealed an asymmetric two-way link in spoken language comprehension. Efficiently retrieving word meanings consistently supported later sentence comprehension across the primary years, whereas sentence comprehension only predicted faster later word retrieval from Grade 1 onward.",
+      "plainSummary": "Following 1,120 German elementary students from Grade 1 to Grade 4 revealed an asymmetric two-way link in spoken language comprehension. Efficiently retrieving word meanings consistently supported later sentence comprehension across the primary years, whereas in the reverse direction, only Grade 1 sentence comprehension predicted later word retrieval.",
       "bullets": [
         "Tracked 1,120 German elementary students (average age 6.8 at start, including 254 second-language learners) across five time points from Grades 1 to 4.",
         "Measured spoken word-meaning retrieval with a semantic categorization task and sentence comprehension with a sentence verification task.",
@@ -74632,7 +74632,7 @@
           "evidence": ""
         }
       },
-      "summary": "Following 1,120 German elementary students from Grade 1 to Grade 4 revealed an asymmetric two-way link in spoken language comprehension. Efficiently retrieving word meanings consistently supported later sentence comprehension across the primary years, whereas sentence comprehension only predicted faster later word retrieval from Grade 1 onward.",
+      "summary": "Following 1,120 German elementary students from Grade 1 to Grade 4 revealed an asymmetric two-way link in spoken language comprehension. Efficiently retrieving word meanings consistently supported later sentence comprehension across the primary years, whereas in the reverse direction, only Grade 1 sentence comprehension predicted later word retrieval.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "fast-word-retrieval-steadily-fuels-elementary-kids-sentence-understandin"
@@ -91249,12 +91249,12 @@
       "abstract": "Evening off-job activities play a crucial role in recovery from work. Although previous research has provided valuable insights into the role of recovery activities, little is known about the complex interplay of multiple characteristics of recovery activities and how this relates to well-being and work outcomes. Building on a dimensional approach to differentiate key characteristics of recovery activities (physical, social, creative, mental, spiritual, virtual, and outdoor), we adopt a person-centered perspective to identify distinct recovery activity profiles that capture the various ways these characteristics co-occur in daily life. We further investigate the extent to which these profiles shape recovery experiences, well-being, and work outcomes. Using data from two 10-day daily diary studies, Study 1 (N = 345, 1,907 observations) identified daily profiles and demonstrated their associations with recovery experiences, emotional exhaustion, and next-morning vigor. In Study 2 (N = 321, 1,780 observations), we assessed to what extent these profiles replicated in an independent sample and extended the investigation by including work-related antecedents and next-day work outcomes. Results indicated that daily recovery activities cluster together into identifiable profiles that largely replicated across samples. The identified profiles exhibited unique relationships with recovery experiences, well-being, and work outcomes. Our findings add to the recovery literature by illustrating the merits of considering profiles of recovery activities and their characteristics rather than studying recovery activities in isolation.",
       "abstractSource": "openalex",
       "headline": "Evening off-work activities cluster into recurring profiles that uniquely shape recovery and next-day energy",
-      "plainSummary": "Across two 10-day daily diary studies totaling 666 workers and 3,687 daily observations, seven kinds of off-job evening activities—including exercise, socializing, creative hobbies, mental and outdoor pursuits, plus virtual or spiritual time—clustered into distinct patterns that largely replicated across samples. These combined activity profiles showed unique links to prior work demands, recovery experiences, emotional exhaustion, and next-day vigor and work outcomes.",
+      "plainSummary": "Across two 10-day daily diary studies totaling 666 workers and 3,687 daily observations, seven kinds of off-job evening activities—including exercise, socializing, creative hobbies, mental and outdoor pursuits, plus virtual or spiritual time—clustered into distinct patterns that largely replicated across samples. While Study 2 also examined work-related antecedents, the identified activity profiles showed unique links to recovery experiences, well-being (emotional exhaustion and next-morning vigor), and work outcomes.",
       "bullets": [
         "Study 1 (N = 345, 1,907 observations) and Study 2 (N = 321, 1,780 observations) tracked evening activities over 10-day daily diaries.",
         "Activities were characterized across seven dimensions: physical, social, creative, mental, spiritual, virtual, and outdoor.",
         "Person-centered modeling uncovered daily evening recovery profiles that largely replicated in the second independent sample.",
-        "Distinct profiles were uniquely associated with work antecedents, recovery experiences, emotional exhaustion, next-morning vigor, and next-day work outcomes."
+        "Study 2 also examined work-related antecedents, and distinct profiles showed unique relationships with recovery experiences, well-being (emotional exhaustion and next-morning vigor), and work outcomes."
       ],
       "tags": [
         "wellbeing",
@@ -91313,7 +91313,7 @@
           "evidence": ""
         }
       },
-      "summary": "Across two 10-day daily diary studies totaling 666 workers and 3,687 daily observations, seven kinds of off-job evening activities—including exercise, socializing, creative hobbies, mental and outdoor pursuits, plus virtual or spiritual time—clustered into distinct patterns that largely replicated across samples. These combined activity profiles showed unique links to prior work demands, recovery experiences, emotional exhaustion, and next-day vigor and work outcomes.",
+      "summary": "Across two 10-day daily diary studies totaling 666 workers and 3,687 daily observations, seven kinds of off-job evening activities—including exercise, socializing, creative hobbies, mental and outdoor pursuits, plus virtual or spiritual time—clustered into distinct patterns that largely replicated across samples. While Study 2 also examined work-related antecedents, the identified activity profiles showed unique links to recovery experiences, well-being (emotional exhaustion and next-morning vigor), and work outcomes.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
       "slug": "evening-off-work-activities-cluster-into-recurring-profiles-that-uniquel"
@@ -95259,8 +95259,8 @@
       "citationSource": "openalex",
       "abstract": "BACKGROUND: Hyperactivity is a core symptom of childhood attention deficit hyperactivity disorder (ADHD), yet no population-based studies have compared objective and subjective hyperactivity measures across the school day. METHODS: This study used data from N = 6,518 seven-year-olds in the Millennium Cohort Study. Physical activity was objectively measured using actigraphy every 15 min (Monday-Friday), and hyperactivity was assessed via parent and teacher Strengths and Difficulties Questionnaire ratings, analysed both as continuous (0-10) and binary (≥7; possible ADHD) scores. The association between actigraphy and hyperactivity were assessed via repeated ANOVAs throughout the day, accounting for sex and linear regressions during three school lessons (Lesson 1: 9.00-9.45 am Lesson 2: 11.00-11.45 am and Lesson 3: 1.15-2.00 pm). The effect sizes and standard errors were compared between morning and afternoon lessons. RESULTS: Continuous ratings from both parents and teachers were positively associated with objective activity across the school day (effect sizes =.015 and.008, respectively, both pFDR <.001). For teacher ratings, associations with continuous hyperactivity were significantly stronger in Lessons 2 and 3 than in Lesson 1 (Z = 3.24, pFDR =.005; Z = 2.80, pFDR =.020, respectively). CONCLUSIONS: These results illustrate how objective activity measurement can augment subjective assessments by capturing richer behavioural patterns in naturalistic educational settings.",
       "abstractSource": "openalex",
-      "headline": "Children's wrist-worn activity monitors match parent and teacher hyperactivity ratings, especially later in the school day",
-      "plainSummary": "In 6,518 seven-year-olds from the UK Millennium Cohort Study, continuous parent and teacher hyperactivity ratings both correlated positively with objective wrist-worn actigraphy movement across the school week. For teachers, hyperactivity ratings aligned significantly more closely with measured physical movement during late-morning and afternoon lessons than during the first lesson of the day.",
+      "headline": "Children's wearable activity monitors match parent and teacher hyperactivity ratings, with teacher alignment rising later in the day",
+      "plainSummary": "In 6,518 seven-year-olds from the UK Millennium Cohort Study, continuous parent and teacher hyperactivity ratings both correlated positively with objective actigraphy movement across the school week. For teachers, hyperactivity ratings aligned significantly more closely with measured physical movement during late-morning and afternoon lessons than during the first lesson of the day.",
       "bullets": [
         "Combined weekday 15-minute actigraphy data with parent and teacher hyperactivity ratings in 6,518 seven-year-olds.",
         "Both parent (effect size = .015) and teacher (effect size = .008) continuous ratings correlated positively with objective school-day movement (pFDR < .001).",
@@ -95273,7 +95273,7 @@
         "methods",
         "clinical"
       ],
-      "quickSummary": "In 6,518 seven-year-olds, wrist-worn activity sensors modestly tracked parent and teacher hyperactivity ratings, with teacher ratings aligning better later in the school day.",
+      "quickSummary": "In 6,518 seven-year-olds, wearable activity sensors modestly tracked parent and teacher hyperactivity ratings, with teacher ratings aligning better later in the school day.",
       "quickPoints": [
         "Tracked 6,518 seven-year-olds across the school week",
         "Parent and teacher ratings linked to objective movement",
@@ -95324,10 +95324,10 @@
           "evidence": ""
         }
       },
-      "summary": "In 6,518 seven-year-olds from the UK Millennium Cohort Study, continuous parent and teacher hyperactivity ratings both correlated positively with objective wrist-worn actigraphy movement across the school week. For teachers, hyperactivity ratings aligned significantly more closely with measured physical movement during late-morning and afternoon lessons than during the first lesson of the day.",
+      "summary": "In 6,518 seven-year-olds from the UK Millennium Cohort Study, continuous parent and teacher hyperactivity ratings both correlated positively with objective actigraphy movement across the school week. For teachers, hyperactivity ratings aligned significantly more closely with measured physical movement during late-morning and afternoon lessons than during the first lesson of the day.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "children-s-wrist-worn-activity-monitors-match-parent-and-teacher-hyperac"
+      "slug": "children-s-wearable-activity-monitors-match-parent-and-teacher-hyperacti"
     },
     {
       "id": "W7172224072",
@@ -100841,7 +100841,7 @@
         "cognition",
         "psychiatry"
       ],
-      "quickSummary": "Two-thirds of autistic adults with higher support needs took anticholinergic drugs, and stronger doses were tied to caregiver-reported memory troubles and signs of cognitive decline.",
+      "quickSummary": "Two-thirds of autistic adults with higher support needs took anticholinergic drugs, and more potent medications were tied to caregiver-reported memory troubles and signs of cognitive decline.",
       "quickPoints": [
         "66% took anticholinergic drugs; 31% at clinical levels",
         "Stronger drug potency linked to memory and cognitive changes",
@@ -101880,7 +101880,7 @@
       "quickPoints": [
         "Tested 236 children aged 1–16 in Qatar",
         "High diagnostic accuracy (AUC 0.878) and reliability",
-        "Outperformed the 10-minute test in accuracy and validity"
+        "Outperformed the 10-minute test in accuracy and feasibility"
       ],
       "openAccess": {
         "isOa": true,
@@ -121577,7 +121577,7 @@
       "citationSource": "openalex",
       "abstract": "OBJECTIVE: This study examined the development of a vignette-based instrument to assess therapists' microprocess-level clinical discrimination, the ability to identify and differentiate moment-to-moment psychological dynamics within therapeutic dialogue. Addressing a gap in psychotherapy process research, we evaluated whether this capacity can be systematically articulated and measured using a structured, dimensional framework. METHOD: Fifty-three participants (36 trainees, 17 experienced clinicians) completed a vignette-based questionnaire before and after structured exposure to the Dimensional Model, which organizes moment-to-moment therapeutic processes. A nonrandomized pre-post design assessed sensitivity to short-term changes in evaluative judgments. The instrument was developed through expert consensus and administered in parallel forms. RESULTS: Discrimination scores and confidence increased from pre- to post-assessment. Experts showed higher baseline performance, whereas trainees demonstrated larger gains, resulting in comparable post-assessment scores. Participants also reported increased reliance on explicit and reflective judgment processes. CONCLUSIONS: The findings support the feasibility of assessing microprocess-level clinical discrimination using a structured, vignette-based approach and suggest that such discrimination can be systematically measured. The instrument further demonstrates sensitivity to short-term changes in participants' evaluative judgments following structured exposure. The dimensional framework may offer a useful organizing structure for the articulation and interpretation of vignette-based assessments, warranting further longitudinal and ecological.",
       "abstractSource": "openalex",
-      "headline": "Brief training with a vignette tool boosts clinicians' moment-to-moment judgment skills",
+      "headline": "Structured exposure to a clinical model boosts clinicians' moment-to-moment judgment on a vignette test",
       "plainSummary": "Using an expert-designed vignette questionnaire, trainees and experienced clinicians both improved their ability and confidence in spotting subtle moment-to-moment dynamics in therapy dialogue after brief structured training. Experienced clinicians started higher, but trainees gained more and caught up by the post-test.",
       "bullets": [
         "Evaluated 53 participants (36 trainees and 17 experienced clinicians) in a nonrandomized pre-post study using parallel vignette forms.",
@@ -121645,7 +121645,7 @@
       "summary": "Using an expert-designed vignette questionnaire, trainees and experienced clinicians both improved their ability and confidence in spotting subtle moment-to-moment dynamics in therapy dialogue after brief structured training. Experienced clinicians started higher, but trainees gained more and caught up by the post-test.",
       "summaryMode": "llm",
       "summaryProvider": "agent",
-      "slug": "brief-training-with-a-vignette-tool-boosts-clinicians-moment-to-moment-j"
+      "slug": "structured-exposure-to-a-clinical-model-boosts-clinicians-moment-to-mome"
     },
     {
       "id": "W7165196962",

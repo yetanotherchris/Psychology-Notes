@@ -10,7 +10,7 @@
 
 ## Quick
 
-Foreign news outlets report heavily on earthquakes and volcanoes but pay far less attention to floods and droughts, especially when countries have weaker social ties.
+Foreign news outlets report heavily on earthquakes and volcanoes but pay far less attention to floods and droughts, while closer social ties amplify coverage of high-fatality disasters.
 
 - 135 million news articles from 123 countries analyzed
 - Earthquakes draw bigger spikes than floods or droughts

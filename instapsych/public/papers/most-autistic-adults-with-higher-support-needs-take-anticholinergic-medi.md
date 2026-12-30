@@ -10,7 +10,7 @@
 
 ## Quick
 
-Two-thirds of autistic adults with higher support needs took anticholinergic drugs, and stronger doses were tied to caregiver-reported memory troubles and signs of cognitive decline.
+Two-thirds of autistic adults with higher support needs took anticholinergic drugs, and more potent medications were tied to caregiver-reported memory troubles and signs of cognitive decline.
 
 - 66% took anticholinergic drugs; 31% at clinical levels
 - Stronger drug potency linked to memory and cognitive changes

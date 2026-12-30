@@ -1,4 +1,4 @@
-# People unconsciously move their eyes to different dark regions when searching separate word lists in memory
+# People spontaneously move their eyes to different dark regions when searching separate word lists in memory
 
 - **Date:** 26 Dec 2026
 - **Journal:** Cognition
@@ -12,7 +12,7 @@
 
 In three dark-room eye-tracking experiments, people spontaneously looked at different empty regions when recalling different word lists.
 
-- Tested in darkness with spoken words
+- Tested in darkness with no visual targets
 - Gaze location decoded the recalled list
 - Stronger gaze splitting linked to higher recall
 
@@ -39,5 +39,5 @@ Even in total darkness after hearing words spoken aloud, people spontaneously ai
 
 Efficient retrieval requires locating the appropriate information in memory, yet how this internal search is directed remains largely unknown. We hypothesized that non-spatial memory search recruits the same attentional-orienting mechanisms used to explore the external physical space, but deployed internally. If this is the case, we reasoned, then we might observe a spontaneous orienting of gaze toward distinct portions of the visual space, when people retrieve different concepts from memory. Across three eye-tracking experiments performed in complete darkness, participants repeatedly recalled words while looking at an empty environment. Despite the absence of visual targets, and even when the memorized words had been learned exclusively through audition, participants spontaneously directed their gaze toward different portions of visual space when retrieving concepts belonging to two different word lists. This spatial partitioning i) allowed decoding of the attended set simply from gaze coordinates, ii) emerged at the moment when retrieval switched between the two groupings, and iii) reflected both episodic and semantic organization, with the former exerting the stronger influence. Moreover, individuals showing stronger partitioning retrieved more words overall, and retrieval errors (such as intruders from the opposite list) were accompanied by gaze shifts toward the region associated with the competing set. These findings suggest that internal memory search might recruit a spatial orienting mechanism analogous to that used during external visual search, potentially revealing eye movements as an overt behavioral signature of attentional movements through internal memory spaces.
 
-Permalink: https://instapsych.yetanotherchris.dev/#/p/people-unconsciously-move-their-eyes-to-different-dark-regions-when-sear
+Permalink: https://instapsych.yetanotherchris.dev/#/p/people-spontaneously-move-their-eyes-to-different-dark-regions-when-sear
 

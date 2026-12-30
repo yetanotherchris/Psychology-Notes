@@ -10,7 +10,7 @@
 
 ## Quick
 
-A systematic review found 15 cases where socioeconomic background altered how brain activity related to children's cognitive performance.
+A systematic review found 15 cases where socioeconomic background altered how brain structure and function linked to children's cognitive performance.
 
 - Systematic review of brain-cognition links
 - 15 cases of socioeconomic moderation

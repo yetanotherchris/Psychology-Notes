@@ -18,12 +18,12 @@ Two 10-day diary studies found that combinations of evening activities form repl
 
 ## Findings
 
-Across two 10-day daily diary studies totaling 666 workers and 3,687 daily observations, seven kinds of off-job evening activities—including exercise, socializing, creative hobbies, mental and outdoor pursuits, plus virtual or spiritual time—clustered into distinct patterns that largely replicated across samples. These combined activity profiles showed unique links to prior work demands, recovery experiences, emotional exhaustion, and next-day vigor and work outcomes.
+Across two 10-day daily diary studies totaling 666 workers and 3,687 daily observations, seven kinds of off-job evening activities—including exercise, socializing, creative hobbies, mental and outdoor pursuits, plus virtual or spiritual time—clustered into distinct patterns that largely replicated across samples. While Study 2 also examined work-related antecedents, the identified activity profiles showed unique links to recovery experiences, well-being (emotional exhaustion and next-morning vigor), and work outcomes.
 
 - Study 1 (N = 345, 1,907 observations) and Study 2 (N = 321, 1,780 observations) tracked evening activities over 10-day daily diaries.
 - Activities were characterized across seven dimensions: physical, social, creative, mental, spiritual, virtual, and outdoor.
 - Person-centered modeling uncovered daily evening recovery profiles that largely replicated in the second independent sample.
-- Distinct profiles were uniquely associated with work antecedents, recovery experiences, emotional exhaustion, next-morning vigor, and next-day work outcomes.
+- Study 2 also examined work-related antecedents, and distinct profiles showed unique relationships with recovery experiences, well-being (emotional exhaustion and next-morning vigor), and work outcomes.
 
 ## Study details
 

@@ -10,7 +10,7 @@
 
 ## Quick
 
-Closer parent-child physiological sync during joint play predicted more independent coping in preschoolers, though not their physical stress response.
+Closer parent-child physiological sync during joint problem solving predicted more independent coping in preschoolers, though not their physical stress response.
 
 - 57 preschoolers and parents solved tasks together
 - Parent-led sync tied to less help-seeking later
@@ -18,7 +18,7 @@ Closer parent-child physiological sync during joint play predicted more independ
 
 ## Findings
 
-When parents and preschoolers synced physiologically during a shared puzzle, children later relied less on distraction and asking for help when tackling a tough task alone, though their own physiological regulation did not change. Parents who struggled with goal focus or emotional awareness showed weaker alignment with their children, indirectly tying parent regulation to child coping.
+When parents and preschoolers synced physiologically during joint problem solving, children later relied less on distraction and asking for help when tackling a tough task alone, though synchrony was not linked to children's own physiological regulation. Parents who struggled with goal focus or emotional awareness showed weaker alignment with their children, indirectly tying parent regulation to child coping.
 
 - 57 preschoolers (average age 4.3) and their parents (50 mothers, 7 fathers) completed a joint problem-solving task followed by an independent child challenge.
 - Stronger parent-driven heart-rate variability (RSA) synchrony predicted less child reliance on distraction and help-seeking when working alone.
